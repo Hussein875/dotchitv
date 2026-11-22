@@ -34,7 +34,9 @@ Geld und Zahlen ziehen am meisten – deshalb liegt der Schwerpunkt dort.
 - **Die meisten Likes** (3–5 % statt 1,7 %) holten **Geschichten und riesige Zahlen**: Max vs. Tim, „1 Milliarde =
   20.766 Jahre“, „Weltreise günstiger als München“, „1 € pro Handy-Blick“. → Pro Woche mindestens 4 Videos mit
   gezeichneter Geschichte (`bild`) oder einer „Wie-bitte?!“-Größenordnung.
-- **Gehalt** liegt leicht über dem Schnitt (278 statt 236 Aufrufe) – Schwerpunkt bleibt.
+- **Gehalt** liegt leicht über dem Schnitt (278 statt 236 Aufrufe) – Schwerpunkt bleibt. *(Nachgerechnet am 22.11.:
+  fair verglichen 277 gegen 258,5 Aufrufe, p = 0,15 – also nur ein Hinweis, kein Beleg. Das Thema allein hebt
+  Dotchi nicht über die ~250 Aufrufe; entscheidend sind Einstieg, Dranbleiben und Weiterschicken.)*
 - **Kommentare fast null** (15 bei 44 Videos): Offene Fragen („Was verdienst du?“) beantwortet keiner. → Die letzte
   Szene fragt **A oder B** mit Emoji, z. B. „🅰️ Team Max oder 🅱️ Team Tim? Schreib A oder B“ – ein Zeichen reicht.
 - **Lotto-Video: 2 Aufrufe** – Glücksspiel wird eingeschränkt. → Keine Videos zu Lotto, Wetten, Casino, Krypto-Kurs.
@@ -76,6 +78,18 @@ Die meisten wischen in der ersten Sekunde weiter. Die erste Szene ist außerdem 
 - Der **erste gesprochene Satz** wiederholt nicht den Titel, sondern stellt die Frage, die man beantwortet haben will.
 - Die Auflösung kommt **nicht** in den ersten 3 Sekunden – Spannung bis zur Zahl.
 - Eine gezeichnete Figur mit Sprechblase (Szene `bild`) als erste Szene fällt im Feed besonders auf – gern 2–3× pro Woche.
+
+## 🙊 Keine Spoiler (seit 22.11.2026)
+
+Bis 28.11. verriet die Caption in 18 von 18 Videos das Ergebnis, oft in den ersten 60 Zeichen („Auflösung: 219.110 €“
+beim Preis-Raten). Wer die Pointe schon liest, schaut nicht zu Ende und rät nicht mit.
+- **Die Caption ist die Frage, nicht die Antwort.** Erste Zeile = die Frage in Wörtern, die man sucht
+  („Was verdient ein Zahnarzt?“, „Führerschein: was kostet er 2026?“). **Keine Ergebniszahl, kein „Auflösung:“.**
+  Die Quelle darf ans Ende („Quelle: Destatis“), aber ohne die Zahl der Pointe.
+- **Der Quellenfuß erscheint erst am Ende** (ab der Urteil-Szene, sonst in der letzten Szene; beim Preis-Raten
+  frühestens nach der Auflösung). Mit `"fuss_ab": N` lässt sich das je Video festlegen.
+- `python3 generate.py --vorschau` warnt mit „⚠ Spoiler“, wenn die Caption eine Zahl nennt, die erst das Video zeigt.
+  Jede Warnung beheben.
 
 ## 💼 Gehalt & Geld: unser stärkstes Thema (mindestens 7 von 21 pro Woche)
 

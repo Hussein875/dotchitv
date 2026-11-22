@@ -74,11 +74,9 @@
     }
   },
   "hashtags_allgemein": [
-    "#dotchi",
-    "#vergleich",
-    "#fürdich"
+    "#dotchi"
   ],
-  "hashtags_anzahl": 6,
+  "hashtags_anzahl": 5,
   "ausgabe": {
     "ordner": "output",
     "drive_ordner": "Dotchi Videos"

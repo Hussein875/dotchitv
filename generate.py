@@ -186,6 +186,7 @@ def erzeuge(v, cfg, mit_stimme=True):
     print(f"  ✓ {os.path.relpath(ziel, BASIS)}  ({video.dauer:.1f} s, {'mit' if mit_stimme else 'ohne'} Stimme, "
           f"{time.time() - start:.0f} s Renderzeit{', in Google Drive kopiert' if drive else ''})")
     zu_lang(v, video.dauer, cfg)
+    spoiler_warnen(v)
 
 
 def vorschau(v, cfg):
@@ -200,6 +201,7 @@ def vorschau(v, cfg):
     video.vorschau().save(pfad)
     print(f"  ✓ {os.path.relpath(pfad, BASIS)}  (~{video.dauer:.0f} s)")
     zu_lang(v, video.dauer, cfg)
+    spoiler_warnen(v)
 
 
 def zu_lang(v, dauer, cfg):
@@ -218,6 +220,70 @@ def zu_lang(v, dauer, cfg):
               f"Buchstaben: {s['sprich'][:90]}")
 
 
+def zahlen_in(text):
+    """Alle Zahlen eines Textes in deutscher Schreibweise (1.234,5) – Jahreszahlen zählen nicht."""
+    werte = []
+    for roh in re.findall(r"\d[\d.]*(?:,\d+)?", str(text)):
+        try:
+            wert = float(roh.rstrip(".").replace(".", "").replace(",", "."))
+        except ValueError:
+            continue
+        if not (1900 <= wert <= 2100 and wert.is_integer()):
+            werte.append(wert)
+    return werte
+
+
+def szenen_zahlen(szene):
+    """Zahlen, die eine Szene zeigt oder sagt (Werte, Texte, Optionen)."""
+    werte = []
+    for schluessel, inhalt in szene.items():
+        if schluessel.startswith("_") or schluessel in ("typ", "farbe", "min", "abstand", "unten_ab", "sekunden",
+                                                          "nachlauf", "groesse"):
+            continue
+        if isinstance(inhalt, (int, float)) and not isinstance(inhalt, bool):
+            werte.append(float(inhalt))
+        elif isinstance(inhalt, dict):
+            werte += szenen_zahlen(inhalt)
+        elif isinstance(inhalt, (list, tuple)):
+            for x in inhalt:
+                werte += szenen_zahlen(x) if isinstance(x, dict) else zahlen_in(x)
+        elif isinstance(inhalt, str):
+            werte += zahlen_in(inhalt)
+    return werte
+
+
+def spoiler(v):
+    """Was die Caption vor der Pointe verrät: „Auflösung:“ oder Zahlen, die erst ab Szene 2 bzw. mit der Auflösung
+    kommen. Wer die Pointe schon in der Caption liest, schaut nicht zu Ende und rät nicht mit."""
+    caption = v.get("caption", "")
+    funde = []
+    if re.search(r"auflösung|lösung\s*:", caption, re.I):
+        funde.append("„Auflösung“ steht in der Caption")
+    erste = v["szenen"][0]
+    praemisse = set()
+    if erste["typ"] == "raten":
+        richtig = "ABCD".index(str(erste["richtig"]).upper())
+        pointe = zahlen_in(erste["optionen"][richtig])
+        praemisse.update(zahlen_in(erste.get("frage", "")))
+    else:
+        pointe = []
+        praemisse.update(szenen_zahlen(erste))
+    for s in v["szenen"][1:]:
+        pointe += szenen_zahlen(s)
+    prozente = {float(x.replace(",", ".")) for x in re.findall(r"(\d+(?:,\d+)?)\s*%", caption)}
+    for wert in zahlen_in(caption):
+        if (wert < 10 and wert not in prozente) or any(abs(wert - p) <= 0.01 * p for p in praemisse):
+            continue
+        if any(abs(wert - p) <= 0.02 * max(p, 1) for p in pointe):
+            funde.append(f"Caption nennt {wert:g} – das zeigt erst das Video")
+    return list(dict.fromkeys(funde))
+
+
+def spoiler_warnen(v):
+    for fund in spoiler(v):
+        print(f"  ⚠ Spoiler: {fund}. Caption als Frage formulieren, Ergebnis weglassen.")
+
+
 # ---------------------------------------------------------------- Texte
 
 def caption_text(v, cfg):
@@ -225,7 +291,8 @@ def caption_text(v, cfg):
         + cfg["hashtags_allgemein"]
     eindeutig = list(dict.fromkeys(tags))
     hinten = cfg["hashtags_allgemein"]
-    vorne = [t for t in eindeutig if t not in hinten][:max(0, cfg["hashtags_anzahl"] - len(hinten))]
+    anzahl = min(cfg["hashtags_anzahl"], 5)  # Instagram erlaubt seit 12/2025 höchstens 5 Hashtags
+    vorne = [t for t in eindeutig if t not in hinten][:max(0, anzahl - len(hinten))]
     return f"{v.get('caption', v['titel'])}\n\n{' '.join(vorne + hinten)}"
 
 

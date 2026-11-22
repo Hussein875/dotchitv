@@ -139,4 +139,4 @@ zusammengesetzten wie 👨‍🍳).
 - **Klares Urteil** – „kommt drauf an“ geht nicht viral. Auch positive Pointen sind okay („Lohnt sich absolut 😋“).
 - **Gesprochener Text:** kurz, frech, natürlich. Kommazahlen ausschreiben („drei Euro fünfzig“), ganze Zahlen
   als Ziffern sind okay („770 Euro“). Am Ende immer eine Kommentar-Frage.
-- In TikTok, YouTube und Instagram ist „KI-generiert“ aktiviert (KI-Stimme) – im CSV-Import automatisch.
+- „KI-generiert“ setzt der CSV-Import für TikTok und YouTube automatisch (KI-Stimme). Für Instagram hat die Metricool-Vorlage keine Spalte – dort muss das Kennzeichen in Metricool (Instagram-Voreinstellungen) gesetzt werden.

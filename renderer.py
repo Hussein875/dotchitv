@@ -291,7 +291,7 @@ def zeichne_raten(bild, t, sz):
     """Preis-Raten: Frage, Antworten A/B/C und ein Countdown – dann stempelt Dotchi die richtige Antwort ab."""
     vor = t + (HOOK_VORLAUF if sz.get("_hook") else 0)       # beim Hook sind die Einblendungen schon „gelaufen“
     start, aufloesung = raten_zeiten(sz)
-    sekunden = aufloesung - start
+    sekunden = int(sz.get("sekunden", 5))  # nicht aufloesung - start: das ergibt 4,999… und der Ring zeigt „4“ statt „5“
     geloest = clamp((t - aufloesung) / 0.3)
     groesse = sz.get("groesse", 88)
     while groesse > 56 and len(fett.umbrechen(sz["frage"], groesse, 960)[0]) > 2:   # höchstens zwei Zeilen
@@ -454,6 +454,7 @@ class Video:
             d.rounded_rectangle((0, 0, 359, 95), 48, fill=farbe("gold") + (255,))
             d.text((180, 50), "DOTCHI", font=schrift(FETT, 50), fill=DUNKEL, anchor="mm")
         self.fuss = text(eintrag["fuss"], 34, GRAU, setzer=normal) if eintrag.get("fuss") else None
+        self.fuss_zeit = 0.0
         self.dauer = 0.0
 
     def zeitplan(self, sprechdauern, loop=0.3):
@@ -463,7 +464,23 @@ class Video:
             s.dauer = s.planen(sd)
             t += s.dauer
         self.dauer = t + loop
+        self.fuss_zeit = self.fuss_beginn()
         return self.dauer
+
+    def fuss_beginn(self):
+        """Ab wann der Quellenfuß zu sehen ist: erst wenn die Zahlen heraus sind (ab dem Urteil, sonst in der letzten
+        Szene) – vorher verriet er oft die Pointe, beim Preis-Raten sogar die richtige Antwort ab dem ersten Bild.
+        Preis-Raten: frühestens nach der Auflösung. Je Video festlegbar mit "fuss_ab": N (ab Szene N, ab 1 gezählt)."""
+        ab = self.eintrag.get("fuss_ab")
+        if isinstance(ab, int) and 1 <= ab <= len(self.szenen):
+            beginn = self.szenen[ab - 1].start
+        else:
+            urteil = next((s for s in self.szenen if s.daten["typ"] == "urteil"), None)
+            beginn = (urteil or self.szenen[-1]).start
+        for s in self.szenen:
+            if s.daten["typ"] == "raten":
+                beginn = max(beginn, s.start + raten_zeiten(s.daten)[1])
+        return beginn
 
     def frame(self, t):
         bild = self.hintergrund.copy()
@@ -483,8 +500,8 @@ class Video:
                 if raus > 0:
                     ebene.putalpha(ebene.getchannel("A").point(lambda a: int(a * (1 - raus))))
                 bild.alpha_composite(ebene)
-        if self.fuss:
-            einfuegen(bild, self.fuss, (B / 2, 1470))
+        if self.fuss and t >= self.fuss_zeit:
+            einfuegen(bild, self.fuss, (B / 2, 1470), deckkraft=clamp((t - self.fuss_zeit) / 0.3))
         return bild
 
     def vorschau(self):
