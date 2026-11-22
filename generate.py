@@ -281,6 +281,23 @@ def termine_laden(vergleiche):
         v["termin"] = termine.get(str(v["id"]))
 
 
+def plan_tage_begrenzen(tage, start, cfg, heute=None):
+    """Nie weiter als plan.max_tage_voraus (Standard 14) Tage im Voraus planen – so kommen Verbesserungen
+    schnell in die Videos statt erst nach Wochen. Gibt die erlaubte Zahl Tage zurück (0 = nichts zu tun)."""
+    heute = heute or datetime.date.today()
+    max_tage = cfg.get("plan", {}).get("max_tage_voraus", 14)
+    grenze = heute + datetime.timedelta(days=max_tage)
+    erlaubt = min(tage, (grenze - start).days + 1)
+    if erlaubt <= 0:
+        print(f"✓ Nichts zu planen: Der {start:%d.%m.} liegt mehr als {max_tage} Tage in der Zukunft "
+              f"(Plan höchstens bis {grenze:%d.%m.}, config.json → plan.max_tage_voraus). Keine CSV nötig.")
+        return 0
+    if erlaubt < tage:
+        print(f"ℹ Nur {erlaubt} statt {tage} Tage geplant: höchstens {max_tage} Tage im Voraus "
+              f"(bis {grenze:%d.%m.}, config.json → plan.max_tage_voraus).")
+    return erlaubt
+
+
 def posting_plan(vergleiche, cfg, tage, uhrzeiten, start, nur_drive):
     """Verteilt fertige, noch nicht verplante Videos auf Tage und Uhrzeiten; Termine landen in geplant.json."""
     ausgabe = os.path.join(BASIS, cfg["ausgabe"]["ordner"])
@@ -577,7 +594,9 @@ def main():
             start = datetime.date.today()
             if args.nur_drive and letzter:  # Cloud: nahtlos ab dem letzten verplanten Tag (freie Plätze dort zuerst)
                 start = max(start, datetime.date.fromisoformat(letzter))
-        posting_plan(vergleiche, cfg, args.plan, uhrzeiten, start, args.nur_drive)
+        tage = plan_tage_begrenzen(args.plan, start, cfg)
+        if tage:
+            posting_plan(vergleiche, cfg, tage, uhrzeiten, start, args.nur_drive)
         return
 
     pakete_pruefen()

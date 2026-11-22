@@ -64,6 +64,7 @@ python3 generate.py --uebersicht    # Excel mit allen Vergleichen + Ideen → ou
 python3 generate.py --drive         # fertige Videos (noch einmal) nach Google Drive kopieren
 python3 generate.py --plan 7        # Posting-Plan + Metricool-CSV (lokal; 12:30, 17:30, 20:30 Uhr)
 python3 generate.py --plan 7 --nur-drive   # dasselbe in der Cloud: fertig ist, was in drive_links.json steht
+                                    # (beide höchstens 14 Tage im Voraus: config.json → plan.max_tage_voraus)
 python3 generate.py --check         # Installation prüfen
 python3 generate.py --datei test_geschichte.json --id 900   # Test-Geschichte „Max vs. Tim“ rendern (nicht im Plan)
 python3 karussell.py 22 26         # Foto-Karussell (TikTok/Instagram) aus den Szenen eines Vergleichs → output/karussell/
