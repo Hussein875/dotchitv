@@ -65,12 +65,16 @@ def zeichne_titel(bild, t, sz):
     zeilen = [z if isinstance(z, list) else [z, 100] for z in sz["zeilen"]]
     verzoegerung = sz.get("verzoegerung") or [0.12 * i for i in range(len(zeilen))]
     y = sz.get("y", 640)
+    echt = t - HOOK_VORLAUF if sz.get("_hook") else None    # Hook: echte Zeit seit Videostart
     for i, (inhalt, groesse) in enumerate(zeilen):
         p = clamp((t - verzoegerung[i]) / 0.35)
         ebene = text(inhalt, groesse)
         if p > 0:
+            skalierung = 0.9 + 0.1 * ease_out_back(p)
+            if echt is not None and "*" in inhalt:             # Akzentzeilen pulsieren nacheinander kurz auf
+                skalierung *= 1 + 0.07 * math.sin(math.pi * clamp((echt - 0.45 - 0.25 * i) / 0.4))
             einfuegen(bild, ebene, (B / 2, y + ebene.height / 2 + (1 - ease_out(p)) * 40), deckkraft=p,
-                      skalierung=0.9 + 0.1 * ease_out_back(p))
+                      skalierung=skalierung)
         y += ebene.height + 30
     sz["_unten"] = y
 
@@ -206,7 +210,8 @@ def zeichne_dotchi(bild, t, sz):
             return
         x, y, groesse = 0.5, sz.get("_unten", 1000) + frei / 2 + 10, min(0.66, frei / (maskottchen.HOEHE - 60))
     x, y, groesse = angabe.get("x", x) * B, angabe.get("y", y), angabe.get("groesse", groesse)
-    ab = angabe.get("ab", 1.35 if sz["typ"] == "zahl" else 0.0)
+    # Im Hook (erste Szene) steht Dotchi ab Bild 0 da und springt nach 0,35 s in seine Stimmung – Bewegung ab dem Start
+    ab = angabe.get("ab", HOOK_VORLAUF + 0.35 if sz.get("_hook") else 1.35 if sz["typ"] == "zahl" else 0.0)
     rein = clamp((t - 0.15) / 0.35)
     if rein <= 0:
         return
@@ -313,13 +318,19 @@ def zeichne_raten(bild, t, sz):
             einfuegen(bild, antwort_karte("ABCD"[i], antwort, True), (B / 2, y),
                       skalierung=1 + 0.07 * ease_out_back(geloest))
         else:
-            einfuegen(bild, antwort_karte("ABCD"[i], antwort), (B / 2, y), deckkraft=p * (1 - 0.68 * geloest))
+            wippen = 1.0                                      # solange die Frage läuft: A, B, C tippen nacheinander an
+            if 0.35 <= t < start:
+                k = (t - 0.35) % (0.55 * len(sz["optionen"]) + 0.8) - 0.55 * i
+                if 0 <= k <= 0.45:
+                    wippen = 1 + 0.06 * math.sin(math.pi * k / 0.45)
+            einfuegen(bild, antwort_karte("ABCD"[i], antwort), (B / 2, y), deckkraft=p * (1 - 0.68 * geloest),
+                      skalierung=wippen)
     import maskottchen
     c = t - start
     if geloest < 1:                                           # Countdown-Ring; vor dem Start steht er voll da
         rest = clamp(1 - max(c, 0) / sekunden)
         n = int(clamp(math.ceil(sekunden - max(c, 0)), 1, sekunden))
-        puls = 1 + 0.16 * (1 - ease_out(clamp((c % 1) / 0.3))) if c >= 0 else 1
+        puls = 1 + 0.16 * (1 - ease_out(clamp((c % 1) / 0.3))) if c >= 0 else 1 + 0.04 * math.sin(t * 5)
         sichtbar = clamp((vor - 0.5) / 0.3) * (1 - geloest)
         einfuegen(bild, ring_ebene(rest, 190, farbe("gold")), (B / 2, 1285), deckkraft=sichtbar)
         einfuegen(bild, text(str(n), 104, farbe("gold")), (B / 2, 1285), deckkraft=sichtbar, skalierung=puls)
@@ -400,6 +411,7 @@ def zeichne_bild(bild, t, sz):
 ZEICHNER = {"titel": zeichne_titel, "zahl": zeichne_zahl, "vs": zeichne_vs, "liste": zeichne_liste,
             "urteil": zeichne_urteil, "bild": zeichne_bild, "raten": zeichne_raten, "reihen": zeichne_reihen}
 HOOK_VORLAUF = 1.5  # Sekunden: so weit sind die Einblend-Animationen der ersten Szene schon „gelaufen“
+HOOK_ZOOM = 0.06    # die erste Szene zoomt in Echtzeit sanft heran (Bild 0 unverändert) – nichts steht still
 EIGENER_VORLAUF = {"raten"}  # Szenen mit Countdown rechnen den Vorlauf selbst ein (der Countdown läuft in Echtzeit)
 EFFEKTE = {"zahl": {"ching": 1.35}, "urteil": {"stempel": 1.0}}  # Standard-Zeitpunkte der Soundeffekte
 
@@ -496,6 +508,12 @@ class Video:
                 if s.daten.get("dotchi") and s.daten["typ"] in ("titel", "zahl", "liste") \
                         and not (s.daten.get("_letzte") and s.daten["dotchi"] is True):
                     zeichne_dotchi(ebene, lokal + vorlauf, s.daten)
+                if s is self.szenen[0] and s.dauer > 0:     # Hook: langsamer Zoom, Bild 0 bleibt unverändert
+                    zoom = 1 + HOOK_ZOOM * ease_out(clamp(lokal / min(s.dauer, 6.0)))
+                    if zoom > 1.0005:
+                        gross = ebene.resize((round(B * zoom), round(H * zoom)), Image.BILINEAR)
+                        links, oben = (gross.width - B) // 2, (gross.height - H) // 2
+                        ebene = gross.crop((links, oben, links + B, oben + H))
                 raus = clamp((lokal - (s.dauer - 0.22)) / 0.22) if s is not self.szenen[-1] else 0
                 if raus > 0:
                     ebene.putalpha(ebene.getchannel("A").point(lambda a: int(a * (1 - raus))))
