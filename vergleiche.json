@@ -11574,5 +11574,2185 @@
         "abstand": 0.9
       }
     ]
+  },
+  {
+    "id": 110,
+    "titel": "Backofen vorheizen? Meistens Strom für nichts",
+    "thema": "strom",
+    "konzept": "backofen-vorheizen-unnoetig-umluft",
+    "caption": "Muss man den Backofen vorheizen? 🍪 Was die Verbraucherzentrale sagt – und wann du doch vorheizen musst. Heizt du vor? JA oder NEIN 👇",
+    "hashtags": [
+      "#backofen",
+      "#plätzchen"
+    ],
+    "fuss": "Verbraucherzentrale: ohne Vorheizen bis zu 20 % Energie gespart · Umluft 20–30 °C niedriger · Stand 11/2026",
+    "quellen": [
+      "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/backofen-darauf-sollten-sie-bei-kauf-und-nutzung-achten-46197",
+      "https://www.oekotest.de/essen-trinken/backofen-vorheizen-oft-nicht-notig-wann-es-wirklich-sinnvoll-ist_11488_1.html"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Heizt du den Backofen vor? Meistens kannst du dir das sparen.",
+        "zeilen": [
+          [
+            "Backofen",
+            96
+          ],
+          [
+            "*vorheizen*? 🔥",
+            104
+          ],
+          [
+            "Meist für nichts",
+            72
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Ohne Vorheizen sparst du bis zu 20 Prozent Energie.",
+        "oben": "Ohne Vorheizen sparst du bis zu",
+        "wert": 20,
+        "einheit": "%",
+        "farbe": "gruen",
+        "unten": [
+          "Energie · laut Verbraucherzentrale"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "liste",
+        "sprich": "Vorheizen musst du nur bei Biskuit, Blätterteig und Soufflé.",
+        "kopf": "Vorheizen nur bei",
+        "zeilen": [
+          "🍰 Biskuit",
+          "🥐 Blätterteig",
+          "🍮 Soufflé"
+        ],
+        "abstand": 0.6
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Mit Umluft reichen sogar 20 bis 30 Grad weniger.",
+        "oben": "Umluft statt Ober-/Unterhitze",
+        "wert": 20,
+        "einheit": "°C",
+        "farbe": "blau",
+        "unten": [
+          "bis 30 °C *weniger* einstellen"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.0
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Plätzchen rein, Ofen an, fertig.",
+        "links": {
+          "emoji": "🔥",
+          "name": "Vorheizen"
+        },
+        "rechts": {
+          "emoji": "🍪",
+          "name": "Gleich rein"
+        },
+        "gewinner": "rechts",
+        "spruch": "Plätzchen *gleich rein*"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Heizt du vor? Schreib Ja oder Nein!",
+        "zeilen": [
+          "Heizt *du* vor? 🔥",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "titel": "Fenster auf Kipp: bis zu 215 € im Jahr zum Fenster raus",
+    "thema": "geld",
+    "konzept": "sketch-kippfenster-vs-stosslueften-heizkosten",
+    "caption": "Fenster den ganzen Tag auf Kipp – was kostet dich das im Winter? 🪟 Dotchi rechnet nach. Kippst du? JA oder NEIN 👇",
+    "hashtags": [
+      "#heizkosten",
+      "#lüften"
+    ],
+    "fuss": "co2online: Stoßlüften statt Dauerlüften spart bis zu 215 € im Jahr · im Winter ca. 5 Min. · erfundene Personen",
+    "quellen": [
+      "https://www.co2online.de/energie-sparen/heizenergie-sparen/lueften-lueftungsanlagen-fenster/lueftungsanlage-das-sind-die-kosten/",
+      "https://www.co2online.de/energie-sparen/heizenergie-sparen/lueften-lueftungsanlagen-fenster/fenster-und-lueftungstechnik-ratgeber"
+    ],
+    "figuren": {
+      "du": {
+        "haut": "#E8B88A",
+        "haare": "#3B2A1E",
+        "frisur": "kurz",
+        "shirt": "#4FC3F7",
+        "hose": "#3B4252"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "sprich": "Fenster auf Kipp, den ganzen Tag. Dotchi: Du heizt den Garten.",
+        "ort": "zimmer",
+        "text": "Fenster auf *Kipp* 🪟",
+        "figuren": [
+          {
+            "wer": "du",
+            "x": 0.28,
+            "stimmung": "freut",
+            "pose": "winkt",
+            "sagt": "Frische Luft – *den ganzen Tag*!"
+          },
+          {
+            "wer": "dotchi",
+            "x": 0.73,
+            "stimmung": "genervt",
+            "sagt": "Du heizt den *Garten*.",
+            "sagt_ab": 2.0
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Stoßlüften statt Kippen spart bis zu 215 Euro im Jahr.",
+        "oben": "Stoßlüften statt Kippen spart bis zu",
+        "wert": 215,
+        "farbe": "gruen",
+        "unten": [
+          "im Jahr · laut co2online"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "liste",
+        "sprich": "Gekippt kommt kaum Luft rein, aber die Wände kühlen aus.",
+        "kopf": "Fenster gekippt",
+        "zeilen": [
+          "🧱 Wände kühlen aus",
+          "🍄 Schimmel freut sich",
+          "🔥 Heizung heizt nach draußen"
+        ],
+        "abstand": 0.6
+      },
+      {
+        "typ": "liste",
+        "sprich": "Besser: Fenster ganz auf, fünf Minuten, Heizung kurz zu.",
+        "kopf": "Im Winter besser",
+        "zeilen": [
+          "🪟 Fenster *ganz* auf",
+          "⏱️ *5 Minuten*",
+          "🌡️ Heizung kurz zu"
+        ],
+        "abstand": 0.6
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Kurz und kräftig lüften.",
+        "links": {
+          "emoji": "🪟",
+          "name": "Kippen"
+        },
+        "rechts": {
+          "emoji": "💨",
+          "name": "Stoßlüften"
+        },
+        "gewinner": "rechts",
+        "spruch": "*5 Minuten* Durchzug"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Kippst du dein Fenster? Schreib Ja oder Nein!",
+        "zeilen": [
+          "Kippst *du* dein Fenster? 🪟",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "titel": "Wie teuer ist ein Kilo Adventskalender? Rate mit!",
+    "thema": "geld",
+    "konzept": "preis-raten-adventskalender-fruchtgummi-kilopreis",
+    "caption": "Erster Advent 🎁 Fruchtgummi im Adventskalender – was kostet das pro Kilo? A, B oder C? Rate mit und schreib deinen Tipp 👇",
+    "hashtags": [
+      "#adventskalender",
+      "#preisraten"
+    ],
+    "fuss": "Fruchtgummi-Kalender 300 g für 9,99 € im Herstellershop (MonsterDealz, 2026) · normale Tüte: fast 5-mal günstiger",
+    "quellen": [
+      "https://www.monsterdealz.de/magazin/haribo-adventskalender",
+      "https://www.mydealz.de/magazin/?p=72348"
+    ],
+    "szenen": [
+      {
+        "typ": "raten",
+        "sprich": "Fruchtgummi im Adventskalender: Was kostet das Kilo? Du hast fünf Sekunden.",
+        "frage": "Adventskalender: Was kostet *1 Kilo* Gummis?",
+        "emoji": "🎁",
+        "optionen": [
+          "9 €",
+          "17 €",
+          "33 €"
+        ],
+        "richtig": "C"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Gut 33 Euro pro Kilo.",
+        "oben": "Im Kalender pro Kilo",
+        "wert": 33.3,
+        "dezimalen": 2,
+        "farbe": "rot",
+        "unten": [
+          "300 g für 9,99 €"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "vs",
+        "sprich": "In der normalen Tüte sind die Gummis fast fünfmal günstiger.",
+        "kopf": "Pro Kilo",
+        "links": {
+          "emoji": "🎁",
+          "name": "Kalender",
+          "farbe": "rot",
+          "wert": 33.3,
+          "dezimalen": 2
+        },
+        "rechts": {
+          "emoji": "🍬",
+          "name": "Tüte (ca.)",
+          "farbe": "gruen",
+          "wert": 7,
+          "unter": "ca. · fast 5× günstiger"
+        },
+        "balken": true
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Pro Türchen zahlst du 42 Cent.",
+        "oben": "Pro Türchen",
+        "wert": 0.42,
+        "dezimalen": 2,
+        "farbe": "gold",
+        "unten": [
+          "für ein paar Gummibärchen 🐻"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.0
+      },
+      {
+        "typ": "liste",
+        "sprich": "Hast du einen Adventskalender? Schreib Ja oder Nein!",
+        "zeilen": [
+          "Hast *du* einen Adventskalender? 🎁",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "titel": "Bar oder Karte: Wer gewinnt an der Kasse?",
+    "thema": "geld",
+    "konzept": "bargeld-vs-karte-anteil-bezahlvorgaenge-umsatz",
+    "caption": "Bar oder Karte – wie zahlt Deutschland wirklich? 💶💳 Die Bundesbank hat nachgezählt. Und du? A oder B 👇",
+    "hashtags": [
+      "#bargeld",
+      "#bezahlen"
+    ],
+    "fuss": "Bundesbank: Zahlungsverhalten in Deutschland 2023 (5.700 Befragte + Zahlungstagebücher) · neueste Studie",
+    "quellen": [
+      "https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungsverhalten-in-deutschland-2023-934828",
+      "https://www.bundesbank.de/de/aufgaben/unbarer-zahlungsverkehr/veroeffentlichungen/newsletter/studie-der-bundesbank-zum-zahlungsverhalten-941082",
+      "https://www.bundesbank.de/de/presse/pressemitteilungen/bargeld-bleibt-am-beliebtesten-kartenzahlungen-legen-zu-665622"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Bar oder Karte? Wie zahlt Deutschland wirklich?",
+        "zeilen": [
+          [
+            "Bar oder",
+            96
+          ],
+          [
+            "*Karte*? 💳",
+            110
+          ],
+          [
+            "Wer gewinnt an der Kasse?",
+            64
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "vs",
+        "sprich": "Jede zweite Zahlung ist noch bar. Die Karte: gut ein Viertel.",
+        "kopf": "Anteil aller Bezahlvorgänge",
+        "links": {
+          "emoji": "💶",
+          "name": "Bargeld",
+          "farbe": "gruen",
+          "wert": 51,
+          "einheit": "%"
+        },
+        "rechts": {
+          "emoji": "💳",
+          "name": "Debitkarte",
+          "farbe": "blau",
+          "wert": 27,
+          "einheit": "%"
+        },
+        "balken": true
+      },
+      {
+        "typ": "vs",
+        "sprich": "Beim Umsatz dreht es sich: Da liegt die Karte vorn.",
+        "kopf": "Anteil am Umsatz",
+        "links": {
+          "emoji": "💶",
+          "name": "Bargeld",
+          "farbe": "gruen",
+          "wert": 26,
+          "einheit": "%"
+        },
+        "rechts": {
+          "emoji": "💳",
+          "name": "Debitkarte",
+          "farbe": "blau",
+          "wert": 32,
+          "einheit": "%"
+        },
+        "balken": true
+      },
+      {
+        "typ": "zahl",
+        "sprich": "2017 wurden sogar drei von vier Zahlungen bar bezahlt.",
+        "oben": "2017 waren noch bar",
+        "wert": 74,
+        "einheit": "%",
+        "farbe": "gold",
+        "unten": [
+          "aller Zahlungen 😳"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.0
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Bar gewinnt. Noch.",
+        "links": {
+          "emoji": "💶",
+          "name": "Bargeld"
+        },
+        "rechts": {
+          "emoji": "💳",
+          "name": "Karte"
+        },
+        "gewinner": "links",
+        "spruch": "Bar gewinnt – *noch*",
+        "stempel": "NOCH VORN"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Bar oder Karte? Schreib A oder B!",
+        "zeilen": [
+          "*A* bar oder *B* Karte? 💶💳",
+          "Schreib *A* oder *B* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "titel": "Gehalt ist da – und arbeitet erst mal 19 Tage für andere",
+    "thema": "geld",
+    "konzept": "sketch-gehalt-ist-da-konsumanteile-monatstage",
+    "caption": "Gehalt ist da 🎉 Aber wie viele Tage im Monat arbeitest du nur für Wohnen, Essen und Fahren? Bleibt bei dir was übrig? JA oder NEIN 👇",
+    "hashtags": [
+      "#gehalt",
+      "#monatsende"
+    ],
+    "fuss": "Destatis, Laufende Wirtschaftsrechnungen 2024: Anteile an den Konsumausgaben · auf 30 Tage gerechnet · erfundene Personen",
+    "quellen": [
+      "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/_Grafik/_Interaktiv/konsumausgaben-bereiche.html",
+      "https://retail-news.de/haushalte-ausgaben-freizeit-sport-kultur-2024/"
+    ],
+    "figuren": {
+      "du": {
+        "haut": "#E8B88A",
+        "haare": "#3B2A1E",
+        "frisur": "kurz",
+        "shirt": "#4FC3F7",
+        "hose": "#3B4252"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "sprich": "Gehalt ist da! Dotchi: Die Miete hat's auch schon gesehen.",
+        "ort": "zimmer",
+        "text": "Monatsende 💶",
+        "figuren": [
+          {
+            "wer": "du",
+            "x": 0.28,
+            "stimmung": "freut",
+            "pose": "jubelt",
+            "sagt": "Gehalt ist da! 🎉"
+          },
+          {
+            "wer": "dotchi",
+            "x": 0.73,
+            "stimmung": "zwinkert",
+            "sagt": "Die *Miete* hat's auch gesehen.",
+            "sagt_ab": 1.4
+          }
+        ]
+      },
+      {
+        "typ": "reihen",
+        "sprich": "Über ein Drittel geht ins Wohnen. Dann Essen und Verkehr.",
+        "kopf": "Anteil deiner Ausgaben",
+        "reihen": [
+          {
+            "name": "🏠 Wohnen",
+            "wert": 36.3,
+            "dezimalen": 1
+          },
+          {
+            "name": "🛒 Essen",
+            "wert": 14.0,
+            "dezimalen": 1
+          },
+          {
+            "name": "🚗 Verkehr",
+            "wert": 13.8,
+            "dezimalen": 1
+          }
+        ],
+        "einheit": "%",
+        "farbe": "orange",
+        "hervor": 1
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Umgerechnet arbeitest du elf Tage nur fürs Wohnen.",
+        "oben": "Vom Monat gehen ans Wohnen",
+        "wert": 11,
+        "einheit": "Tage",
+        "farbe": "orange",
+        "unten": [
+          "Arbeit – *jeden Monat* 🏠"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.0
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Mit Essen und Fahren bist du erst nach 19 Tagen durch.",
+        "oben": "Mit Essen und Verkehr",
+        "wert": 19,
+        "einheit": "Tage",
+        "farbe": "rot",
+        "unten": [
+          "erst danach ist's *deins* 😅"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Spar am Monatsanfang, nicht am Ende.",
+        "links": {
+          "emoji": "🛍️",
+          "name": "Rest sparen"
+        },
+        "rechts": {
+          "emoji": "🐷",
+          "name": "zuerst sparen"
+        },
+        "gewinner": "rechts",
+        "spruch": "*Zuerst* sparen, dann ausgeben"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Bleibt am Monatsende was übrig? Ja oder Nein?",
+        "zeilen": [
+          "Bleibt am Monatsende *was übrig*?",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "titel": "Energie vs. Gastgewerbe: Welche Branche zahlt mehr?",
+    "thema": "geld",
+    "konzept": "gehalt-branchen-energie-vs-gastgewerbe-2025",
+    "caption": "Gleiche Vollzeit, ganz anderes Gehalt: Wie viel zahlt die Energiebranche – und wie viel die Gastro? 💶 Median brutto (Destatis). In welcher Branche arbeitest du? 👇",
+    "hashtags": [
+      "#gehalt",
+      "#gehaltsvergleich"
+    ],
+    "fuss": "Destatis: Median Bruttojahresverdienst Vollzeit 2025 inkl. Sonderzahlungen · Stand 04/2026",
+    "quellen": [
+      "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/04/PD26_113_621.html",
+      "https://www.tageskarte.io/zahlen/detail/medianlohn-steigt-2025-auf-54066-euro-gastgewerbe-mit-niedrigem-verdienstniveau.html"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Welche Branche zahlt mehr als das Doppelte?",
+        "zeilen": [
+          [
+            "Welche Branche",
+            84
+          ],
+          [
+            "zahlt das",
+            84
+          ],
+          [
+            "*Doppelte*? 💶",
+            110
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "vs",
+        "sprich": "Energie: gut 77000 im Jahr. Gastgewerbe: gut 35000.",
+        "kopf": "Median brutto pro Jahr",
+        "links": {
+          "emoji": "⚡",
+          "name": "Energie",
+          "farbe": "blau",
+          "wert": 77522
+        },
+        "rechts": {
+          "emoji": "🍽️",
+          "name": "Gastgewerbe",
+          "farbe": "orange",
+          "wert": 35545
+        },
+        "balken": true
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Das sind fast 42000 Euro Unterschied.",
+        "oben": "Unterschied pro Jahr",
+        "wert": 41977,
+        "farbe": "rot",
+        "unten": [
+          "brutto · gleiche Vollzeit"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Die Mitte aller Vollzeitjobs liegt bei 54000.",
+        "oben": "Mitte aller Branchen",
+        "wert": 54066,
+        "farbe": "gold",
+        "unten": [
+          "Median 2025 · Gastro liegt darunter"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.0
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Die Energie zahlt mehr als das Doppelte.",
+        "links": {
+          "emoji": "⚡",
+          "name": "Energie"
+        },
+        "rechts": {
+          "emoji": "🍽️",
+          "name": "Gastgewerbe"
+        },
+        "gewinner": "links",
+        "spruch": "*2,2-mal* so viel",
+        "stempel": "VERDIENT MEHR"
+      },
+      {
+        "typ": "liste",
+        "sprich": "In welcher Branche arbeitest du? Ein Wort reicht!",
+        "zeilen": [
+          "In welcher *Branche* arbeitest du?",
+          "Ein *Wort* reicht 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "titel": "Plätzchen backen: Was verdienst du pro Stunde?",
+    "thema": "essen",
+    "konzept": "plaetzchen-selbst-backen-vs-baecker-stundenlohn",
+    "caption": "Plätzchen selbst backen oder beim Bäcker kaufen? 🍪 Dotchi rechnet aus, was du pro Stunde in der Küche „verdienst“. Backst du? JA oder NEIN 👇",
+    "hashtags": [
+      "#plätzchen",
+      "#backen"
+    ],
+    "fuss": "Beispielrechnung · Zutaten + Strom ca. 3,50 €/kg · Bäcker 30 €/kg · 2 Std. Arbeit · Mindestlohn 2026: 13,90 €",
+    "quellen": [
+      "https://www.lohnsteuer-kompakt.de/steuerwissen/gesetzlicher-mindestlohn-2026-erhoehung-auf-1390-euro-beschlossen"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Plätzchen selbst backen: Was verdienst du dabei eigentlich?",
+        "zeilen": [
+          [
+            "Was verdienst *du*",
+            84
+          ],
+          [
+            "beim *Plätzchen*-",
+            96
+          ],
+          [
+            "backen? 🍪",
+            96
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "vs",
+        "sprich": "Selbst gebacken: dreieinhalb Euro. Beim Bäcker: rund 30.",
+        "kopf": "1 Kilo Butterplätzchen",
+        "links": {
+          "emoji": "🏠",
+          "name": "selbst gebacken",
+          "farbe": "gruen",
+          "wert": 3.5,
+          "dezimalen": 2
+        },
+        "rechts": {
+          "emoji": "🥨",
+          "name": "vom Bäcker",
+          "farbe": "rot",
+          "wert": 30
+        },
+        "balken": true
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Du sparst gut 26 Euro pro Kilo.",
+        "oben": "Du sparst",
+        "wert": 26.5,
+        "dezimalen": 2,
+        "farbe": "gruen",
+        "unten": [
+          "pro Kilo 🍪"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.0
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Bei zwei Stunden Arbeit: gut 13 Euro pro Stunde.",
+        "oben": "Bei 2 Stunden Arbeit",
+        "wert": 13.25,
+        "einheit": "€/Std.",
+        "dezimalen": 2,
+        "farbe": "gold",
+        "unten": [
+          "knapp unter *Mindestlohn* 😅"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Selbst backen. Der Lohn ist essbar.",
+        "links": {
+          "emoji": "🥨",
+          "name": "Bäcker"
+        },
+        "rechts": {
+          "emoji": "🍪",
+          "name": "selbst backen"
+        },
+        "gewinner": "rechts",
+        "spruch": "Der Lohn ist *essbar*"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Backst du dieses Jahr Plätzchen? Ja oder Nein?",
+        "zeilen": [
+          "Backst *du* dieses Jahr? 🍪",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "titel": "Was kostet ein neuer ICE? Rate mit!",
+    "thema": "geld",
+    "konzept": "preis-raten-ice-zug-kosten-pro-sitzplatz",
+    "caption": "Was kostet eigentlich ein neuer ICE? 🚄 A, B oder C – rate mit, bevor die Zahl kommt! Was hattest du? 👇",
+    "hashtags": [
+      "#ice",
+      "#preisraten"
+    ],
+    "fuss": "Siemens 2022: 43 ICE 3neo für ca. 1,5 Mrd. € · 439 Sitzplätze (DB) · Median-Jahresgehalt 54.066 € (Destatis)",
+    "quellen": [
+      "https://railtech.com/rolling-stock/2022/02/01/deutsche-bahn-orders-43-new-ice-3neo-trains",
+      "https://www.deutschebahn.com/resource/blob/10637962/4a75e6c9d1095461ecd41202c9a2c792/Download-Faktenblatt-ICE-3neo-data.pdf",
+      "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/04/PD26_113_621.html"
+    ],
+    "szenen": [
+      {
+        "typ": "raten",
+        "sprich": "Was kostet ein neuer ICE? Du hast fünf Sekunden.",
+        "frage": "Was kostet ein neuer *ICE*?",
+        "emoji": "🚄",
+        "optionen": [
+          "12 Mio. €",
+          "35 Mio. €",
+          "90 Mio. €"
+        ],
+        "richtig": "B"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Rund 35 Millionen Euro pro Zug.",
+        "oben": "Ein ICE 3neo kostet rund",
+        "wert": 35,
+        "einheit": "Mio. €",
+        "farbe": "gold",
+        "unten": [
+          "43 Züge für 1,5 Milliarden €"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Pro Sitzplatz knapp 80000 Euro.",
+        "oben": "Pro Sitzplatz",
+        "wert": 79462,
+        "farbe": "rot",
+        "unten": [
+          "bei 439 Plätzen 🪑"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.0
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Mit mittlerem Gehalt arbeitest du 645 Jahre dafür.",
+        "oben": "Mit mittlerem Gehalt",
+        "wert": 645,
+        "einheit": "Jahre",
+        "farbe": "lila",
+        "unten": [
+          "arbeitest du für *einen* Zug"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.2
+      },
+      {
+        "typ": "liste",
+        "sprich": "Was hattest du getippt? A, B oder C?",
+        "zeilen": [
+          "Was hattest *du*? 🚄",
+          "Schreib *A*, *B* oder *C* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "titel": "Deutschlandticket Teil 1/2: Von 9 € auf 66,80 €",
+    "thema": "geld",
+    "konzept": "deutschlandticket-preisgeschichte-9-bis-66-80",
+    "caption": "Teil 1/2 – Vom 9-Euro-Ticket zum Deutschlandticket für 66,80 € ab Januar 🎫 Wie stark ist der Preis gestiegen? Hast du eins? JA oder NEIN 👇",
+    "hashtags": [
+      "#deutschlandticket",
+      "#öpnv"
+    ],
+    "fuss": "Koordinierungsrat 30.9.2026: 66,80 € ab 1.1.2027 · 9-€-Ticket 6–8/2022 · Tank: Beispiel 50 l × 1,70 €",
+    "quellen": [
+      "https://www.zdfheute.de/politik/deutschland/deutschlandticket-preis-2027-regionalverkehr-nahverkehr-100.html",
+      "https://www.mobiflip.de/?p=491441",
+      "https://www.adac.de/news/deutschlandticket/"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Deutschlandticket, Teil eins: Von neun Euro auf 66 Euro 80?",
+        "zeilen": [
+          [
+            "*TEIL 1/2*",
+            60
+          ],
+          [
+            "Von *9 €*",
+            110
+          ],
+          [
+            "auf 66,80 €? 🎫",
+            88
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "reihen",
+        "sprich": "Seitdem ging es nur nach oben: ab Januar fast 67 Euro.",
+        "kopf": "Monatspreis",
+        "reihen": [
+          {
+            "name": "2022 · 9-€-Ticket",
+            "wert": 9
+          },
+          {
+            "name": "2023",
+            "wert": 49
+          },
+          {
+            "name": "2025",
+            "wert": 58
+          },
+          {
+            "name": "2026",
+            "wert": 63
+          },
+          {
+            "name": "ab 2027",
+            "wert": 66.8
+          }
+        ],
+        "einheit": "€",
+        "farbe": "rot",
+        "hervor": 5
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Das sind 642 Prozent mehr als 2022.",
+        "oben": "Seit dem 9-€-Ticket",
+        "wert": 642,
+        "einheit": "%",
+        "farbe": "rot",
+        "unten": [
+          "teurer 😳"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Im Jahr gut 800 Euro. Pro Tag zwei Euro 20.",
+        "oben": "Ab 2027 im Jahr",
+        "wert": 801.6,
+        "dezimalen": 2,
+        "farbe": "gold",
+        "unten": [
+          "2,20 € pro Tag"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.0
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Immer noch billiger als eine Tankfüllung.",
+        "links": {
+          "emoji": "⛽",
+          "name": "1 Tankfüllung"
+        },
+        "rechts": {
+          "emoji": "🎫",
+          "name": "1 Monat Ticket"
+        },
+        "gewinner": "rechts",
+        "spruch": "Billiger als *eine* Tankfüllung",
+        "stempel": "GÜNSTIGER"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Teil zwei morgen: Lohnt es sich noch? Hast du eins? Ja oder Nein?",
+        "zeilen": [
+          "Teil 2 morgen: *Lohnt es sich noch?* 👀",
+          "Hast du eins? *JA* oder *NEIN*"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "titel": "Motor laufen lassen beim Eiskratzen: 80 € Bußgeld",
+    "thema": "geld",
+    "konzept": "winter-eiskratzen-motor-laufen-guckloch-bussgeld",
+    "caption": "Motor an, Heizung an, Scheibe kratzen – darf man das eigentlich? 🧊🚗 Und was kostet das Guckloch? Lässt du den Motor laufen? JA oder NEIN 👇",
+    "hashtags": [
+      "#eiskratzen",
+      "#autofahren"
+    ],
+    "fuss": "Bußgeldkatalog: Nr. 117 Motor unnötig laufen lassen 80 € (seit 11/2021) · Nr. 107.1 Sicht 10 €, mit Unfall 35 €",
+    "quellen": [
+      "https://www.gesetze-im-internet.de/bkatv_2013/BJNR049800013.html",
+      "https://www.bussgeldkatalog.org/motor-laufen-lassen/",
+      "https://www.heidelberg24.de/verbraucher/guckloch-als-kostenfalle-warum-autofahrer-scheiben-komplett-freikratzen-muessen-zr-94087818.html"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Motor an, während du kratzt? Das kann teuer werden.",
+        "zeilen": [
+          [
+            "Motor an",
+            100
+          ],
+          [
+            "beim *Eiskratzen*? 🧊",
+            84
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Das kostet 80 Euro. Früher waren es zehn.",
+        "oben": "Motor unnötig laufen lassen",
+        "wert": 80,
+        "farbe": "rot",
+        "unten": [
+          "Bußgeld · seit 2021 (vorher 10 €)"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "genervt",
+        "min": 3.2
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Nur ein Guckloch? Zehn Euro, mit Unfall 35.",
+        "oben": "Nur ein Guckloch gekratzt",
+        "wert": 10,
+        "farbe": "orange",
+        "unten": [
+          "mit Unfall: 35 €"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.0
+      },
+      {
+        "typ": "liste",
+        "sprich": "Frei sein müssen alle Scheiben und die Spiegel.",
+        "kopf": "Frei sein müssen",
+        "zeilen": [
+          "🪟 Frontscheibe",
+          "🚪 Seitenscheiben",
+          "🪞 Außenspiegel"
+        ],
+        "abstand": 0.6
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Erst kratzen, dann starten.",
+        "links": {
+          "emoji": "🚗",
+          "name": "Motor an"
+        },
+        "rechts": {
+          "emoji": "🧤",
+          "name": "erst kratzen"
+        },
+        "gewinner": "rechts",
+        "spruch": "Erst kratzen, *dann* starten"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Lässt du den Motor laufen? Ja oder Nein?",
+        "zeilen": [
+          "Lässt *du* den Motor laufen? 🚗",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "titel": "Wie viel hast du schon verdient? Nach Alter",
+    "thema": "geld",
+    "konzept": "nach-alter-schon-verdient-median-2025",
+    "caption": "Wie viel hast du in deinem Leben schon verdient? 💶 Gerechnet mit dem mittleren Gehalt je Altersgruppe (Bundesagentur für Arbeit). Wie alt bist du? 👇",
+    "hashtags": [
+      "#gehalt",
+      "#nachalter"
+    ],
+    "fuss": "Beispielrechnung · BA-Median 2025 je Alter: 3.202 € / 4.286 € / 4.362 € · Vollzeit ab 20 · ohne Erhöhungen",
+    "quellen": [
+      "https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen",
+      "https://www.heidelberg24.de/verbraucher/welches-gehalt-in-wahrheit-fuer-die-deutsche-mittelschicht-reicht-zr-94561726.html"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Wie viel hast du in deinem Leben schon verdient?",
+        "zeilen": [
+          [
+            "Wie viel hast *du*",
+            84
+          ],
+          [
+            "schon *verdient*? 💶",
+            96
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "reihen",
+        "sprich": "Mit 30 knapp eine halbe Million. Mit 50 fast anderthalb.",
+        "kopf": "Brutto verdient seit 20",
+        "reihen": [
+          {
+            "name": "mit 25",
+            "wert": 192120
+          },
+          {
+            "name": "mit 30",
+            "wert": 449280
+          },
+          {
+            "name": "mit 40",
+            "wert": 963600
+          },
+          {
+            "name": "mit 50",
+            "wert": 1477920
+          }
+        ],
+        "farbe": "gruen",
+        "unten": "Wie alt bist *du*? 👀"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Bis zur Rente über zwei Komma drei Millionen.",
+        "oben": "Bis zur Rente mit 67",
+        "wert": 2363208,
+        "farbe": "gold",
+        "unten": [
+          "brutto · ohne Erhöhungen"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "vs",
+        "sprich": "Aber ab 55 gibt es nur 76 Euro mehr im Monat.",
+        "kopf": "Median brutto im Monat",
+        "links": {
+          "emoji": "🧑",
+          "name": "25 bis 54",
+          "farbe": "blau",
+          "wert": 4286
+        },
+        "rechts": {
+          "emoji": "🧓",
+          "name": "ab 55",
+          "farbe": "lila",
+          "wert": 4362
+        },
+        "balken": true
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Verhandle früh. Später wächst es kaum.",
+        "links": {
+          "emoji": "🚀",
+          "name": "früh"
+        },
+        "rechts": {
+          "emoji": "🐢",
+          "name": "später"
+        },
+        "gewinner": "links",
+        "spruch": "Der große Sprung kommt *früh*"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Wie alt bist du? Schreib dein Alter!",
+        "zeilen": [
+          "Wie alt bist *du*? 🎂",
+          "Schreib dein *Alter* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "titel": "Deutschlandticket Teil 2/2: Ab wie vielen Fahrten lohnt es sich?",
+    "thema": "geld",
+    "konzept": "deutschlandticket-2027-ab-wie-vielen-fahrten",
+    "caption": "Teil 2/2 – Das Deutschlandticket wird ab Januar teurer: Ab wie vielen Fahrten lohnt es sich noch? 🎫 Fährst du genug? JA oder NEIN 👇",
+    "hashtags": [
+      "#deutschlandticket",
+      "#sparen"
+    ],
+    "fuss": "Beispielrechnung · Einzelfahrt 3,50 € (je nach Stadt anders) · 66,80 € ab 1.1.2027 · 2 Fahrten pro Arbeitstag",
+    "quellen": [
+      "https://www.zdfheute.de/politik/deutschland/deutschlandticket-preis-2027-regionalverkehr-nahverkehr-100.html",
+      "https://www.berliner-kurier.de/article/deutschlandticket-lohnt-sich-rechner-einzelfahrschein-10532827"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Teil zwei: Lohnt sich das Deutschlandticket überhaupt noch?",
+        "zeilen": [
+          [
+            "*TEIL 2/2*",
+            60
+          ],
+          [
+            "Lohnt sich",
+            96
+          ],
+          [
+            "das Ticket *noch*? 🎫",
+            84
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "vs",
+        "sprich": "66 Euro 80 im Monat gegen dreieinhalb Euro pro Fahrt.",
+        "kopf": "Was kostet was?",
+        "links": {
+          "emoji": "🎫",
+          "name": "Ticket/Monat",
+          "farbe": "blau",
+          "wert": 66.8,
+          "dezimalen": 2
+        },
+        "rechts": {
+          "emoji": "🎟️",
+          "name": "1 Einzelfahrt",
+          "farbe": "gold",
+          "wert": 3.5,
+          "dezimalen": 2,
+          "unter": "Beispielpreis"
+        },
+        "balken": true
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Ab 20 Fahrten im Monat lohnt es sich.",
+        "oben": "Es lohnt sich ab",
+        "wert": 20,
+        "einheit": "Fahrten",
+        "farbe": "gruen",
+        "unten": [
+          "im Monat",
+          "= 10 Tage hin und zurück"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Wer jeden Arbeitstag pendelt, spart gut 73 Euro.",
+        "oben": "Pendeln an 20 Arbeitstagen",
+        "wert": 73.2,
+        "dezimalen": 2,
+        "farbe": "gruen",
+        "unten": [
+          "gespart – *jeden Monat*"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.0
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Für Pendler lohnt es sich weiter.",
+        "links": {
+          "emoji": "🎟️",
+          "name": "Einzeltickets"
+        },
+        "rechts": {
+          "emoji": "🎫",
+          "name": "D-Ticket"
+        },
+        "gewinner": "rechts",
+        "spruch": "Ab *20 Fahrten* ein Muss"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Fährst du mehr als 20-mal im Monat? Ja oder Nein?",
+        "zeilen": [
+          "Mehr als *20 Fahrten* im Monat?",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "titel": "Umtausch im Laden: Darauf hast du kein Recht",
+    "thema": "geld",
+    "konzept": "umtausch-laden-kulanz-vs-online-widerruf",
+    "caption": "Geschenk gefällt nicht – kannst du es im Laden einfach umtauschen? 🎁 Was viele falsch glauben. Wusstest du das? JA oder NEIN 👇",
+    "hashtags": [
+      "#umtausch",
+      "#weihnachtsgeschenke"
+    ],
+    "fuss": "Verbraucherzentrale: kein gesetzliches Umtauschrecht für einwandfreie Ware im Laden · online 14 Tage Widerruf",
+    "quellen": [
+      "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/umtausch-und-reklamation-unerwuenschter-oder-defekter-geschenke-10498",
+      "https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/weihnachtsgeschenke-umtauschen-ihre-rechte-und-wichtige-tipps-120009"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Geschenk gefällt nicht? Im Laden hast du kein Recht auf Umtausch.",
+        "zeilen": [
+          [
+            "Umtausch",
+            100
+          ],
+          [
+            "im Laden?",
+            84
+          ],
+          [
+            "*Kein Recht!* 🎁",
+            100
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "vs",
+        "sprich": "Im Laden: null Tage. Online: 14 Tage Widerrufsrecht.",
+        "kopf": "Ware ok, gefällt nur nicht",
+        "links": {
+          "emoji": "🏬",
+          "name": "im Laden",
+          "farbe": "rot",
+          "wert": 0,
+          "einheit": "Tage",
+          "unter": "nur Kulanz"
+        },
+        "rechts": {
+          "emoji": "📦",
+          "name": "online",
+          "farbe": "gruen",
+          "wert": 14,
+          "einheit": "Tage",
+          "unter": "Widerrufsrecht"
+        },
+        "balken": true
+      },
+      {
+        "typ": "liste",
+        "sprich": "Online ausgenommen: zum Beispiel Blumen, Essen und Tickets.",
+        "kopf": "Online kein Widerruf bei",
+        "zeilen": [
+          "💐 Blumen",
+          "🍫 Lebensmittel",
+          "🎟️ Tickets"
+        ],
+        "abstand": 0.6
+      },
+      {
+        "typ": "liste",
+        "sprich": "Tipp: Lass dir den Umtausch auf den Bon schreiben.",
+        "kopf": "Tipp beim Kauf",
+        "zeilen": [
+          "🧾 Umtausch *auf den Bon*",
+          "📅 mit Frist bis nach Weihnachten"
+        ],
+        "abstand": 0.7
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Erst Umtausch klären, dann kaufen.",
+        "links": {
+          "emoji": "🏬",
+          "name": "Kulanz"
+        },
+        "rechts": {
+          "emoji": "🧾",
+          "name": "Umtausch auf Bon"
+        },
+        "gewinner": "rechts",
+        "spruch": "*Bon* sichern, Ärger sparen"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Wusstest du das? Schreib Ja oder Nein!",
+        "zeilen": [
+          "Wusstest *du* das? 🎁",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "titel": "Erstes eigenes Smartphone: Kinder heute im Schnitt mit 9",
+    "thema": "technik",
+    "konzept": "erstes-smartphone-alter-kinder-bitkom",
+    "caption": "Wie alt warst du bei deinem ersten eigenen Handy? 📱 Und wann bekommen Kinder heute eins (Bitkom)? Schreib dein Alter 👇",
+    "hashtags": [
+      "#smartphone",
+      "#weihnachten"
+    ],
+    "fuss": "Bitkom-Elternstudie 2025 (1.004 Eltern von 6- bis 18-Jährigen) · Besitz nach Alter: Bitkom-Umfrage 12/2024",
+    "quellen": [
+      "https://www.bitkom.org/sites/main/files/2026-01/bitkom-studienbericht-eltern-2025.pdf",
+      "https://www.teltarif.de/arch/2024/kw49/s97292.html"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Wie alt warst du bei deinem ersten eigenen Smartphone?",
+        "zeilen": [
+          [
+            "Erstes *Handy*:",
+            100
+          ],
+          [
+            "Wie alt warst du? 📱",
+            80
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Heute bekommen Kinder es im Schnitt mit neun.",
+        "oben": "Erstes eigenes Smartphone heute",
+        "wert": 9,
+        "einheit": "Jahre",
+        "farbe": "blau",
+        "unten": [
+          "im Schnitt · Bitkom 2025"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Mitbenutzen dürfen sie schon mit sieben.",
+        "oben": "Mitbenutzen schon ab",
+        "wert": 7,
+        "einheit": "Jahre",
+        "farbe": "lila",
+        "unten": [
+          "im Schnitt"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.0
+      },
+      {
+        "typ": "reihen",
+        "sprich": "Mit zehn bis zwölf haben drei von vier ein eigenes.",
+        "kopf": "Eigenes Smartphone",
+        "reihen": [
+          {
+            "name": "10–12 Jahre",
+            "wert": 76
+          },
+          {
+            "name": "13–15 Jahre",
+            "wert": 90
+          },
+          {
+            "name": "ab 16",
+            "wert": 95
+          }
+        ],
+        "einheit": "%",
+        "farbe": "blau"
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Kinder heute sind früher dran als du.",
+        "links": {
+          "emoji": "🧒",
+          "name": "Kinder heute"
+        },
+        "rechts": {
+          "emoji": "🧑",
+          "name": "du damals"
+        },
+        "gewinner": "links",
+        "spruch": "Heute *früher* dran",
+        "stempel": "FRÜHER DRAN"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Wie alt warst du bei deinem ersten Handy? Schreib das Alter!",
+        "zeilen": [
+          "Dein erstes Handy – mit wie viel? 📱",
+          "Schreib dein *Alter* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "titel": "Was verdienen Akademiker in Deutschland? Rate mit!",
+    "thema": "geld",
+    "konzept": "preis-raten-gehalt-akademiker-vs-ausbildung-2025",
+    "caption": "Was verdienen Akademiker in Deutschland – im Mittel, brutto, Vollzeit? 🎓 A, B oder C? Und was bringt die Ausbildung? Hast du studiert? 👇",
+    "hashtags": [
+      "#gehalt",
+      "#preisraten"
+    ],
+    "fuss": "Bundesagentur für Arbeit: Median brutto, Vollzeit, 2025 · ohne Abschluss / Berufsabschluss / akademisch · Stand 07/2026",
+    "quellen": [
+      "https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen",
+      "https://web.de/magazine/wirtschaft/verdienstluecke-deutschen-auslaendern-bleibt-gross-42639638"
+    ],
+    "szenen": [
+      {
+        "typ": "raten",
+        "sprich": "Was verdienen Akademiker im Mittel? Du hast fünf Sekunden.",
+        "frage": "Was verdienen *Akademiker* im Mittel?",
+        "emoji": "🎓",
+        "optionen": [
+          "6.100 €",
+          "4.900 €",
+          "7.600 €"
+        ],
+        "richtig": "A"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Gut 6100 Euro brutto im Monat.",
+        "oben": "Median brutto, Vollzeit",
+        "wert": 6146,
+        "farbe": "gold",
+        "unten": [
+          "im Monat · 2025"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "reihen",
+        "sprich": "Mit Ausbildung gut 4000. Ohne Abschluss gut 3100.",
+        "kopf": "Median brutto im Monat",
+        "reihen": [
+          {
+            "name": "Studium",
+            "wert": 6146
+          },
+          {
+            "name": "Ausbildung",
+            "wert": 4069
+          },
+          {
+            "name": "ohne Abschluss",
+            "wert": 3133
+          }
+        ],
+        "farbe": "blau",
+        "hervor": 1
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Das Studium bringt gut 2000 Euro mehr im Monat.",
+        "oben": "Studium vs. Ausbildung",
+        "wert": 2077,
+        "farbe": "gruen",
+        "unten": [
+          "mehr – *jeden Monat*"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.0
+      },
+      {
+        "typ": "liste",
+        "sprich": "Hast du studiert? Schreib Ja oder Nein!",
+        "zeilen": [
+          "Hast *du* studiert? 🎓",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "titel": "Weihnachtskarte verschicken: 64 % teurer als 2013",
+    "thema": "geld",
+    "konzept": "weihnachtskarte-briefporto-2012-vs-2026",
+    "caption": "Was kostet es eigentlich, eine Weihnachtskarte im Umschlag zu verschicken? ✉️ Und wie viel war es vor ein paar Jahren? Verschickst du noch Karten? 👇",
+    "hashtags": [
+      "#weihnachtskarten",
+      "#porto"
+    ],
+    "fuss": "Deutsche Post, Standardbrief: 0,55 € bis 2012, 0,58 € 2013, 0,95 € seit 1.1.2025 · Stand 11/2026",
+    "quellen": [
+      "https://www.t-online.de/finanzen/aktuelles/id_100530008/porto-steigt-standardbrief-und-postkarte-kosten-95-cent.html",
+      "https://www.stuttgarter-zeitung.de/panorama/briefmarke-ob-die-preise-fuer-porto-ab-2026-teurer-werden-78448588.html",
+      "https://group.dhl.com/de/presse/pressemitteilungen/2021/neues-briefporto-ab-1-januar-2022-bestaetigt.html"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Was kostet es, eine Weihnachtskarte zu verschicken?",
+        "zeilen": [
+          [
+            "Was kostet *eine*",
+            84
+          ],
+          [
+            "*Weihnachtskarte*? ✉️",
+            90
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "reihen",
+        "sprich": "2012 noch 55 Cent. Heute 95 Cent.",
+        "kopf": "Porto Standardbrief",
+        "reihen": [
+          {
+            "name": "2012",
+            "wert": 0.55,
+            "dezimalen": 2
+          },
+          {
+            "name": "2016",
+            "wert": 0.7,
+            "dezimalen": 2
+          },
+          {
+            "name": "2019",
+            "wert": 0.8,
+            "dezimalen": 2
+          },
+          {
+            "name": "2022",
+            "wert": 0.85,
+            "dezimalen": 2
+          },
+          {
+            "name": "2026",
+            "wert": 0.95,
+            "dezimalen": 2
+          }
+        ],
+        "einheit": "€",
+        "farbe": "rot",
+        "hervor": 5
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Seit 2013 sind das 64 Prozent mehr.",
+        "oben": "Seit 2013",
+        "wert": 64,
+        "einheit": "%",
+        "farbe": "rot",
+        "unten": [
+          "teurer ✉️"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "zahl",
+        "sprich": "25 Karten kosten fast 24 Euro Porto.",
+        "oben": "25 Karten an Familie & Freunde",
+        "wert": 23.75,
+        "dezimalen": 2,
+        "farbe": "gold",
+        "unten": [
+          "nur fürs Porto 💌"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.0
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Trotzdem: Für 95 Cent Freude im Briefkasten.",
+        "links": {
+          "emoji": "✉️",
+          "name": "Karte per Post"
+        },
+        "rechts": {
+          "emoji": "📱",
+          "name": "Nachricht"
+        },
+        "gewinner": "links",
+        "spruch": "*95 Cent* Freude im Briefkasten"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Verschickst du noch Weihnachtskarten? Ja oder Nein?",
+        "zeilen": [
+          "Verschickst *du* noch Karten? ✉️",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "titel": "Resturlaub verfällt nicht einfach – und ist fast 1.000 € wert",
+    "thema": "geld",
+    "konzept": "resturlaub-verfall-hinweispflicht-wert-urlaubstag",
+    "caption": "Verfällt dein Resturlaub an Silvester? 🏖️ Nicht unbedingt – und so viel ist ein Urlaubstag wert. Hast du noch Resturlaub? JA oder NEIN 👇",
+    "hashtags": [
+      "#resturlaub",
+      "#arbeitsrecht"
+    ],
+    "fuss": "BAG 19.2.2019 (9 AZR 541/15): Hinweispflicht des Arbeitgebers · Wert: Median 4.217 € × 3 ÷ 65 Arbeitstage",
+    "quellen": [
+      "https://www.tk.de/firmenkunden/service/fachthemen/jahreswechsel/resturlaub-im-folgejahr-hinweise-arbeitgeber-2119050",
+      "https://www.ihk.de/karlsruhe/fachthemen/recht/arbeitsrecht/bestehende-arbeitsverhaeltnisse/resturlaub-zum-jahreswechsel-6937648",
+      "https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Dein Resturlaub verfällt an Silvester? Nicht unbedingt.",
+        "zeilen": [
+          [
+            "Resturlaub",
+            100
+          ],
+          [
+            "*weg* an Silvester? 🏖️",
+            80
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Er verfällt nur, wenn dein Arbeitgeber dich vorher warnt.",
+        "kopf": "Verfällt nur, wenn der Chef",
+        "zeilen": [
+          "📩 dich *rechtzeitig* hinweist",
+          "⏰ und die Frist nennt"
+        ],
+        "abstand": 0.7
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Ein Urlaubstag ist im Mittel rund 195 Euro wert.",
+        "oben": "Ein Urlaubstag ist rund",
+        "wert": 195,
+        "farbe": "gruen",
+        "unten": [
+          "brutto · bei mittlerem Gehalt"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Fünf Tage Resturlaub? Fast 1000 Euro.",
+        "oben": "5 Tage Resturlaub",
+        "wert": 973,
+        "farbe": "gold",
+        "unten": [
+          "brutto – *nicht verschenken*"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.0
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Nimm ihn – oder frag nach.",
+        "links": {
+          "emoji": "🤷",
+          "name": "verfallen"
+        },
+        "rechts": {
+          "emoji": "🏖️",
+          "name": "nehmen"
+        },
+        "gewinner": "rechts",
+        "spruch": "Urlaub *nehmen*, nicht schenken"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Hast du noch Resturlaub? Ja oder Nein?",
+        "zeilen": [
+          "Hast *du* noch Resturlaub? 🏖️",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "titel": "Gehalt Österreich vs. Deutschland: Wer verdient mehr?",
+    "thema": "geld",
+    "konzept": "gehalt-median-oesterreich-vs-deutschland-14-gehaelter",
+    "caption": "Österreich oder Deutschland: Wo verdient man in Vollzeit mehr? 💶 Median brutto aus beiden Statistikämtern. Würdest du rüberziehen? JA oder NEIN 👇",
+    "hashtags": [
+      "#gehalt",
+      "#österreich"
+    ],
+    "fuss": "Median brutto Vollzeit 2024: Statistik Austria (ganzjährig) 55.678 €, Destatis 52.159 € · verschiedene Erhebungen",
+    "quellen": [
+      "https://www.statistik.at/statistiken/bevoelkerung-und-soziales/einkommen-und-soziale-lage/jaehrliche-personeneinkommen",
+      "https://www.ams.at/arbeitsuchende/topicliste/durchschnittsgehalt-oesterreich",
+      "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/04/PD25_134_621.html"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Österreich oder Deutschland: Wo verdient man mehr?",
+        "zeilen": [
+          [
+            "Österreich",
+            96
+          ],
+          [
+            "vs. *Deutschland*:",
+            84
+          ],
+          [
+            "Wer verdient mehr? 💶",
+            72
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "vs",
+        "sprich": "Österreich: gut 55000. Deutschland: gut 52000.",
+        "kopf": "Median brutto pro Jahr",
+        "links": {
+          "emoji": "🏔️",
+          "name": "Österreich",
+          "farbe": "rot",
+          "wert": 55678
+        },
+        "rechts": {
+          "emoji": "🥨",
+          "name": "Deutschland",
+          "farbe": "gold",
+          "wert": 52159
+        },
+        "balken": true
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Österreich liegt gut 3500 Euro vorn.",
+        "oben": "Österreich vorn um",
+        "wert": 3519,
+        "farbe": "gruen",
+        "unten": [
+          "brutto im Jahr · +6,7 %"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.0
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Und es kommt meist in 14 Gehältern statt zwölf.",
+        "oben": "In Österreich üblich",
+        "wert": 14,
+        "einheit": "Gehälter",
+        "farbe": "gold",
+        "unten": [
+          "Urlaubs- + Weihnachtsgeld per Tarif"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Österreich verdient mehr.",
+        "links": {
+          "emoji": "🏔️",
+          "name": "Österreich"
+        },
+        "rechts": {
+          "emoji": "🥨",
+          "name": "Deutschland"
+        },
+        "gewinner": "links",
+        "spruch": "*14-mal* im Jahr Gehalt",
+        "stempel": "VERDIENT MEHR"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Würdest du nach Österreich ziehen? Ja oder Nein?",
+        "zeilen": [
+          "Würdest *du* rüberziehen? 🏔️",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "titel": "Nikolaus-Schokolade: Die Tafel kostet 67 % mehr als 2020",
+    "thema": "essen",
+    "konzept": "schokolade-tafel-preis-2020-vs-2026",
+    "caption": "Nikolaus kommt 🎅 Wie viel teurer ist Schokolade seit 2020 geworden – und wo wird sie gerade billiger? Was kommt in deinen Stiefel? 👇",
+    "hashtags": [
+      "#nikolaus",
+      "#schokolade"
+    ],
+    "fuss": "Destatis (via dpa): Tafel Schokolade 10/2026 vs. 2020 · dpa: 5 Weihnachts-Eigenmarken Ø −21,4 % ggü. 2025",
+    "quellen": [
+      "https://www.stuttgarter-zeitung.de/wirtschaft/suesswaren-warum-schoko-weihnachtsmaenner-weiterhin-so-teuer-sind-79702868.html",
+      "https://www.berliner-kurier.de/article/schoko-weihnachtsmaenner-warum-sie-so-teuer-bleiben-10598778"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Nikolaus kommt. Aber wie viel teurer ist Schokolade geworden?",
+        "zeilen": [
+          [
+            "Wie viel teurer",
+            84
+          ],
+          [
+            "ist deine",
+            84
+          ],
+          [
+            "*Schokolade*? 🍫",
+            104
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Eine Tafel kostet 67 Prozent mehr als 2020.",
+        "oben": "Tafel Schokolade vs. 2020",
+        "wert": 67,
+        "einheit": "%",
+        "farbe": "rot",
+        "unten": [
+          "teurer · Oktober 2026"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Riegel und andere Schokoprodukte: sogar 78 Prozent.",
+        "oben": "Riegel & Co. vs. 2020",
+        "wert": 78,
+        "einheit": "%",
+        "farbe": "rot",
+        "unten": [
+          "teurer"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.0
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Weihnachts-Eigenmarken sind dafür gut 21 Prozent billiger als 2025.",
+        "oben": "Weihnachts-Eigenmarken",
+        "wert": 21.4,
+        "einheit": "%",
+        "dezimalen": 1,
+        "farbe": "gruen",
+        "unten": [
+          "*billiger* als 2025 🎅"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.0
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Der Nikolaus merkt keinen Unterschied.",
+        "links": {
+          "emoji": "🏷️",
+          "name": "Markenware"
+        },
+        "rechts": {
+          "emoji": "🛒",
+          "name": "Eigenmarke"
+        },
+        "gewinner": "rechts",
+        "spruch": "Der Nikolaus merkt's *nicht*",
+        "stempel": "GÜNSTIGER"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Was kommt in deinen Stiefel? Schoki oder Mandarine? A oder B!",
+        "zeilen": [
+          "*A* Schoki oder *B* Mandarine? 🎅",
+          "Schreib *A* oder *B* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "titel": "Winterreifen: Es gibt kein Datum – aber 60 € Bußgeld",
+    "thema": "geld",
+    "konzept": "winterreifen-kein-datum-situativ-bussgeld",
+    "caption": "Ab wann brauchst du eigentlich Winterreifen? ❄️ Die meisten nennen ein Datum – das Gesetz nicht. Hast du schon gewechselt? JA oder NEIN 👇",
+    "hashtags": [
+      "#winterreifen",
+      "#autofahren"
+    ],
+    "fuss": "§ 2 Abs. 3a StVO: Pflicht bei winterlichen Straßen · Bußgeld 60–120 € + 1 Punkt, Halter 75 € · Stand 11/2026",
+    "quellen": [
+      "https://www.huk.de/fahrzeuge/ratgeber/news/sommerreifen-im-winter-strafen.html",
+      "https://www.bussgeldkatalog.org/sommerreifen-im-winter/",
+      "https://www.netzwelt.de/news/259373-irrtum-winterreifenpflicht-oktober-ab-sommerreifen-wirklich-bussgeld-punkt-drohen.html"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Ab wann brauchst du Winterreifen? Es gibt kein festes Datum.",
+        "zeilen": [
+          [
+            "Ab wann",
+            84
+          ],
+          [
+            "*Winterreifen*?",
+            100
+          ],
+          [
+            "Es gibt kein Datum ❄️",
+            72
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Pflicht ist bei Glätte, Schnee und Matsch. Egal welcher Monat.",
+        "kopf": "Pflicht bei",
+        "zeilen": [
+          "🧊 Glatteis & Reifglätte",
+          "❄️ Schnee & Schneematsch"
+        ],
+        "abstand": 0.7
+      },
+      {
+        "typ": "reihen",
+        "sprich": "Mit Sommerreifen: 60 Euro und ein Punkt. Mit Unfall 120.",
+        "kopf": "Sommerreifen bei Glätte",
+        "reihen": [
+          {
+            "name": "erwischt",
+            "wert": 60
+          },
+          {
+            "name": "behindert",
+            "wert": 80
+          },
+          {
+            "name": "gefährdet",
+            "wert": 100
+          },
+          {
+            "name": "Unfall",
+            "wert": 120
+          }
+        ],
+        "einheit": "€",
+        "farbe": "rot",
+        "hervor": 4,
+        "unten": "+ *1 Punkt* in Flensburg"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Wer sein Auto so fahren lässt, zahlt 75 Euro.",
+        "oben": "Auch der Halter zahlt",
+        "wert": 75,
+        "farbe": "rot",
+        "unten": [
+          "+ 1 Punkt"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "genervt",
+        "min": 3.2
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Faustregel: Oktober bis Ostern.",
+        "links": {
+          "emoji": "☀️",
+          "name": "Sommerreifen"
+        },
+        "rechts": {
+          "emoji": "❄️",
+          "name": "Winterreifen"
+        },
+        "gewinner": "rechts",
+        "spruch": "Von *O bis O* – als Faustregel"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Hast du schon gewechselt? Ja oder Nein?",
+        "zeilen": [
+          "Schon *gewechselt*? ❄️",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "titel": "Echter Baum oder Plastikbaum: Erst nach 11 Jahren gleichauf",
+    "thema": "alltag",
+    "konzept": "weihnachtsbaum-echt-vs-plastik-co2-jahre",
+    "caption": "Echter Weihnachtsbaum oder Plastikbaum – was ist besser fürs Klima? 🎄 Wie lange muss ein Plastikbaum stehen, bis er gewinnt? Team A oder B? 👇",
+    "hashtags": [
+      "#weihnachtsbaum",
+      "#klima"
+    ],
+    "fuss": "Carbon Trust (via Euronews): 2-m-Plastikbaum ca. 40 kg CO2, echter Baum 3,5 kg · Preis: Verbände-Prognose 2026",
+    "quellen": [
+      "https://de.euronews.com/2023/12/22/das-jahrliche-dilemma-echter-weihnachtsbaum-oder-lieber-einer-aus-pvc",
+      "https://utopia.de/ratgeber/weihnachtsbaum-kaufen-echt-oder-plastik-was-ist-nachhaltiger_617884/",
+      "https://ms-aktuell.de/finanzen/weihnachtsbaum-preise-11-10-2026/"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Echter Baum oder Plastikbaum: Was ist besser?",
+        "zeilen": [
+          [
+            "Echter Baum",
+            96
+          ],
+          [
+            "oder *Plastik*? 🎄",
+            96
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "vs",
+        "sprich": "Echt: dreieinhalb Kilo CO2. Plastik: 40 Kilo.",
+        "kopf": "CO2 pro Baum, 2 Meter",
+        "links": {
+          "emoji": "🎄",
+          "name": "echt",
+          "farbe": "gruen",
+          "wert": 3.5,
+          "einheit": "kg",
+          "dezimalen": 1
+        },
+        "rechts": {
+          "emoji": "🛍️",
+          "name": "Plastik",
+          "farbe": "rot",
+          "wert": 40,
+          "einheit": "kg"
+        },
+        "balken": true
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Fürs Klima lohnt sich Plastik erst nach über elf Jahren.",
+        "oben": "Plastik gewinnt erst nach",
+        "wert": 11,
+        "einheit": "Jahren",
+        "farbe": "gold",
+        "unten": [
+          "und mehr 🌲"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Elf echte Bäume kosten dich aber bis zu 726 Euro.",
+        "oben": "11 echte 2-m-Tannen",
+        "wert": 726,
+        "farbe": "rot",
+        "unten": [
+          "bis zu · 66 € pro Baum (2026)"
+        ],
+        "unten_ab": 1.6,
+        "min": 3.0
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Plastik nur, wenn er über elf Jahre bleibt.",
+        "links": {
+          "emoji": "🎄",
+          "name": "echter Baum"
+        },
+        "rechts": {
+          "emoji": "🛍️",
+          "name": "Plastikbaum"
+        },
+        "gewinner": "links",
+        "spruch": "Plastik nur, wenn er *11+ Jahre* bleibt"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Echt oder Plastik? Schreib A oder B!",
+        "zeilen": [
+          "*A* echt oder *B* Plastik? 🎄",
+          "Schreib *A* oder *B* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
   }
 ]

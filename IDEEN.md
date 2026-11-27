@@ -17,7 +17,6 @@ beide Kanäle stehen in `TRENDS.md`.
 ## Offen
 
 **🔥 Trend & Wow – zuerst umsetzen (Zeitpunkt beachten):**
-- Deutschlandticket: vom 9-Euro-Ticket (2022) zu 66,80 € ab 1.1.2027 (beschlossen am 30.9.2026) = +642 %; Preisgeschichte 9 → 49 → 58 → 63 → 66,80 €; lohnt es sich noch gegen Einzeltickets? Posten im Dezember
 
 **💼 Gehalt (jede Woche mehrere, siehe REDAKTIONSPLAN):**
 
@@ -91,3 +90,10 @@ beide Kanäle stehen in `TRENDS.md`.
 - 💼 Gehalt: Rangliste Ausbildungsberufe (#93), Arzt vs. Zahnarzt angestellt (#98), Paketbote vs. alle Jobs (#101)
 - Heizdecke vs. Heizlüfter (#92), Weihnachtsmarkt zu zweit (#94), Gold in Alt-Handys (#95), 262 € Geschenke Arbeitszeit (#97)
 - Schoko-Weihnachtsmann Kilopreis (#99), 65-Zoll-TV Stromkosten (#102), Black Friday pro Sekunde (#103), Datenschutzerklärungen 244 Std. (#105)
+- 🔥 Deutschlandticket: 9 € → 66,80 € (+642 %) – Serie Teil 1/2 (#118, 1.12. 20:30), Teil 2/2: ab 20 Fahrten lohnt es sich (#121)
+- 🎯 Preis-Raten: Adventskalender pro Kilo (#112, 1. Advent), ein neuer ICE (#117), Gehalt Akademiker (#124)
+- ⏳ Nach Alter: So viel hast du schon verdient (#120), 🎭 Sketch: Fenster auf Kipp (#111), 🎭 Sketch: Gehalt ist da (#114)
+- 💼 Gehalt: Energie vs. Gastgewerbe (#115), Österreich vs. Deutschland (#127)
+- Backofen vorheizen (#110), Bar oder Karte (#113), Plätzchen-Stundenlohn (#116), Motor laufen lassen beim Eiskratzen (#119)
+- Umtausch im Laden (#122), Erstes Smartphone mit 9 (#123), Weihnachtskarten-Porto (#125), Resturlaub (#126)
+- Schokolade +67 % seit 2020 – Nikolaus (#128), Winterreifen ohne Datum (#129), Echter Baum vs. Plastikbaum (#130)

@@ -23,7 +23,7 @@ Recherche finden. Du kannst jederzeit selbst eine Zeile ergänzen – auf GitHub
 |---|---|---|---|
 | 📱 **iPhone Duo** – Apples erstes faltbares iPhone | im Handel seit 23.10.2026, ab 2.299 € (256 GB) bis 3.799 € (2 TB); iPhone 18 Pro ab 1.449 €, iPhone 17e ab 849 € (Stand 10/2026) | ✅ #37 (Arbeitszeit), #42 (Duo vs. 18 Pro + Urlaub), #29 (Handy laden) · weiter offen: „So lange arbeitest du mit Mindestlohn fürs iPhone Duo“, „iPhone Duo vs. iPhone 17e + Urlaub“, „iPhone 2007 vs. iPhone Duo – Preis damals und heute“, „Faltbar: 1 Duo oder 2,7 iPhone 17e?“ | Rätsel „ein Handy, zwei Displays“ (Falt-/Flächenlogik), Prozent-Rätsel ohne echte Preise |
 | 🎮 **GTA 6** | erscheint 19.11.2026 für PS5 und Xbox Series X/S, Standard-Edition 79,99 €; GTA V kam 2013; PS5 Disc seit 2.4.2026 649,99 € (Start 2020: 499,99 €), Switch 2 seit 1.9.2026 499,99 € (mydealz) | ✅ #62 (Arbeitszeit GTA + PS5), #59 (PS5-Preis), #72 (Download 212 GB), #79 (Preis pro Spielstunde vs. Kino) · weiter offen: „So lange arbeitest du für GTA 6 + Konsole“, „GTA V 2013 vs. GTA 6 2026 – was kostet mehr?“ | ✅ 3 Rätsel fertig (#1013–1015, laufen 12.–22.11.) |
-| 🎫 **Deutschlandticket wird teurer** | ab 1.1.2027 66,80 € statt 63 € (Koordinierungsrat, 30.9.2026); 2022 gab es das 9-Euro-Ticket | „Vom 9-€-Ticket zu 66,80 €: +642 %“, „Lohnt es sich noch? Ab so vielen Fahrten“ (im Dezember posten) | Preis-Rätsel mit fiktiven Tickets |
+| 🎫 **Deutschlandticket wird teurer** | ab 1.1.2027 66,80 € statt 63 € (Koordinierungsrat, 30.9.2026); 2022 gab es das 9-Euro-Ticket | ✅ Serie #118 (+642 %, 1.12.), #121 (ab 20 Fahrten, 2.12.) | Preis-Rätsel mit fiktiven Tickets |
 | 🤖 **KI-Strom** | Google (08/2025): Median einer Gemini-Textfrage 0,24 Wh – weniger als 9 Sekunden Fernsehen | „KI vs. Wasserkocher: 1 Liter kochen = über 400 KI-Fragen“ | – |
 | 🕐 **Zeitumstellung** | 25.10.2026, nächste: 28.03.2027 | „Eine Stunde mehr Schlaf – was ist sie wert?“ (nur Ende Oktober oder Ende März) | ✅ #86 (Herbst) |
 
@@ -46,13 +46,19 @@ Recherche finden. Du kannst jederzeit selbst eine Zeile ergänzen – auf GitHub
 | Nov./Dez. | Schoko-Weihnachtsmänner: 146 Mio. Stück 2025 (BDSI, −11 %); Discounter 2026 rund 41 % billiger (VZ Hamburg) | ✅ #99 | – |
 | Nov./Dez. | Weihnachtsfeiern: 110 € Freibetrag je Teilnehmer, max. 2 Feiern/Jahr (§ 19 EStG; seit 2026 muss die Feier allen offenstehen) | ✅ #107 | – |
 | Okt./Nov. | HDE/YouGov 10/2026: Ø 262 € für Geschenke (2025: 263 €), 28 % unter 100 € | ✅ #97 | – |
-| 29.11. | 1. Advent, Adventskalender | ✅ #80 (Lichterkette alt vs. LED) · weiter offen: „Adventskalender: Preis pro Türchen vs. Inhalt einzeln kaufen“ | ✅ Lichterkette (#1009), Plätzchen (#1010) |
+| 29.11. | 1. Advent, Adventskalender | ✅ #80 (Lichterkette alt vs. LED), #112 (Preis-Raten: Fruchtgummi-Kalender 33,30 €/kg, 29.11.) | ✅ Lichterkette (#1009), Plätzchen (#1010) |
 
 ## Dezember 2026
 
 | Datum | Anlass | Dotchi-Idee | IQKnacker-Idee |
 |---|---|---|---|
-| 6.12. | Nikolaus | „Schoko-Nikolaus: Marke vs. Eigenmarke pro 100 g“ | Stiefel-/Socken-Logik |
+| 30.11. | Cyber Monday · Monatsende | ✅ #113 (Bar oder Karte, Bundesbank), #114 | – |
+| 1.12. | Dezember: Weihnachtspost, Resturlaub-Check | ✅ #125 (Porto 0,58 € 2013 → 0,95 €, +64 %), #126 (Resturlaub: BAG-Hinweispflicht) | – |
+| 3.12. | Kino: „Asterix und das Königreich Nubien“, „Violent Night 2“ (serienjunkies.de, moviejones.de – Termine können sich verschieben) | – | Kinoschlange-Logik |
+| Anfang Dez. | Geschenke-Saison: Umtausch, erstes Handy | ✅ #122 (kein Umtauschrecht im Laden, VZ), #123 (Bitkom 2025: erstes Smartphone mit 9) | – |
+| Anfang Dez. | Weihnachtsbaum kaufen: echt vs. Plastik (Carbon Trust: 40 kg vs. 3,5 kg CO2) | ✅ #130 (5.12.) | – |
+| Advent | Plätzchen backen | ✅ #110 (Vorheizen meist unnötig, VZ: bis 20 %), #116 (Plätzchen-Stundenlohn) | – |
+| 6.12. | Nikolaus | ✅ #128 (Tafel +67 % ggü. 2020, Eigenmarken −21,4 %, 5.12.) | Stiefel-/Socken-Logik |
 | 16./17.12. | Kino: „Avengers: Doomsday“ (16.12.) und „Dune: Part Three“ (17.12.) – zwei Blockbuster an zwei Tagen | „Zwei Kinoabende vs. ein Monat Streaming“ (Kino-Preis aus #14 nicht wiederholen, neuer Blickwinkel) | Kinoschlange-, Sitzplatz-Logik |
 | bis 24.12. | Geschenke (HDE-Umfrage 2026: Ø 262 € pro Person), Weihnachtsgeld | ✅ #81 (Gutschein-Verjährung), #82 (Weihnachtsgeld) | ✅ Weihnachts-Rätsel in raetsel.json |
 | 31.12. | Silvester | „Feuerwerk vs. Party“, „Raclette vs. Fondue – was kostet der Abend?“ | ✅ Silvester-Rätsel, Monate-Trick (#1012) |
@@ -68,13 +74,14 @@ Recherche finden. Du kannst jederzeit selbst eine Zeile ergänzen – auf GitHub
 
 | Wann | Anlass | Idee |
 |---|---|---|
-| Monatsende | Gehalt kommt | „Wohin dein Gehalt wirklich geht“ (Beispielrechnung) |
+| Monatsende | Gehalt kommt | ✅ #114 (Sketch: 19 Tage für Wohnen, Essen, Verkehr – 30.11.) |
 | Ferienbeginn | Reisen | „Flug vs. Zug“, „Auto vs. Bahn in den Urlaub“ |
-| Erster Schnee / Hitzewelle | Wetter | „Winterreifen“, „Ventilator vs. Klimaanlage“ |
+| Erster Schnee / Hitzewelle | Wetter | ✅ #129 (Winterreifen: kein Datum), #119 (Motor laufen lassen 80 €) · offen: „Ventilator vs. Klimaanlage“ |
 | Neue Konsole / neues Handy | Release | Arbeitszeit-Rechner, „damals vs. heute“ |
 
 ## Quellen (Stand 25.10.2026)
 
+- Neu 27.11.2026: [Deutschlandticket 66,80 € (ZDF)](https://www.zdfheute.de/politik/deutschland/deutschlandticket-preis-2027-regionalverkehr-nahverkehr-100.html), [BA Entgelte 2025 (Abschluss, Alter)](https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen), [Destatis Branchen 2025](https://www.tageskarte.io/zahlen/detail/medianlohn-steigt-2025-auf-54066-euro-gastgewerbe-mit-niedrigem-verdienstniveau.html), [Statistik Austria Einkommen](https://www.statistik.at/statistiken/bevoelkerung-und-soziales/einkommen-und-soziale-lage/jaehrliche-personeneinkommen), [Bundesbank Zahlungsverhalten 2023](https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungsverhalten-in-deutschland-2023-934828), [Kinostarts Dezember](https://www.serienjunkies.de/vod/film/start/), [Schokolade +67 %](https://www.stuttgarter-zeitung.de/wirtschaft/suesswaren-warum-schoko-weihnachtsmaenner-weiterhin-so-teuer-sind-79702868.html), [Umtausch (VZ)](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/umtausch-und-reklamation-unerwuenschter-oder-defekter-geschenke-10498), [Bitkom Eltern 2025](https://www.bitkom.org/sites/main/files/2026-01/bitkom-studienbericht-eltern-2025.pdf)
 - Neu 20.11.2026: [idealo Black Friday 2025](https://www.heidelberg24.de/verbraucher/einkauf-test/experten-vergleichen-black-friday-angebote-lohnen-94594835.html), [HDE-Prognose 6,2 Mrd.](https://www.esmmagazine.com/retail/german-retail-sector-expects-record-turnover-for-black-friday-and-cyber-monday-hde-326191), [Retouren 2025](https://www.verkehrsrundschau.de/nachrichten/transport-logistik/zahl-der-retouren-steuert-auf-hoechststand-zu-3910739), [Weihnachtsbaum-Preise 2026](https://ms-aktuell.de/finanzen/weihnachtsbaum-preise-11-10-2026/), [Schoko-Weihnachtsmänner VZHH](https://www.vzhh.de/themen/lebensmittel-ernaehrung/einkaufsfalle-supermarkt/schoko-weihnachtsmaenner-meist-guenstiger-aber-immer-noch-teuer), [HDE Geschenke 262 €](https://fashionunited.de/nachrichten/einzelhandel/verbraucher-innen-schauen-bei-weihnachtsgeschenken-auf-den-preis/2026110369207), [Bitkom 167 Mio. Alt-Handys](https://www.bitkom.org/Presse/Presseinformation/Deutsche-horten-167-Millionen-Alt-Handys), [Betriebsfeier 110 €](https://www.ihk-muenchen.de/ratgeber/steuern/steuerarten/lohnsteuer/betriebsveranstaltungen/)
 - Neu 13.11.2026: [GTA 6 Preload/212 GB](https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/Preload-Termin-212-GB-Speicherplatz-PS5-Xbox-1558835/), [Weihnachtsgeld WSI 2026](https://oeffentlicher-dienst-news.de/weihnachtsgeld-2026-so-viel-gibt-es-im-oeffentlichen-dienst-und-industrie/), [Pflegebeitrag Sachsen 2026](https://sozialversicherung-kompetent.de/pflegeversicherung/versicherungsrecht/1636-beitragssatz-pflegeversicherung-2026.html), [Dortmunder Weihnachtsstadt](https://www.festivalsindeutschland.de/festival/dortmunder-weihnachtsstadt), [Glühwein-Preise 2026](https://www.monsterdealz.de/magazin/gluehwein-preis), [Panem-Kinostart 19.11.](https://www.kino.de/film/die-tribute-von-panem-sunrise-on-the-reaping-2026/), [12-Uhr-Regel Tanken (ADAC)](https://www.adac.de/der-adac/verein/aktuelles/spritpreise-schwankungen/)
 - Neu 07.11.2026: [BA Entgelte 2025 (Median 4.217 €, unter 25: 3.202 €)](https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen), [Martinsgans-Preise](https://ms-aktuell.de/welt/martinsgans-preise-17-10-2026/), [PS5-Preiserhöhung](https://www.dealdoktor.de/magazin/ps5-wird-teurer/), [30-Tage-Regel PAngV](https://www.haufe.de/recht/bgh-rabattwerbung-muss-30-tage-bestpreis-nennen_226_663186.html), [Singles Day 2026](https://www.monsterdealz.de/magazin/singles-day-2026), [Lebensmittelabfälle UBA](https://www.umweltbundesamt.de/daten/private-haushalte-konsum/wohnen/abfaelle-privater-haushalte)
