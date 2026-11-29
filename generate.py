@@ -139,7 +139,7 @@ def check(cfg):
 
 def erzeuge(v, cfg, mit_stimme=True):
     from PIL import Image
-    from audio import SR, elevenlabs, ffmpeg, geschaetzte_dauer, mischen
+    from audio import SR, elevenlabs, ffmpeg, geschaetzte_dauer, mischen, straffen
     from renderer import B, H, Video
     from text import clamp
 
@@ -147,9 +147,11 @@ def erzeuge(v, cfg, mit_stimme=True):
     os.makedirs(ausgabe, exist_ok=True)
     name = dateiname(v)
     video = Video(v, cfg)
-    stimmen = [elevenlabs(s.daten["sprich"], cfg, CACHE) if mit_stimme else None for s in video.szenen]
+    stimmen = [straffen(elevenlabs(s.daten["sprich"], cfg, CACHE), s.daten["sprich"], cfg) if mit_stimme else None
+               for s in video.szenen]
     tempo = cfg["stimme"]["einstellungen"].get("speed", 1.0)
-    video.zeitplan([len(st) / SR if st is not None else geschaetzte_dauer(s.daten["sprich"], tempo)
+    straffung = cfg["stimme"].get("straffen")
+    video.zeitplan([len(st) / SR if st is not None else geschaetzte_dauer(s.daten["sprich"], tempo, straffung)
                     for s, st in zip(video.szenen, stimmen)], cfg["video"]["loop"])
     fps = cfg["video"]["fps"]
     erster = video.frame(0).convert("RGB")
@@ -196,7 +198,7 @@ def vorschau(v, cfg):
     os.makedirs(ausgabe, exist_ok=True)
     video = Video(v, cfg)
     tempo = cfg["stimme"]["einstellungen"].get("speed", 1.0)
-    video.zeitplan([geschaetzte_dauer(s.daten["sprich"], tempo) for s in video.szenen], cfg["video"]["loop"])
+    video.zeitplan([geschaetzte_dauer(s.daten["sprich"], tempo, cfg["stimme"].get("straffen")) for s in video.szenen], cfg["video"]["loop"])
     pfad = os.path.join(ausgabe, f"{dateiname(v)}_vorschau.png")
     video.vorschau().save(pfad)
     print(f"  ✓ {os.path.relpath(pfad, BASIS)}  (~{video.dauer:.0f} s)")
@@ -212,11 +214,11 @@ def zu_lang(v, dauer, cfg):
     if not grenze or dauer <= grenze:
         return
     tempo = cfg["stimme"]["einstellungen"].get("speed", 1.0)
-    szenen = sorted(v["szenen"], key=lambda s: -geschaetzte_dauer(s["sprich"], tempo))[:2]
+    szenen = sorted(v["szenen"], key=lambda s: -geschaetzte_dauer(s["sprich"], tempo, cfg["stimme"].get("straffen")))[:2]
     print(f"  ⚠ {dauer:.0f} s – Ziel sind höchstens {grenze} s. Sprechtext kürzen und Zahlen runden "
           f"(die genaue Zahl steht im Bild). Längste Sätze:")
     for s in szenen:
-        print(f"      ~{geschaetzte_dauer(s['sprich'], tempo):.0f} s, {len(ausgeschrieben(s['sprich']))} gesprochene "
+        print(f"      ~{geschaetzte_dauer(s['sprich'], tempo, cfg['stimme'].get('straffen')):.0f} s, {len(ausgeschrieben(s['sprich']))} gesprochene "
               f"Buchstaben: {s['sprich'][:90]}")
 
 

@@ -10,6 +10,10 @@
       "style": 0.35,
       "use_speaker_boost": true,
       "speed": 1.15
+    },
+    "straffen": {
+      "ziel_zeichen_pro_s": 16,
+      "max_faktor": 1.25
     }
   },
   "audio": {
@@ -21,7 +25,8 @@
   "video": {
     "fps": 30,
     "loop": 0.3,
-    "max_sekunden": 40
+    "max_sekunden": 30,
+    "pause_nach_satz": 0.4
   },
   "themen": {
     "geld": {

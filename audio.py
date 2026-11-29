@@ -230,13 +230,48 @@ def ausgeschrieben(satz):
     return re.sub(r"\s+", " ", ZAHL.sub(wort, satz)).strip()
 
 
-def geschaetzte_dauer(satz, tempo=1.0):
+def geschaetzte_dauer(satz, tempo=1.0, straffung=None):
     """Sprechdauer ohne Stimme schätzen (für Vorschauen). Gemessen an der Stimme vom 16.11.2026 (31 Sätze):
     rund 13 gesprochene Buchstaben pro Sekunde plus 0,6 s Pause je Satzteil; `tempo` ist die Einstellung
-    `speed` der Stimme (1,15 macht die Sätze etwa 9 % kürzer)."""
+    `speed` der Stimme (1,15 macht die Sätze etwa 9 % kürzer). Mit `straffung` (config.json → stimme.straffen)
+    wird wie in `straffen()` gerechnet: langsame Sätze schneller, Stille am Rand weg."""
     satzteile = max(1, len(re.findall(r"[.!?:]+(?:\s|$)", satz)))
     dauer = 0.0762 * len(ausgeschrieben(satz)) + 0.615 * satzteile
-    return max(1.2, dauer * (1 - 0.6 * (tempo - 1)))
+    dauer = max(1.2, dauer * (1 - 0.6 * (tempo - 1)))
+    if straffung:
+        ziel = len(ausgeschrieben(satz)) / straffung["ziel_zeichen_pro_s"] + 0.15
+        dauer = max(dauer / straffung.get("max_faktor", 1.25), min(dauer, ziel))
+    return dauer
+
+
+def straffen(stimme, satz, cfg):
+    """Stimme straffen (Wunsch 29.11.2026: „einige Videos sind vom Sprachtempo her etwas langsam“, alles soll
+    spannend bleiben): Stille vor und nach dem Satz kürzen und langsame Sätze auf mindestens `ziel_zeichen_pro_s`
+    gesprochene Zeichen pro Sekunde bringen – höchstens um `max_faktor`, die Tonhöhe bleibt (FFmpeg atempo).
+    Der Zwischenspeicher bleibt unverändert: kostet keine Credits. Einstellungen: config.json → stimme.straffen."""
+    st = cfg["stimme"].get("straffen")
+    if not st or stimme is None or len(stimme) == 0:
+        return stimme
+    fenster = SR // 100
+    energie = np.sqrt(np.convolve(stimme ** 2, np.ones(fenster) / fenster, mode="same"))
+    laut = np.flatnonzero(energie > st.get("stille_schwelle", 0.02))
+    if len(laut) == 0:
+        return stimme
+    sprechzeit = (laut[-1] - laut[0]) / SR
+    faktor = min(st.get("max_faktor", 1.25), st["ziel_zeichen_pro_s"] * sprechzeit / max(1, len(ausgeschrieben(satz))))
+    # etwas Rand lassen, damit leise An- und Auslaute (s, f, t) nicht abgeschnitten werden
+    kern = stimme[max(0, laut[0] - int(0.04 * SR)):min(len(stimme), laut[-1] + int(0.1 * SR))].astype(np.float32)
+    if faktor > 1.02:
+        roh = (np.clip(kern, -1, 1) * 32767).astype(np.int16).tobytes()
+        aus = subprocess.run([ffmpeg(), "-loglevel", "error", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                              "-af", f"atempo={faktor:.4f}", "-f", "s16le", "-"],
+                             input=roh, check=True, capture_output=True).stdout
+        kern = np.frombuffer(aus, dtype=np.int16).astype(np.float32) / 32768
+    blende = min(len(kern) // 2, int(0.01 * SR))
+    if blende:
+        kern[:blende] *= np.linspace(0, 1, blende)
+        kern[-blende:] *= np.linspace(1, 0, blende)
+    return kern
 
 
 # ---------------------------------------------------------------- Mischen

@@ -427,11 +427,12 @@ class Szene:
         self.ticks = []  # Zeitpunkte der Countdown-Ticks (Sekunden ab Szenenbeginn)
         self.start = self.dauer = 0.0
 
-    def planen(self, sprechdauer):
-        """Dauer der Szene: so lang wie der gesprochene Satz – plus Countdown bzw. Aufbau, wo es einen gibt."""
+    def planen(self, sprechdauer, pause=0.55):
+        """Dauer der Szene: so lang wie der gesprochene Satz – plus Countdown bzw. Aufbau, wo es einen gibt.
+        `pause`: Luft nach dem Satz (config.json → video.pause_nach_satz)."""
         d = self.daten
         d["_sprechdauer"] = sprechdauer
-        dauer = max(d.get("min", 2.4), sprechdauer + 0.55)
+        dauer = max(d.get("min", 2.4), sprechdauer + pause)
         if d["typ"] == "raten":
             start, aufloesung = raten_zeiten(d)
             self.ticks = [start + i for i in range(round(aufloesung - start))]
@@ -468,12 +469,13 @@ class Video:
         self.fuss = text(eintrag["fuss"], 34, GRAU, setzer=normal) if eintrag.get("fuss") else None
         self.fuss_zeit = 0.0
         self.dauer = 0.0
+        self.pause = cfg.get("video", {}).get("pause_nach_satz", 0.55)
 
     def zeitplan(self, sprechdauern, loop=0.3):
         t = 0.0
         for s, sd in zip(self.szenen, sprechdauern):
             s.start = t
-            s.dauer = s.planen(sd)
+            s.dauer = s.planen(sd, self.pause)
             t += s.dauer
         self.dauer = t + loop
         self.fuss_zeit = self.fuss_beginn()
