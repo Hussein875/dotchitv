@@ -3,6 +3,65 @@
 Leitlinie für die Freitags-Aufgabe (und für dich). **3 Videos pro Tag** (12:30, 17:30, 20:30 Uhr) = **21 pro Woche**.
 Geld und Zahlen ziehen am meisten – deshalb liegt der Schwerpunkt dort.
 
+## 🚀 Phase 2: viral gehen (seit 29.11.2026 – hat Vorrang vor den Regeln weiter unten)
+
+Ausgewertet: 105 TikToks und rund 100 Instagram-Reels (25.10.–28.11.2026, Metricool). **Das Thema ist nicht das
+Problem, die erste Sekunde ist es:** Auf TikTok landen fast alle Videos bei 200–300 Aufrufen (TikTok zeigt sie einer
+Testgruppe und schiebt sie nicht weiter). Auf Instagram wischen im Schnitt **rund 70 % in den ersten 3 Sekunden** weg.
+Kommentare und Shares sind fast null.
+
+| Am wenigsten weggewischt (Instagram) | Am meisten weggewischt |
+|---|---|
+| Max & Tim Teil 1 (#23): 40 % · Teil 2 (#24): 45 % | 1 Mio. in 1-€-Münzen (#48): 96 % |
+| Energy-Drink jeden Tag (#13): 45 % | Spülen per Hand: 94 % · Trockner: 91 % |
+| 1 € pro Handy-Blick (#27): 48 % | Retouren: 92 % · Inflation: 92 % |
+| Was kostet ein Kind? (#87, Preis-Raten): 50 % | |
+
+TikTok-Spitzen: GTA-6-Release (407 Aufrufe), Sketch „Wir sind doch eine Familie“ (#91, 395), Milliarde-Karussell (395),
+Azubi Rohrleitungsbauer vs. Friseur (#12, 355), Max & Tim Finale (#25, 348). Die meisten Kommentare holten Fragen nach
+einer **eigenen Zahl**: „Wie schnell ist dein Internet?“ (7), „Wo lädst du?“ (#41, 5), „Schreib Jahr und Preis deines
+Führerscheins“ (#86, 4).
+
+**Was gewinnt:** Figuren und Geschichten, „du“ und deine Gewohnheiten, Mitraten, Release-Tage großer Trends.
+**Was verliert:** abstrakte Fakten und Haushalts- bzw. Strom-Spartipps.
+
+### Die Regeln
+
+1. **Im ersten Bild eine Figur:** Die erste Szene zeigt Max, Tim, eine Sketch-Figur (`bild`) oder Dotchi
+   (`"dotchi": "denkt"` bzw. `"staunt"` im `titel`). Keine reine Texttafel ohne Figur. Der erste gesprochene Satz
+   hat höchstens 8 Wörter und spricht „dich“ an oder stellt die Frage.
+2. **Mindestens 7 von 21 Videos mit Figuren** (`bild`-Szenen: Geschichten, Sketche, Max & Tim) – bisher waren es 4.
+3. **Kommentar-Köder:** Am Ende nach einer **eigenen Zahl** fragen, die jeder kennt und gern zeigt (Internet-Speed,
+   Preis des eigenen Führerscheins, Alter, Stadt, Baujahr des Autos) oder **A/B bzw. JA/NEIN** bei einem Dilemma.
+4. **Weiterschicken:** pro Woche mindestens 3 Videos, die man jemandem schickt – Sketche über Chef, Kollegen,
+   Partner, Eltern oder Warnungen zum Weiterleiten („Schick das deiner Mama“).
+5. **Kürzer:** 18–28 Sekunden, nie über 30 (siehe Tempo). Lieber eine Szene weniger.
+6. **Raus:** Haushalts- und Strom-Spartipps (Spülen, Trockner, Standby, Kühlschrank …) und abstrakte Fakten ohne
+   „du“ – höchstens eins pro Woche, und dann mit Figur im Hook.
+
+### Feste Wochenformate
+
+Die Woche läuft seit dem 07.12.2026 **von Montag bis Sonntag** (die Sonntags-Planung belegt die folgende Woche,
+der Sonntag ist also nie leer). Feste Plätze machen den Kanal wiedererkennbar:
+
+| Tag | Uhrzeit | Format | Aufbau |
+|---|---|---|---|
+| Montag | 20:30 | 💼 **Rate das Gehalt** | `raten` als erste Szene: „Was verdient ein/e …?“ mit drei plausiblen Medianen (Entgeltatlas, Stand angeben), dann Einordnung (`vs` oder `zahl`), Kommentar-Frage „Was hattest du? A, B oder C?“ |
+| Mittwoch | 20:30 | 🤔 **Würdest du …?** | Geld-Dilemma wie „10.000 € – aber 1 Jahr ohne Handy?“ (#131): Hook mit Dotchi, 2–3 Rechen-Szenen mit überraschender Wendung, Urteil, „Schreib JA oder NEIN“ |
+| Freitag | 17:30 | 🔍 **Dotchi checkt: Mythos oder wahr?** | ein verbreiteter Geld- oder Alltags-Mythos, Urteil mit Stempel „MYTHOS“ oder „STIMMT“, Quelle im Fuß |
+| Sonntag | 20:30 | 👬 **Max & Tim** – jede Woche eine neue Folge | 5–7 Szenen, davon mindestens 3 `bild` (Figuren wie in #23 und #132), eine Rechnung, Urteil, „Team Max oder Team Tim? A oder B“, Schluss: „Neue Folge nächsten Sonntag 👀“ |
+
+Max & Tim zählt nicht als „Serie der Woche“ (die gibt es zusätzlich). Die festen Formate zählen bei den Quoten mit:
+Rate das Gehalt = Gehalt und Preis-Raten, Max & Tim = Sketch, Mythos = Wow.
+
+### Messen und nachsteuern
+
+- **Jeden Montag** wertet die Cloud-Aufgabe „Dotchi Auswertung“ die Zahlen aus Metricool aus (TikTok: Aufrufe, Likes,
+  Kommentare, Shares; Instagram: Wegwisch-Rate, Zuschauzeit) und trägt sie unter „Erkenntnisse aus den Zahlen“ ein.
+  Die Freitags-Aufgabe richtet die neue Woche danach aus: mehr von dem, was gewinnt.
+- **Ziele bis Ende Dezember 2026:** Wegwisch-Rate auf Instagram unter 55 % (heute rund 70 %) · jede Woche mindestens
+  ein TikTok über 1.000 Aufrufe · jede Woche 3 Videos mit mindestens 5 Kommentaren.
+
 ## Phase 1: Start (die ersten 4 Wochen)
 
 **Mischung pro Woche (21 Videos):**
@@ -27,7 +86,14 @@ Geld und Zahlen ziehen am meisten – deshalb liegt der Schwerpunkt dort.
 25 % „Was kostet dich X im Jahr?“ (Döner-Muster mit Pointe), 15 % „Damals vs. heute“ oder „In Perspektive“
 („So lange arbeitest du dafür“). Gleiche Themen nie zwei Tage hintereinander.
 
-## 📊 Erkenntnisse aus den Zahlen (TikTok, Stand 8.11.2026 – bei jeder Auswertung aktualisieren)
+## 📊 Erkenntnisse aus den Zahlen (bei jeder Auswertung oben ergänzen)
+
+- **Stand 29.11.2026** (105 TikToks, ~100 Reels): Die erste Sekunde entscheidet – im Schnitt wischen auf Instagram
+  rund 70 % in den ersten 3 Sekunden weg, Figuren und Geschichten am wenigsten (40–50 %), Haushalts- und
+  Strom-Tipps am meisten (über 90 %). Details und Regeln: „🚀 Phase 2“ oben.
+
+Ältere Stände (TikTok, 8.11.2026):
+
 
 - **Alle Videos bleiben bei ca. 250 Aufrufen hängen** (Median 260, 35 Videos ab 28.10.): TikTok zeigt sie der ersten
   Testgruppe, schiebt aber keins weiter. Ziel ist, dass mehr Leute **bis zum Ende schauen und reagieren**.
@@ -55,14 +121,18 @@ reine Aufzählungen ohne Urteil, Themen, die wir schon hatten – auch nicht mit
 Jeder Vergleich hat ein `konzept` (Thema + Blickwinkel, z. B. `doener-jahreskosten` vs. `doener-preis-damals-heute`);
 `python3 generate.py --doppelte` meldet gleiche Konzepte und fast gleiche Titel.
 
-## ⏱ Tempo: höchstens 40 Sekunden (seit 16.11.2026)
+## ⏱ Tempo: höchstens 30 Sekunden (seit 29.11.2026)
 
 Kurze Videos werden öfter zu Ende geschaut. Mit der alten Stimme dauerte ein Video rund 30 Sekunden, mit der neuen
 (ruhigeren) Stimme dieselben Texte 42 bis 53 Sekunden. Gemessen an 31 Sätzen: Die Stimme schafft etwa
 13 **gesprochene** Buchstaben pro Sekunde plus 0,6 s Pause je Satzteil – und ausgesprochene Zahlen sind lang:
 „6575 Euro“ sind 41 Buchstaben, „gut 6500 Euro“ nur 30.
 
-- **Ziel: 25 bis 38 Sekunden, nie über 40** (`video.max_sekunden` in `config.json`).
+- **Ziel: 18 bis 28 Sekunden, nie über 30** (`video.max_sekunden` in `config.json`, seit 29.11.2026; vorher 25–38).
+- **Seit 29.11.2026 strafft der Generator die Stimme** (Wunsch des Nutzers: „einige Videos sind vom Sprachtempo her
+  etwas langsam“): Sätze unter 16 gesprochenen Buchstaben pro Sekunde werden schneller (höchstens +25 %, die
+  Tonhöhe bleibt), Stille am Satzrand fällt weg, zwischen den Sätzen bleiben 0,4 s Luft (`stimme.straffen`,
+  `video.pause_nach_satz`). Die Videos werden dadurch rund 15 % kürzer, `--vorschau` rechnet das mit ein.
 - 5 bis 7 Szenen, pro Szene **ein** kurzer Satz (höchstens ~60 Zeichen).
 - Im Sprechtext Zahlen **runden** und sparsam einsetzen (höchstens zwei pro Szene) – die genaue Zahl steht im Bild.
 - Quellen und Nebensätze gehören in den Fuß oder ins Bild, nicht in die Stimme.
@@ -72,6 +142,8 @@ Kurze Videos werden öfter zu Ende geschaut. Mit der alten Stimme dauerte ein Vi
 ## 🎯 Hook-Regeln: die ersten 2 Sekunden entscheiden
 
 Die meisten wischen in der ersten Sekunde weiter. Die erste Szene ist außerdem das Vorschaubild im Profil.
+- **Seit 29.11.2026: im ersten Bild eine Figur** (Max, Tim, Sketch-Figur in `bild` oder Dotchi im `titel`).
+  Reine Texttafeln wurden auf Instagram zu 90 % und mehr weggewischt, Geschichten nur zu 40–50 %.
 - **Höchstens 8 Wörter**, groß, sofort lesbar – eine **Zahl**, eine **Frage an „dich“** oder ein **Widerspruch**.
   Gut: „Wie lange arbeitest du für *1 Milliarde €*?“, „*4.013 €* – verdienst du mehr?“, „Popcorn bezahlt das *Kino*“.
   Schlecht: „Heute vergleichen wir …“, „Kaffee to go vs. Zuhause“ (kein Reiz, keine Zahl).
@@ -197,13 +269,12 @@ Kommentar-Frage passend zum Identitäts-Thema: „Was verdienst du in deinem Job
 | Zeitraum | Themen |
 |---|---|
 | November | Heizkosten (Heizung vs. Heizlüfter vs. Pulli 😏), **Black Friday (27.11.)**: „Rabatt oder Falle?“, Adventskalender |
-| Dezember | Weihnachtsgeschenke-Budget, Glühwein auf dem Markt vs. selbst gemacht, Silvester-Feuerwerk vs. Party |
-| Januar | Vorsätze: Fitnessstudio vs. zu Hause, Sparen vs. Konsum, „Dry January“ – was Verzicht spart |
+| Dezember | Weihnachtsgeschenke-Budget, Glühwein auf dem Markt vs. selbst gemacht, Silvester-Feuerwerk vs. Party, Jahresrückblick „Dotchi Wrapped: dein Jahr in Geld“, Warnung: Gutscheine von 2023 verfallen am 31.12. |
+| Januar | Vorsätze: Fitnessstudio vs. zu Hause (Preis pro Besuch, wenn man im Februar aufhört), Sparen vs. Konsum, „Dry January“ – was Verzicht spart, „Was ändert sich 2027 bei deinem Geld?“ (Mindestlohn 14,60 €) |
 | Frühling | Fahrrad statt Auto, Grillen: Fertig vs. selbst gemacht, Urlaubsplanung früh vs. last minute |
 | Sommer | Klimaanlage vs. Ventilator, Freibad vs. Baggersee, Urlaub: Flug vs. Zug |
 | Herbst | Herbstmode, Halloween-Kostüm kaufen vs. selbst gemacht, Heizperiode |
 
 ## Phase 2: nach 4 Wochen
 
-Zahlen in Metricool/TikTok auswerten (Aufrufe, Zuschauzeit, Kommentare, Shares pro Thema und Format) –
-die besten Themen ausbauen, schwache reduzieren. Diesen Plan dann anpassen.
+Am 29.11.2026 ausgewertet – siehe „🚀 Phase 2“ oben. Seitdem wertet die Montags-Aufgabe jede Woche aus.

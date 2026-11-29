@@ -58,17 +58,20 @@ Recherche finden. Du kannst jederzeit selbst eine Zeile ergänzen – auf GitHub
 | Anfang Dez. | Geschenke-Saison: Umtausch, erstes Handy | ✅ #122 (kein Umtauschrecht im Laden, VZ), #123 (Bitkom 2025: erstes Smartphone mit 9) | – |
 | Anfang Dez. | Weihnachtsbaum kaufen: echt vs. Plastik (Carbon Trust: 40 kg vs. 3,5 kg CO2) | ✅ #130 (5.12.) | – |
 | Advent | Plätzchen backen | ✅ #110 (Vorheizen meist unnötig, VZ: bis 20 %), #116 (Plätzchen-Stundenlohn) | – |
+| 6.12. | 2. Advent | ✅ #130 (Weihnachtsbaum), #131 („Würdest du …?“: 10.000 € ohne Handy), #132 (Max & Tim: Wichteln) | – |
 | 6.12. | Nikolaus | ✅ #128 (Tafel +67 % ggü. 2020, Eigenmarken −21,4 %, 5.12.) | Stiefel-/Socken-Logik |
 | 16./17.12. | Kino: „Avengers: Doomsday“ (16.12.) und „Dune: Part Three“ (17.12.) – zwei Blockbuster an zwei Tagen | „Zwei Kinoabende vs. ein Monat Streaming“ (Kino-Preis aus #14 nicht wiederholen, neuer Blickwinkel) | Kinoschlange-, Sitzplatz-Logik |
 | bis 24.12. | Geschenke (HDE-Umfrage 2026: Ø 262 € pro Person), Weihnachtsgeld | ✅ #81 (Gutschein-Verjährung), #82 (Weihnachtsgeld) | ✅ Weihnachts-Rätsel in raetsel.json |
-| 31.12. | Silvester | „Feuerwerk vs. Party“, „Raclette vs. Fondue – was kostet der Abend?“ | ✅ Silvester-Rätsel, Monate-Trick (#1012) |
+| Anfang Dez. | Jahresrückblicke der Apps („Wrapped“) | „Dotchi Wrapped: Dein Jahr 2026 in Geld“ (IDEEN.md) | – |
+| 27.–31.12. | Gutscheine von 2023 verjähren am 31.12. | Warnung zum Weiterschicken (IDEEN.md, siehe #81) | – |
+| 31.12. | Silvester | „Feuerwerk vs. Party“, „Raclette vs. Fondue – was kostet der Abend?“, „Feuerwerk: Euro pro Sekunde Leuchten“ | ✅ Silvester-Rätsel, Monate-Trick (#1012) |
 
 ## Januar 2027
 
 | Datum | Anlass | Dotchi-Idee | IQKnacker-Idee |
 |---|---|---|---|
 | 1.1. | **Mindestlohn steigt auf 14,60 €** (vorher 13,90 €) | ✅ #52 (Vorab-Video) · „Mindestlohn 2026 vs. 2027 – so viel mehr im Monat (brutto)“, „So lange arbeitest du 2027 für …“ (Neuauflage #11 mit neuem Lohn) | – |
-| Januar | Vorsätze: Fitness, Sparen, Dry January | „Fitnessstudio vs. zu Hause“, „Was Verzicht im Januar spart“ | Rätsel zu Vorsätzen (Wochen, Prozente) |
+| Januar | Vorsätze: Fitness, Sparen, Dry January | „Fitnessstudio vs. zu Hause“, „Fitnessstudio-Abo: Preis pro Besuch, wenn du im Februar aufhörst“, „Was Verzicht im Januar spart“ | Rätsel zu Vorsätzen (Wochen, Prozente) |
 
 ## Immer wieder
 

@@ -17,13 +17,27 @@ beide Kanäle stehen in `TRENDS.md`.
 ## Offen
 
 **🔥 Trend & Wow – zuerst umsetzen (Zeitpunkt beachten):**
+- Dotchi Wrapped: „Dein Jahr 2026 in Geld“ – so viele Stunden gearbeitet, so viel für Kaffee, so viel Handyzeit … als Jahresrückblick (Beispielrechnung mit Median-Werten), passend zu den Jahresrückblicken der Apps (posten 07.–13.12.)
+- Kino-Doppel 16./17.12. (Avengers: Doomsday, Dune: Part Three): zwei Kinoabende vs. ein Monat Streaming – Kinopreis aus #14 nicht wiederholen (posten 14.–17.12.)
+- ⚠️ Warnung zum Weiterschicken: Gutscheine von 2023 verfallen am 31.12.2026 (3 Jahre ab Jahresende, siehe #81 – neuer Blickwinkel: „Schau jetzt in die Schublade“, „Schick das deiner Mama“) (posten 27.–30.12.)
+- Silvester: Feuerwerk – wie viel Euro pro Sekunde Leuchten? (posten 28.–31.12.)
+- „Was ändert sich 2027 bei deinem Geld?“ – Mindestlohn 14,60 € u. a., nur mit Quellen, keine Politik (posten 28.12.–03.01.)
+- Fitnessstudio-Abo im Januar: Preis pro Besuch, wenn du ab Februar nicht mehr hingehst (posten 04.–10.01.)
+- Dry January: Was spart ein Monat ohne Alkohol? (posten 04.–10.01.)
 
 **💼 Gehalt (jede Woche mehrere, siehe REDAKTIONSPLAN):**
+- Montags „Rate das Gehalt“ (Phase 2, siehe REDAKTIONSPLAN): jede Woche ein Beruf, z. B. Pilot/in, Lokführer/in, Notfallsanitäter/in, Bäcker/in, Fluglotse/-lotsin, Hebamme – Median brutto Vollzeit aus dem Entgeltatlas
+- Max & Tim (So 10.01.): Gehalt verhandeln im neuen Jahr
 
 **Weitere:**
+- Sonntags „Max & Tim“ (Phase 2), eine neue Folge pro Woche: 13.12. Last-Minute-Geschenke vs. früh gekauft · 20.12. Heiligabend-Essen: Gans vs. Würstchen mit Kartoffelsalat · 27.12. Silvester: Party vs. Raclette zu Hause · 03.01. Vorsätze: das Fitnessstudio-Abo
+- Mittwochs „Würdest du …?“ (Phase 2): „1.000 € – dafür ein Jahr kein Kaffee to go?“, „5.000 € – dafür ein Jahr kein Streaming?“, „2.000 € – dafür ein Jahr kein Lieferdienst?“
+- Freitags „Dotchi checkt: Mythos oder wahr?“ (Phase 2): „Mit mehr Gehalt bleibt wegen der Steuer am Ende weniger übrig?“ (Progression als Beispielrechnung, keine Politik), „Handy über Nacht laden schadet dem Akku?“, „Läden müssen Bargeld annehmen?“ – nur mit Quellen (Verbraucherzentrale, Stiftung Warentest, Gesetz)
 
 ## Umgesetzt
 
+- Würdest du für 10.000 € ein Jahr aufs Handy verzichten? (#131, erstes „Würdest du …?“)
+- Max & Tim: Geschenke für alle oder Wichteln? (#132, erste Sonntags-Folge)
 - Kaffee to go vs. Zuhause (#1)
 - Döner pro Jahr (#2)
 - Standby vs. Steckerleiste (#3)
