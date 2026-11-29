@@ -13754,5 +13754,251 @@
         "abstand": 0.9
       }
     ]
+  },
+  {
+    "id": 131,
+    "titel": "10.000 € für ein Jahr ohne Handy – würdest du?",
+    "thema": "geld",
+    "konzept": "dilemma-10000-euro-jahr-ohne-handy",
+    "caption": "Würdest du für 10.000 € ein Jahr aufs Handy verzichten? 📱💶 Dotchi rechnet nach, was der Deal pro Stunde wirklich bringt. JA oder NEIN? 👇",
+    "hashtags": [
+      "#handy",
+      "#wuerdestdulieber"
+    ],
+    "fuss": "Gedankenspiel · 10.000 € ÷ 365 Tage · Beispiel: 3 Std. Handy am Tag · Mindestlohn 2026: 13,90 €/Std.",
+    "quellen": [
+      "https://www.lohnsteuer-kompakt.de/steuerwissen/gesetzlicher-mindestlohn-2026-erhoehung-auf-1390-euro-beschlossen"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "10000 Euro. Aber dafür ein Jahr ohne Handy. Würdest du?",
+        "zeilen": [
+          [
+            "*10.000 €* 💶",
+            120
+          ],
+          [
+            "aber 1 Jahr",
+            84
+          ],
+          [
+            "*ohne Handy* 📱",
+            100
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Das sind gut 27 Euro pro Tag. Klingt gut?",
+        "oben": "Das sind *pro Tag*",
+        "wert": 27.4,
+        "dezimalen": 2,
+        "unten": [
+          "10.000 € ÷ 365 Tage"
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Bei drei Stunden Handy am Tag sind es nur gut 9 Euro pro Stunde.",
+        "oben": "Pro Stunde *Handyzeit*",
+        "wert": 9.13,
+        "dezimalen": 2,
+        "farbe": "rot",
+        "unten": [
+          "bei 3 Std. am Tag (Beispiel)"
+        ],
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "vs",
+        "sprich": "Weniger als der Mindestlohn von dreizehn Euro neunzig.",
+        "kopf": "Pro Stunde",
+        "balken": true,
+        "links": {
+          "emoji": "📱",
+          "name": "Handy-Verzicht",
+          "farbe": "rot",
+          "wert": 9.13,
+          "dezimalen": 2
+        },
+        "rechts": {
+          "emoji": "🧹",
+          "name": "Mindestlohn",
+          "farbe": "gruen",
+          "wert": 13.9,
+          "dezimalen": 2
+        }
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Unter Mindestlohn? Dann bleibt das Handy.",
+        "links": {
+          "emoji": "💶",
+          "name": "10.000 €"
+        },
+        "rechts": {
+          "emoji": "📱",
+          "name": "Handy"
+        },
+        "gewinner": "rechts",
+        "stempel": "BEHALTEN",
+        "spruch": "Unter *Mindestlohn*? Nö 😏"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Und du? Würdest du's trotzdem machen? Schreib JA oder NEIN!",
+        "zeilen": [
+          "Würdest *du* es machen? 🤔",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "titel": "Max & Tim: Geschenke für alle oder Wichteln?",
+    "thema": "geld",
+    "konzept": "story-max-tim-wichteln-vs-geschenke-fuer-alle",
+    "caption": "Max & Tim 🎄 Geschenke für alle oder Wichteln – wer hat an Weihnachten mehr übrig? Team Max oder Team Tim? A oder B 👇",
+    "hashtags": [
+      "#weihnachten",
+      "#wichteln"
+    ],
+    "fuss": "Beispielrechnung · erfundene Personen · Ø 262 € für Geschenke (HDE/YouGov 10/2026) · Wichteln: 25 €",
+    "quellen": [
+      "https://fashionunited.de/nachrichten/einzelhandel/verbraucher-innen-schauen-bei-weihnachtsgeschenken-auf-den-preis/2026110369207"
+    ],
+    "figuren": {
+      "max": {
+        "haut": "#F2C9A0",
+        "haare": "#5A3A22",
+        "frisur": "kurz",
+        "shirt": "#FF6B6B",
+        "hose": "#3B4252"
+      },
+      "tim": {
+        "haut": "#E8B88A",
+        "haare": "#E6C068",
+        "frisur": "seite",
+        "shirt": "#2EC27E",
+        "hose": "#2E3440",
+        "brille": true
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "Max & Tim: *Wer spart an Weihnachten?* 🎄",
+        "figuren": [
+          {
+            "wer": "max",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "winkt"
+          },
+          {
+            "wer": "tim",
+            "x": 0.7,
+            "stimmung": "freut",
+            "spiegeln": true
+          }
+        ],
+        "sprich": "Max und Tim: Geschenke für alle oder Wichteln?"
+      },
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "Max: Geschenke für *alle* 🎁",
+        "figuren": [
+          {
+            "wer": "max",
+            "x": 0.5,
+            "stimmung": "staunt",
+            "pose": "haelt",
+            "haelt": "🎁",
+            "blase": "😅"
+          }
+        ],
+        "sprich": "Max beschenkt alle. 262 Euro, wie der Durchschnitt."
+      },
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "Tim: *Wichteln* – 25 €",
+        "figuren": [
+          {
+            "wer": "tim",
+            "x": 0.5,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🎁",
+            "blase": "🎲"
+          }
+        ],
+        "sprich": "Tim wichtelt: ein Geschenk, 25 Euro."
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Nach zehn Jahren: 2370 Euro Unterschied.",
+        "oben": "Unterschied in *10 Jahren*",
+        "wert": 2370,
+        "farbe": "gruen",
+        "unten": [
+          "(262 € − 25 €) × 10"
+        ],
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "",
+        "figuren": [
+          {
+            "wer": "max",
+            "x": 0.3,
+            "stimmung": "traurig",
+            "sagt": "Wichteln? Langweilig!"
+          },
+          {
+            "wer": "tim",
+            "x": 0.7,
+            "stimmung": "freut",
+            "spiegeln": true,
+            "sagt": "2.370 € mehr 😏",
+            "sagt_ab": 1.4
+          }
+        ],
+        "sprich": "Max findet Wichteln langweilig. Tim grinst."
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Wichteln. Weniger Stress, mehr Geld.",
+        "links": {
+          "emoji": "🎁",
+          "name": "Für alle"
+        },
+        "rechts": {
+          "emoji": "🎲",
+          "name": "Wichteln"
+        },
+        "gewinner": "rechts",
+        "stempel": "GÜNSTIGER",
+        "spruch": "Ein Geschenk, *mehr Spaß* 🎲"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Team Max oder Team Tim? Neue Folge nächsten Sonntag!",
+        "zeilen": [
+          "🅰️ *Team Max* oder 🅱️ *Team Tim*?",
+          "Schreib *A* oder *B* 👇",
+          "Neue Folge *nächsten Sonntag* 👀"
+        ],
+        "abstand": 0.9
+      }
+    ]
   }
 ]
