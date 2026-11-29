@@ -37,8 +37,8 @@ python3 generate.py --check
 | jederzeit | du | Ideen in `IDEEN.md` eintragen (auf GitHub → Stift-Symbol) oder Claude schreiben |
 | Fr | Cloud | 21 neue Vergleiche (3 pro Tag): zuerst offene Ideen aus `IDEEN.md`, dann nach `REDAKTIONSPLAN.md` |
 | Fr–So früh | **du am Mac** | `~/Documents/dotchitv/woche.sh` – holt Inhalte und rendert **IQKnacker und Dotchi** |
-| So früh | Cloud | plant die nächste Woche, legt `metricool_dotchi_….csv` und die Übersicht `postingplan_dotchi_….xlsx` in den Drive-Ordner |
-| So | **du** | Metricool → Kalender → ⋮ → CSV importieren – spätestens Montag 12:30 (die Woche läuft seit 07.12.2026 von Montag bis Sonntag) |
+| So früh | Cloud | plant die nächste Woche (Montag bis Sonntag), trägt die Posts direkt in Metricool ein und legt die Übersicht `postingplan_dotchi_….xlsx` in den Drive-Ordner |
+| So | **du** | nichts – nur wenn die Aufgabe meldet, dass Metricool nicht erreichbar war: `metricool_dotchi_….csv` aus Drive importieren (Kalender → ⋮ → CSV importieren), spätestens Montag 12:30 |
 
 ## Automatik am Mac (einmal einrichten, dann nie wieder vergessen)
 
@@ -64,6 +64,7 @@ python3 generate.py --uebersicht    # Excel mit allen Vergleichen + Ideen → ou
 python3 generate.py --drive         # fertige Videos (noch einmal) nach Google Drive kopieren
 python3 generate.py --plan 7        # Posting-Plan + Metricool-CSV (lokal; 12:30, 17:30, 20:30 Uhr)
 python3 generate.py --plan 7 --nur-drive   # dasselbe in der Cloud: fertig ist, was in drive_links.json steht
+python3 generate.py --metricool-posts 2026-12-07 2026-12-13   # geplante Posts als JSON für Metricools API (Cloud-Aufgabe)
                                     # (beide höchstens 14 Tage im Voraus: config.json → plan.max_tage_voraus)
 python3 generate.py --check         # Installation prüfen
 python3 generate.py --datei test_geschichte.json --id 900   # Test-Geschichte „Max vs. Tim“ rendern (nicht im Plan)

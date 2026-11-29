@@ -558,6 +558,42 @@ def metricool_csv(ausgabe, cfg, posts, von, bis):
     return dateien, ohne_link
 
 
+
+def metricool_posts(vergleiche, cfg, von, bis):
+    """Die geplanten Posts vom Tag `von` bis `bis` (je einschließlich, JJJJ-MM-TT) als Daten für Metricools API
+    (createScheduledPost der Marke „Dotchi TV“) – mit denselben Einstellungen wie die CSV. Gibt pro Post eine
+    JSON-Zeile aus: id, termin, date (mit Zeitzone) und info (fertiger JSON-Text für das Feld `info`).
+    Über die API verlangt TikTok einen Titel: Dort steht die Caption, wie bei einem normalen TikTok-Video."""
+    from zoneinfo import ZoneInfo
+    mc = cfg["metricool"]
+    ki = bool(mc.get("ki_stimme"))
+    zone = ZoneInfo("Europe/Berlin")
+    posts = sorted((v for v in vergleiche if v.get("termin") and von <= v["termin"][:10] <= bis),
+                   key=lambda v: v["termin"])
+    for v in posts:
+        link = drive_link(cfg, v)
+        if not link:
+            print(f"⚠ Kein Drive-Link für {dateiname(v)}.mp4 – Post übersprungen", file=sys.stderr)
+            continue
+        zeit = datetime.datetime.strptime(v["termin"], "%Y-%m-%d %H:%M").replace(tzinfo=zone)
+        text = caption_text(v, cfg)
+        info = {
+            "autoPublish": True, "draft": False, "descendants": [], "firstCommentText": "", "hasNotReadNotes": False,
+            "media": [link], "mediaAltText": [],
+            "providers": [{"network": "instagram"}, {"network": "tiktok"}, {"network": "youtube"}],
+            "publicationDate": {"dateTime": f"{zeit:%Y-%m-%dT%H:%M:%S}", "timezone": "Europe/Berlin"},
+            "shortener": False, "smartLinkData": {"ids": []}, "text": text,
+            "instagramData": {"type": "REEL", "showReelOnFeed": True},
+            "tiktokData": {"title": text, "disableComment": False, "disableDuet": False, "disableStitch": False,
+                           "privacyOption": "PUBLIC_TO_EVERYONE", "commercialContentThirdParty": False,
+                           "commercialContentOwnBrand": False, "autoAddMusic": False, "isAigc": ki},
+            "youtubeData": {"title": youtube_titel(v), "type": "short", "privacy": "public",
+                            "tags": mc.get("youtube_tags", []), "category": mc.get("youtube_kategorie", "EDUCATION"),
+                            "madeForKids": False, "isAiGeneratedContent": ki, "notifySubscribers": True},
+        }
+        print(json.dumps({"id": v["id"], "termin": v["termin"], "date": zeit.isoformat(),
+                          "info": json.dumps(info, ensure_ascii=False)}, ensure_ascii=False))
+
 # ---------------------------------------------------------------- Kommandozeile
 
 FUELLWOERTER = {"vs", "oder", "und", "der", "die", "das", "dem", "den", "ein", "eine", "einen", "im", "in", "am", "an",
@@ -605,6 +641,8 @@ def main():
     parser.add_argument("--uhrzeiten", help="für --plan, z. B. 17:30,20:30 (Standard aus config.json)")
     parser.add_argument("--nur-drive", action="store_true",
                         help="für --plan ohne lokale Videos (Cloud): fertig ist, was in drive_links.json steht")
+    parser.add_argument("--metricool-posts", nargs=2, metavar=("VON", "BIS"),
+                        help="geplante Posts dieser Tage (JJJJ-MM-TT) als JSON-Zeilen für Metricools API")
     args = parser.parse_args()
 
     cfg = lade_json(CONFIG_DATEI)
@@ -647,6 +685,14 @@ def main():
         videos = [p for p in (os.path.join(ausgabe, dateiname(v) + ".mp4") for v in vergleiche) if os.path.exists(p)]
         neu = sum(nach_drive(p, drive) for p in videos)
         print(f"✓ {neu} von {len(videos)} Videos nach {drive} kopiert")
+        return
+
+    if args.metricool_posts:
+        try:
+            von, bis = (f"{datetime.date.fromisoformat(d)}" for d in args.metricool_posts)
+        except ValueError:
+            sys.exit("✗ --metricool-posts bitte so angeben: 2026-12-07 2026-12-13")
+        metricool_posts(vergleiche, cfg, von, bis)
         return
 
     if args.plan:
