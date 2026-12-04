@@ -37,7 +37,7 @@ python3 generate.py --check
 | jederzeit | du | Ideen in `IDEEN.md` eintragen (auf GitHub → Stift-Symbol) oder Claude schreiben |
 | Fr | Cloud | 21 neue Vergleiche (3 pro Tag): zuerst offene Ideen aus `IDEEN.md`, dann nach `REDAKTIONSPLAN.md` |
 | Fr–So früh | **du am Mac** | `~/Documents/dotchitv/woche.sh` – holt Inhalte und rendert **IQKnacker und Dotchi** |
-| So früh | Cloud | plant die nächste Woche (Montag bis Sonntag), trägt die Posts direkt in Metricool ein und legt die Übersicht `postingplan_dotchi_….xlsx` in den Drive-Ordner |
+| So früh | Cloud | plant die nächste Woche (Montag bis Sonntag), trägt die Posts direkt in Metricool ein (Instagram und TikTok, YouTube seit 04.12.2026 aus) und legt die Übersicht `postingplan_dotchi_….xlsx` in den Drive-Ordner |
 | So | **du** | nichts – nur wenn die Aufgabe meldet, dass Metricool nicht erreichbar war: `metricool_dotchi_….csv` aus Drive importieren (Kalender → ⋮ → CSV importieren), spätestens Montag 12:30 |
 
 ## Automatik am Mac (einmal einrichten, dann nie wieder vergessen)

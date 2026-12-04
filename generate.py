@@ -532,7 +532,7 @@ def metricool_csv(ausgabe, cfg, posts, von, bis):
             "Text": caption_text(v, cfg), "Date": datum.isoformat(), "Time": f"{uhrzeit}:00", "Draft": "false",
             "Facebook": "false", "Twitter/X": "false", "LinkedIn": "false", "GBP": "false", "Pinterest": "false",
             "Threads": "false", "Bluesky": "false", "Shortener": "false",
-            "Instagram": "true", "TikTok": "true", "Youtube": "true", "Picture Url 1": link,
+            "Instagram": "true", "TikTok": "true", "Youtube": "false", "Picture Url 1": link,  # YouTube seit 04.12.2026 aus
             "Instagram Post Type": "REEL", "Instagram Show Reel On Feed": "true",
             "Youtube Video Title": youtube_titel(v), "Youtube Video Type": "SHORT", "Youtube Video Privacy": "PUBLIC",
             "Youtube video for kids": "false", "Youtube AI generated content": ki,
@@ -580,19 +580,17 @@ def metricool_posts(vergleiche, cfg, von, bis):
         info = {
             "autoPublish": True, "draft": False, "descendants": [], "firstCommentText": "", "hasNotReadNotes": False,
             "media": [link], "mediaAltText": [],
-            "providers": [{"network": "instagram"}, {"network": "tiktok"}, {"network": "youtube"}],
+            "providers": [{"network": "instagram"}, {"network": "tiktok"}],  # YouTube seit 04.12.2026 aus
             "publicationDate": {"dateTime": f"{zeit:%Y-%m-%dT%H:%M:%S}", "timezone": "Europe/Berlin"},
             "shortener": False, "smartLinkData": {"ids": []}, "text": text,
             "instagramData": {"type": "REEL", "showReelOnFeed": True},
             "tiktokData": {"title": text, "disableComment": False, "disableDuet": False, "disableStitch": False,
                            "privacyOption": "PUBLIC_TO_EVERYONE", "commercialContentThirdParty": False,
                            "commercialContentOwnBrand": False, "autoAddMusic": False, "isAigc": ki},
-            "youtubeData": {"title": youtube_titel(v), "type": "short", "privacy": "public",
-                            "tags": mc.get("youtube_tags", []), "category": mc.get("youtube_kategorie", "EDUCATION"),
-                            "madeForKids": False, "isAiGeneratedContent": ki, "notifySubscribers": True},
         }
         print(json.dumps({"id": v["id"], "termin": v["termin"], "date": zeit.isoformat(),
                           "info": json.dumps(info, ensure_ascii=False)}, ensure_ascii=False))
+
 
 # ---------------------------------------------------------------- Kommandozeile
 
