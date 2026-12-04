@@ -88,6 +88,21 @@ Rate das Gehalt = Gehalt und Preis-Raten, Max & Tim = Sketch, Mythos = Wow.
 
 ## 📊 Erkenntnisse aus den Zahlen (bei jeder Auswertung oben ergänzen)
 
+- **Stand 04.12.2026** (KW 48, 23.–29.11.: 20 TikToks, 19 Reels; YouTube seit 04.12. aus): **alle Ziele verfehlt** –
+  TikTok-Median 234 Aufrufe (4 Wochen davor 258), Spitze 402 (Ziel 1.000); Instagram-Wegwisch-Median 76,5 % (davor 71 %,
+  Ziel < 55 %), kein Reel unter 55 %; 0 Videos mit ≥ 5 Kommentaren (insgesamt 4 Kommentare, 1 Share).
+  - Gewinner: Sketch „Wir sind doch eine Familie“ (#91, 402 Aufrufe), Preis-Raten Weihnachtsbaum (#108, 59 % weggewischt)
+    und Top 1 % (#96, 65 %). Verlierer: Texttafel-Fakten – Datenschutzerklärungen (#105, 84 Aufrufe), Arzt vs. Zahnarzt
+    (#98, 164), Black-Friday-Serie Teil 3 (#109, 88 % weggewischt), Black-Friday-Umsatz (#103, 80,5 %).
+  - Hook-Arten über beide Wochen (nur Hinweis, kleine Zahlen): `raten` als erste Szene 62 % weggewischt (n = 4),
+    `bild` 70 % (n = 7), `titel` mit Dotchi 75 % (n = 20) – Dotchi auf der Titeltafel zieht kaum besser als eine Texttafel.
+  - Laufende Woche 30.11.–03.12. (erste Phase-2-Woche, alle ≤ 28 s, Hinweis): TikTok-Median 340 (+45 %), Wegwischen
+    66 %; Spitzen „Wie viel hast du schon verdient? Nach Alter“ (#120, 649 Aufrufe, 25 Likes) und ICE-Raten (#117, 459);
+    Adventskalender-Raten (#112) 48 % und Erstes Smartphone (#123) 50 % – erstmals Reels unter 55 %. Kommentare weiter ≈ 0.
+  - Folgerung: **mehr** `raten`-Einstiege, „deine eigene Zahl“-Themen (Gehalt/Verdienst nach Alter) und Sketche über
+    Chef und Gehalt; **weniger** reine Titeltafel-Fakten (Black-Friday-Statistik, Datenschutz, Strom) – wenn `titel`,
+    dann als Frage an „dich“ in höchstens 8 Wörtern.
+
 - **Stand 29.11.2026** (105 TikToks, ~100 Reels): Die erste Sekunde entscheidet – im Schnitt wischen auf Instagram
   rund 70 % in den ersten 3 Sekunden weg, Figuren und Geschichten am wenigsten (40–50 %), Haushalts- und
   Strom-Tipps am meisten (über 90 %). Details und Regeln: „🚀 Phase 2“ oben.
