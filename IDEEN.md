@@ -17,7 +17,6 @@ beide Kanäle stehen in `TRENDS.md`.
 ## Offen
 
 **🔥 Trend & Wow – zuerst umsetzen (Zeitpunkt beachten):**
-- Dotchi Wrapped: „Dein Jahr 2026 in Geld“ – so viele Stunden gearbeitet, so viel für Kaffee, so viel Handyzeit … als Jahresrückblick (Beispielrechnung mit Median-Werten), passend zu den Jahresrückblicken der Apps (posten 07.–13.12.)
 - Kino-Doppel 16./17.12. (Avengers: Doomsday, Dune: Part Three): zwei Kinoabende vs. ein Monat Streaming – Kinopreis aus #14 nicht wiederholen (posten 14.–17.12.)
 - ⚠️ Warnung zum Weiterschicken: Gutscheine von 2023 verfallen am 31.12.2026 (3 Jahre ab Jahresende, siehe #81 – neuer Blickwinkel: „Schau jetzt in die Schublade“, „Schick das deiner Mama“) (posten 27.–30.12.)
 - Silvester: Feuerwerk – wie viel Euro pro Sekunde Leuchten? (posten 28.–31.12.)
@@ -26,16 +25,18 @@ beide Kanäle stehen in `TRENDS.md`.
 - Dry January: Was spart ein Monat ohne Alkohol? (posten 04.–10.01.)
 
 **💼 Gehalt (jede Woche mehrere, siehe REDAKTIONSPLAN):**
-- Montags „Rate das Gehalt“ (Phase 2, siehe REDAKTIONSPLAN): jede Woche ein Beruf, z. B. Pilot/in, Lokführer/in, Notfallsanitäter/in, Bäcker/in, Fluglotse/-lotsin, Hebamme – Median brutto Vollzeit aus dem Entgeltatlas
+- Montags „Rate das Gehalt“ (Phase 2, siehe REDAKTIONSPLAN): jede Woche ein Beruf, z. B. Pilot/in, Fluglotse/-lotsin, Hebamme (Bäcker/in ✅ #135) – Median brutto Vollzeit aus dem Entgeltatlas
 - Max & Tim (So 10.01.): Gehalt verhandeln im neuen Jahr
 
 **Weitere:**
-- Sonntags „Max & Tim“ (Phase 2), eine neue Folge pro Woche: 13.12. Last-Minute-Geschenke vs. früh gekauft · 20.12. Heiligabend-Essen: Gans vs. Würstchen mit Kartoffelsalat · 27.12. Silvester: Party vs. Raclette zu Hause · 03.01. Vorsätze: das Fitnessstudio-Abo
-- Mittwochs „Würdest du …?“ (Phase 2): „1.000 € – dafür ein Jahr kein Kaffee to go?“, „5.000 € – dafür ein Jahr kein Streaming?“, „2.000 € – dafür ein Jahr kein Lieferdienst?“
-- Freitags „Dotchi checkt: Mythos oder wahr?“ (Phase 2): „Mit mehr Gehalt bleibt wegen der Steuer am Ende weniger übrig?“ (Progression als Beispielrechnung, keine Politik), „Handy über Nacht laden schadet dem Akku?“, „Läden müssen Bargeld annehmen?“ – nur mit Quellen (Verbraucherzentrale, Stiftung Warentest, Gesetz)
+- Sonntags „Max & Tim“ (Phase 2), eine neue Folge pro Woche: 20.12. Heiligabend-Essen: Gans vs. Würstchen mit Kartoffelsalat · 27.12. Silvester: Party vs. Raclette zu Hause · 03.01. Vorsätze: das Fitnessstudio-Abo
+- Mittwochs „Würdest du …?“ (Phase 2): „5.000 € – dafür ein Jahr kein Streaming?“, „2.000 € – dafür ein Jahr kein Lieferdienst?“
+- Freitags „Dotchi checkt: Mythos oder wahr?“ (Phase 2): „Handy über Nacht laden schadet dem Akku?“, „Läden müssen Bargeld annehmen?“ – nur mit Quellen (Verbraucherzentrale, Stiftung Warentest, Gesetz)
 
 ## Umgesetzt
 
+- 🔥 Dotchi Wrapped: Dein Jahr 2026 in Zahlen (#138), 💼 Rate das Gehalt: Bäcker/in (#135), 🤔 Würdest du: 1.000 € ohne Kaffee to go (#141), 🔍 Mythos: mehr Gehalt = weniger netto? (#146), 👬 Max & Tim: früh vs. last minute (#153)
+- Woche 07.–13.12.: Weihnachtsmann mieten (#133), 🎭 Sketch Brückentage 2027 (#134), Steuererklärung 2022 bis Silvester (#136), Paket-Frist 21.12. (#137), ⏳ Geschenke nach Alter (#139), 🎯 Preis-Raten Skipass (#140), Game Awards: In-Game-Käufe (#142), 🎭 Sketch Überstunden (#143), 🎯 Preis-Raten Nobelpreis (#144), Auto-Alter (#145), Serie „Arbeiten an Weihnachten“ Teil 1/2 Gehälter (#147) und Teil 2/2 Feiertagszuschlag (#150), Brief an den Weihnachtsmann (#148), 💼 Laden vs. Lager (#149), Winterjacke pro Tragetag (#151), Bargeld im Portemonnaie (#152)
 - Würdest du für 10.000 € ein Jahr aufs Handy verzichten? (#131, erstes „Würdest du …?“)
 - Max & Tim: Geschenke für alle oder Wichteln? (#132, erste Sonntags-Folge)
 - Kaffee to go vs. Zuhause (#1)
