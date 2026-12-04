@@ -102,6 +102,7 @@ Der Mac verändert beim Rendern keine dieser Dateien – `git pull` klappt desha
   "hashtags": ["#kaffee"],                       // 1–2 eigene; Themen- und Kanal-Hashtags kommen dazu
   "fuss": "Beispielrechnung · 3,50 € vs. 0,30 € · 220 Arbeitstage",   // Annahmen bzw. Quelle, immer sichtbar
   "quellen": ["https://…"],                      // optional, für echte Zahlen Pflicht
+  "kommentar": "Dotchi ist Team A 😏 Wer hält dagegen? Schreib B 👇",  // erster Kommentar des Kanals (Metricool)
   "szenen": [ … ]                                // eine Szene pro gesprochenem Satz
 }
 ```

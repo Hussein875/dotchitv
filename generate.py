@@ -559,6 +559,20 @@ def metricool_csv(ausgabe, cfg, posts, von, bis):
 
 
 
+def erster_kommentar(v):
+    """Erster Kommentar des Kanals unter dem Post (Wunsch 04.12.2026: mehr Kommentare). Ein leerer
+    Kommentarbereich schreckt ab – ein eigener Kommentar mit Antwort-Vorlage senkt die Hürde.
+    Steht im Eintrag `kommentar`, gilt der; sonst die Kommentar-Frage der letzten Szene."""
+    if v.get("kommentar"):
+        return v["kommentar"].strip()
+    letzte = v["szenen"][-1] if v.get("szenen") else {}
+    zeilen = letzte.get("zeilen") if letzte.get("typ") == "liste" else None
+    if not zeilen:
+        return ""
+    text = " ".join(z if isinstance(z, str) else str(z[0]) for z in zeilen)
+    return re.sub(r"\s+", " ", text.replace("*", "")).strip()
+
+
 def metricool_posts(vergleiche, cfg, von, bis):
     """Die geplanten Posts vom Tag `von` bis `bis` (je einschließlich, JJJJ-MM-TT) als Daten für Metricools API
     (createScheduledPost der Marke „Dotchi TV“) – mit denselben Einstellungen wie die CSV. Gibt pro Post eine
@@ -578,7 +592,8 @@ def metricool_posts(vergleiche, cfg, von, bis):
         zeit = datetime.datetime.strptime(v["termin"], "%Y-%m-%d %H:%M").replace(tzinfo=zone)
         text = caption_text(v, cfg)
         info = {
-            "autoPublish": True, "draft": False, "descendants": [], "firstCommentText": "", "hasNotReadNotes": False,
+            "autoPublish": True, "draft": False, "descendants": [], "firstCommentText": erster_kommentar(v),
+            "hasNotReadNotes": False,
             "media": [link], "mediaAltText": [],
             "providers": [{"network": "instagram"}, {"network": "tiktok"}],  # YouTube seit 04.12.2026 aus
             "publicationDate": {"dateTime": f"{zeit:%Y-%m-%dT%H:%M:%S}", "timezone": "Europe/Berlin"},

@@ -33,6 +33,12 @@ Führerscheins“ (#86, 4).
 2. **Mindestens 7 von 21 Videos mit Figuren** (`bild`-Szenen: Geschichten, Sketche, Max & Tim) – bisher waren es 4.
 3. **Kommentar-Köder:** Am Ende nach einer **eigenen Zahl** fragen, die jeder kennt und gern zeigt (Internet-Speed,
    Preis des eigenen Führerscheins, Alter, Stadt, Baujahr des Autos) oder **A/B bzw. JA/NEIN** bei einem Dilemma.
+   **Seit 04.12.2026 Pflicht für jeden neuen Eintrag: Feld `kommentar`** – der erste Kommentar des Kanals unter dem
+   Post (der Wochenplan setzt ihn in Metricool). Darin **bezieht Dotchi klar Stellung und fordert Widerspruch heraus**,
+   statt die Frage aus dem Video zu wiederholen, z. B. „Dotchi ist Team Tim 🎲 Wer hält zu Max? Schreib A 👇“ oder
+   „9 € pro Stunde Handyzeit? Dotchi sagt nein 😏 Wer würde das Geld trotzdem nehmen? JA 👇“. Höchstens ~110 Zeichen,
+   antwortbar mit einem Wort, frech aber nie gegen Personen oder Gruppen, keine neue Zahl, die nicht im Video steht.
+   Grund: Bis 03.12. kamen auf 40 Videos fast keine Kommentare – ein leerer Kommentarbereich schreckt ab.
 4. **Weiterschicken:** pro Woche mindestens 3 Videos, die man jemandem schickt – Sketche über Chef, Kollegen,
    Partner, Eltern oder Warnungen zum Weiterleiten („Schick das deiner Mama“).
 5. **Kürzer:** 18–28 Sekunden, nie über 30 (siehe Tempo). Lieber eine Szene weniger.
