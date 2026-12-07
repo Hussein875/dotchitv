@@ -94,6 +94,22 @@ Rate das Gehalt = Gehalt und Preis-Raten, Max & Tim = Sketch, Mythos = Wow.
 
 ## 📊 Erkenntnisse aus den Zahlen (bei jeder Auswertung oben ergänzen)
 
+- **Stand 07.12.2026** (KW 49, 30.11.–06.12.: 21 TikToks, 21 Reels, erste volle Phase-2-Woche): **deutlich besser, Ziele
+  noch verfehlt** – TikTok-Median 347 Aufrufe (4 Wochen davor 253, +37 %), Spitze 649 (Ziel 1.000); Instagram-Wegwisch-Median
+  67,3 % (davor 73,1 %, Ziel < 55 %), 5 Reels unter 55 %; 0 Videos mit ≥ 5 Kommentaren (TikTok 8 Kommentare, 3 Shares).
+  - Gewinner: Verdient nach Alter (#120, 649 Aufrufe, 26 Likes), Deutschlandticket Teil 2 (#121, 504), Umtausch „Darauf hast
+    du kein Recht“ (#122, 499 und 46 % weggewischt), ICE-Raten (#117, 460), Weihnachtskarte (#125, 48 %), Adventskalender-Raten
+    (#112, 48 %), Erstes Smartphone (#123, 50 %). Verlierer: Winterreifen (#129, 91 % weggewischt), Deutschlandticket Teil 1
+    (#118, 80 %), Bar oder Karte (#113, 76,5 %), Gehalt AT vs. DE (#127, 253 Aufrufe); Max & Tim (#132, 123) und „Würdest du“
+    (#131, 217) liefen erst Sonntag und hatten weniger als einen Tag – nächste Woche neu bewerten.
+  - Hinweise (kleine Zahlen, kein Beleg): Über 2 Wochen liegen `raten` (65 %, n = 5) und `bild` (68 %, n = 7) beim Wegwischen
+    vor `titel` mit Dotchi (73 %, n = 30), auf TikTok alle gleich (~270–290). Am besten hielten Titel mit **„du“ und einem
+    Irrtum oder einer eigenen Erinnerung** („Darauf hast du kein Recht“, „Wie alt warst du …?“), am schlechtesten trockene
+    Zahl-Titel (Ticketpreis-Verlauf, Bargeldquote, Reifen-Gesetz).
+  - Folgerung: **mehr** „Du irrst dich“-Hooks (passt zum Mythos-Check am Freitag), „deine eigene Zahl“ (Alter, erstes Handy,
+    Verdienst) und Preis-Raten; **weniger** Preis-Verläufe und Statistik-Titel ohne „du“. Kommentare bleiben das schwächste
+    Ziel: Fragen mit einer Zahl, die jeder hat („Schreib dein Alter“), statt JA/NEIN.
+
 - **Stand 04.12.2026** (KW 48, 23.–29.11.: 20 TikToks, 19 Reels; YouTube seit 04.12. aus): **alle Ziele verfehlt** –
   TikTok-Median 234 Aufrufe (4 Wochen davor 258), Spitze 402 (Ziel 1.000); Instagram-Wegwisch-Median 76,5 % (davor 71 %,
   Ziel < 55 %), kein Reel unter 55 %; 0 Videos mit ≥ 5 Kommentaren (insgesamt 4 Kommentare, 1 Share).
