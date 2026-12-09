@@ -286,17 +286,26 @@ def antwort_karte(buchstabe, antwort, richtig=False, breite=740, hoehe=118):
     return ebene
 
 
+# Tempo-Einstellungen aus config.json → video.tempo (seit 09.12.2026: „langsam, langweilig“ – alles straffer)
+TEMPO = {}
+
+
+def raten_sekunden(sz):
+    """Countdown-Länge: aus der Szene, aber höchstens video.tempo.raten_max_sekunden."""
+    return min(int(sz.get("sekunden", 5)), int(TEMPO.get("raten_max_sekunden", 99)))
+
+
 def raten_zeiten(sz):
     """(Countdown-Start, Auflösung) in Sekunden ab Szenenbeginn – erst wird die Frage gesprochen."""
-    start = max(sz.get("_sprechdauer", 2.0) + 0.2, 1.4)
-    return start, start + int(sz.get("sekunden", 5))
+    start = max(sz.get("_sprechdauer", 2.0) + TEMPO.get("raten_vorlauf", 0.2), 1.4)
+    return start, start + raten_sekunden(sz)
 
 
 def zeichne_raten(bild, t, sz):
     """Preis-Raten: Frage, Antworten A/B/C und ein Countdown – dann stempelt Dotchi die richtige Antwort ab."""
     vor = t + (HOOK_VORLAUF if sz.get("_hook") else 0)       # beim Hook sind die Einblendungen schon „gelaufen“
     start, aufloesung = raten_zeiten(sz)
-    sekunden = int(sz.get("sekunden", 5))  # nicht aufloesung - start: das ergibt 4,999… und der Ring zeigt „4“ statt „5“
+    sekunden = raten_sekunden(sz)  # nicht aufloesung - start: das ergibt 4,999… und der Ring zeigt „4“ statt „5“
     geloest = clamp((t - aufloesung) / 0.3)
     groesse = sz.get("groesse", 88)
     while groesse > 56 and len(fett.umbrechen(sz["frage"], groesse, 960)[0]) > 2:   # höchstens zwei Zeilen
@@ -432,12 +441,12 @@ class Szene:
         `pause`: Luft nach dem Satz (config.json → video.pause_nach_satz)."""
         d = self.daten
         d["_sprechdauer"] = sprechdauer
-        dauer = max(d.get("min", 2.4), sprechdauer + pause)
+        dauer = max(d.get("min", TEMPO.get("min_szene", 2.4)), sprechdauer + pause)
         if d["typ"] == "raten":
             start, aufloesung = raten_zeiten(d)
             self.ticks = [start + i for i in range(round(aufloesung - start))]
             self.stempel = aufloesung
-            dauer = aufloesung + d.get("nachlauf", 1.5)
+            dauer = aufloesung + d.get("nachlauf", TEMPO.get("raten_nachlauf", 1.5))
         elif d["typ"] == "reihen":
             fertig = 0.25 + (len(d["reihen"]) - 1) * reihen_abstand(d) + 0.8
             if d.get("ching", True) is True:
@@ -449,6 +458,8 @@ class Szene:
 class Video:
     def __init__(self, eintrag, cfg):
         self.eintrag = eintrag
+        TEMPO.clear()
+        TEMPO.update(cfg.get("video", {}).get("tempo", {}))
         # Geschichten-Szenen brauchen die Figuren des Eintrags (Aussehen einmal pro Video festgelegt)
         self.szenen = [Szene(dict(s, _figuren=eintrag.get("figuren", {})) if s["typ"] == "bild" else dict(s))
                        for s in eintrag["szenen"]]

@@ -26,8 +26,9 @@
       "dotchi": "christian"
     },
     "straffen": {
-      "ziel_zeichen_pro_s": 16,
-      "max_faktor": 1.25
+      "ziel_zeichen_pro_s": 17.5,
+      "max_faktor": 1.3,
+      "min_faktor": 1.08
     }
   },
   "audio": {
@@ -40,7 +41,14 @@
     "fps": 30,
     "loop": 0.3,
     "max_sekunden": 30,
-    "pause_nach_satz": 0.4
+    "pause_nach_satz": 0.15,
+    "tempo": {
+      "_hinweis": "seit 09.12.2026: Videos straffer (Nutzer: „langsam, langweilig“)",
+      "raten_max_sekunden": 3,
+      "raten_vorlauf": 0.1,
+      "raten_nachlauf": 0.7,
+      "min_szene": 1.6
+    }
   },
   "themen": {
     "geld": {

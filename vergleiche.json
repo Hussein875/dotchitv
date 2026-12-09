@@ -9092,7 +9092,7 @@
     "szenen": [
       {
         "typ": "raten",
-        "sprich": "Was kostet der Führerschein heute? Du hast fünf Sekunden.",
+        "sprich": "Was kostet der Führerschein heute? Du hast drei Sekunden.",
         "frage": "Was kostet der *Führerschein* heute?",
         "emoji": "🚗",
         "optionen": [
@@ -9173,7 +9173,7 @@
     "szenen": [
       {
         "typ": "raten",
-        "sprich": "GTA 6 ist da. Wie viel hat GTA 5 am ersten Tag verdient? Du hast fünf Sekunden.",
+        "sprich": "GTA 6 ist da. Wie viel hat GTA 5 am ersten Tag verdient? Du hast drei Sekunden.",
         "frage": "GTA 5: Wie viel Geld am *1. Tag*?",
         "emoji": "🎮",
         "optionen": [
@@ -9572,7 +9572,7 @@
     "szenen": [
       {
         "typ": "raten",
-        "sprich": "Was kostet ein Kind, bis es 18 ist? Du hast fünf Sekunden.",
+        "sprich": "Was kostet ein Kind, bis es 18 ist? Du hast drei Sekunden.",
         "frage": "Was kostet ein *Kind* bis 18?",
         "emoji": "👶",
         "optionen": [
@@ -9868,7 +9868,7 @@
     "szenen": [
       {
         "typ": "raten",
-        "sprich": "Ab welchem Gehalt gehörst du zu den obersten ein Prozent? Du hast fünf Sekunden.",
+        "sprich": "Ab welchem Gehalt gehörst du zu den obersten ein Prozent? Du hast drei Sekunden.",
         "frage": "Ab wann bist du *Top 1 %*?",
         "emoji": "💶",
         "optionen": [
@@ -11414,7 +11414,7 @@
     "szenen": [
       {
         "typ": "raten",
-        "sprich": "Was kostet eine zwei Meter große Nordmanntanne? Du hast fünf Sekunden.",
+        "sprich": "Was kostet eine zwei Meter große Nordmanntanne? Du hast drei Sekunden.",
         "frage": "Was kostet eine *2-m-Nordmanntanne*?",
         "emoji": "🎄",
         "optionen": [
@@ -11798,7 +11798,7 @@
     "szenen": [
       {
         "typ": "raten",
-        "sprich": "Fruchtgummi im Adventskalender: Was kostet das Kilo? Du hast fünf Sekunden.",
+        "sprich": "Fruchtgummi im Adventskalender: Was kostet das Kilo? Du hast drei Sekunden.",
         "frage": "Adventskalender: Was kostet *1 Kilo* Gummis?",
         "emoji": "🎁",
         "optionen": [
@@ -12335,7 +12335,7 @@
     "szenen": [
       {
         "typ": "raten",
-        "sprich": "Was kostet ein neuer ICE? Du hast fünf Sekunden.",
+        "sprich": "Was kostet ein neuer ICE? Du hast drei Sekunden.",
         "frage": "Was kostet ein neuer *ICE*?",
         "emoji": "🚄",
         "optionen": [
@@ -13054,7 +13054,7 @@
     "szenen": [
       {
         "typ": "raten",
-        "sprich": "Was verdienen Akademiker im Mittel? Du hast fünf Sekunden.",
+        "sprich": "Was verdienen Akademiker im Mittel? Du hast drei Sekunden.",
         "frage": "Was verdienen *Akademiker* im Mittel?",
         "emoji": "🎓",
         "optionen": [
@@ -14284,7 +14284,7 @@
     "szenen": [
       {
         "typ": "raten",
-        "sprich": "Was verdient ein Bäcker im Monat? Du hast fünf Sekunden.",
+        "sprich": "Was verdient ein Bäcker im Monat? Du hast drei Sekunden.",
         "frage": "Was verdient ein *Bäcker* im Monat?",
         "emoji": "🥖",
         "optionen": [
@@ -14809,7 +14809,7 @@
     "szenen": [
       {
         "typ": "raten",
-        "sprich": "Was kostet ein Skitag in Österreich? Du hast fünf Sekunden.",
+        "sprich": "Was kostet ein Skitag in Österreich? Du hast drei Sekunden.",
         "frage": "Was kostet ein *Skitag* in Österreich?",
         "emoji": "⛷️",
         "optionen": [
@@ -15235,7 +15235,7 @@
     "szenen": [
       {
         "typ": "raten",
-        "sprich": "Wie viel Geld gibt's für einen Nobelpreis? Du hast fünf Sekunden.",
+        "sprich": "Wie viel Geld gibt's für einen Nobelpreis? Du hast drei Sekunden.",
         "frage": "Wie viel Geld bringt ein *Nobelpreis*?",
         "emoji": "🏅",
         "optionen": [

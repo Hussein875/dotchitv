@@ -275,7 +275,8 @@ def straffen(stimme, satz, cfg):
     if len(laut) == 0:
         return stimme
     sprechzeit = (laut[-1] - laut[0]) / SR
-    faktor = min(st.get("max_faktor", 1.25), st["ziel_zeichen_pro_s"] * sprechzeit / max(1, len(ausgeschrieben(satz))))
+    faktor = min(st.get("max_faktor", 1.25), max(st.get("min_faktor", 1.0),
+                 st["ziel_zeichen_pro_s"] * sprechzeit / max(1, len(ausgeschrieben(satz)))))
     # etwas Rand lassen, damit leise An- und Auslaute (s, f, t) nicht abgeschnitten werden
     kern = stimme[max(0, laut[0] - int(0.04 * SR)):min(len(stimme), laut[-1] + int(0.1 * SR))].astype(np.float32)
     if faktor > 1.02:
