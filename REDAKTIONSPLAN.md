@@ -3,6 +3,32 @@
 Leitlinie für die Freitags-Aufgabe (und für dich). **3 Videos pro Tag** (12:30, 17:30, 20:30 Uhr) = **21 pro Woche**.
 Geld und Zahlen ziehen am meisten – deshalb liegt der Schwerpunkt dort.
 
+## 🎬 Phase 3: Geschichten, Witz, schnelle Fakten (seit 09.12.2026 – hat Vorrang vor allem darunter)
+
+Wunsch des Nutzers: „Erzählungen, Witz, interessante Fakten – schnell, keine Langeweile. Es muss interessant sein!“
+Die Zahlen geben ihm recht: Figuren-Videos (Max & Tim, Sketche) werden am seltensten weggewischt und am meisten
+kommentiert. Seit 09.12. gibt es dafür echte Stimmen: Jan erzählt, Figuren sprechen selbst (siehe README „Stimmen“).
+
+1. **Mindestens 11 von 21 Videos sind Geschichten mit Figuren** (`bild`-Szenen, Sprechblasen): Max & Tim,
+   Sketche aus Büro, WG, Familie, Supermarkt, Date, Urlaub – Situationen, in denen man sich selbst oder einen
+   Freund wiedererkennt. Der Rest: Preis-Raten, „Würdest du …?“, Mythos-Check, schnelle Fakten-Videos.
+2. **Figuren sprechen selbst:** In Geschichten spricht mindestens eine Figur ihren Satz mit `"sprecher": "<figur>"`
+   (Max = Lenny, Tim = Lars, Dotchi = Christian; neue Figuren bekommen unter `figuren` eine eigene `"stimme"`:
+   Frauen `laura`, `anna` oder `ela`, Männer `lenny`, `lars` oder `christian`). Jan erzählt nur dazwischen.
+   Abwechslung: nicht jede Woche dieselben Nebenfiguren und Stimmen.
+3. **Jedes Video hat eine Pointe:** eine Wendung, ein trockener Spruch, eine Figur, die am Ende recht behält oder
+   reinfällt. Gute Pointe = man will es jemandem schicken. Witz kommt aus der Situation, nie auf Kosten von
+   Gruppen oder echten Personen.
+4. **Pro Video ein Fakt, den kaum einer kennt** („Wusstest du …?“), belegt und mit Quelle im `fuss`. Lieber
+   ein starker Fakt als drei mittelmäßige.
+5. **Tempo:** spätestens alle 3 Sekunden ein neues Bild; kein Satz über ~60 Zeichen; 18–26 Sekunden. Der erste
+   Satz startet mitten in der Szene („Max hat gerade 400 € verbrannt.“), keine Einleitung, kein „Heute schauen wir …“.
+6. **Emotion statt Vorlesen:** Regieanweisungen `[excited]`, `[laughs]`, `[sarcastic]`, `[whispers]`, `[sighs]`
+   sparsam einsetzen (höchstens eine pro Satz, nicht in jedem Satz) – vor allem bei Pointe und Wendung.
+7. **Ersetzen erlaubt:** Ungeplante, noch nicht gerenderte Einträge (nicht in drive_links.json), die diese Regeln
+   klar verfehlen (Texttafel ohne Figur, keine Pointe), darf die Freitags-Aufgabe umschreiben oder durch bessere
+   ersetzen (ID behalten). Starke alte Videos (siehe Erkenntnisse) dürfen eine Fortsetzung bekommen.
+
 ## 🚀 Phase 2: viral gehen (seit 29.11.2026 – hat Vorrang vor den Regeln weiter unten)
 
 Ausgewertet: 105 TikToks und rund 100 Instagram-Reels (25.10.–28.11.2026, Metricool). **Das Thema ist nicht das
