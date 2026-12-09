@@ -139,7 +139,7 @@ def check(cfg):
 
 def erzeuge(v, cfg, mit_stimme=True):
     from PIL import Image
-    from audio import SR, elevenlabs, ffmpeg, geschaetzte_dauer, mischen, straffen
+    from audio import SR, elevenlabs, ffmpeg, geschaetzte_dauer, mischen, stimme_fuer, straffen
     from renderer import B, H, Video
     from text import clamp
 
@@ -147,8 +147,8 @@ def erzeuge(v, cfg, mit_stimme=True):
     os.makedirs(ausgabe, exist_ok=True)
     name = dateiname(v)
     video = Video(v, cfg)
-    stimmen = [straffen(elevenlabs(s.daten["sprich"], cfg, CACHE), s.daten["sprich"], cfg) if mit_stimme else None
-               for s in video.szenen]
+    stimmen = [straffen(elevenlabs(s.daten["sprich"], cfg, CACHE, stimme_fuer(s.daten, v, cfg)), s.daten["sprich"], cfg)
+               if mit_stimme else None for s in video.szenen]
     tempo = cfg["stimme"]["einstellungen"].get("speed", 1.0)
     straffung = cfg["stimme"].get("straffen")
     video.zeitplan([len(st) / SR if st is not None else geschaetzte_dauer(s.daten["sprich"], tempo, straffung)

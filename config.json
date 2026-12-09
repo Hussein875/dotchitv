@@ -2,14 +2,28 @@
   "kanal": "Dotchi",
   "handle": "@dotchitv",
   "stimme": {
-    "voice_id": "Ehc9dVwDGENWbpsWNTfK",
-    "modell": "eleven_multilingual_v2",
+    "voice_id": "keqaIOtp0ePlmN5jgQfy",
+    "modell": "eleven_v4",
     "einstellungen": {
-      "stability": 0.4,
+      "stability": 0.5,
       "similarity_boost": 0.8,
       "style": 0.35,
       "use_speaker_boost": true,
-      "speed": 1.15
+      "speed": 1.1
+    },
+    "besetzung": {
+      "jan": "keqaIOtp0ePlmN5jgQfy",
+      "laura": "LB5G0Z4EP98YaEgL654m",
+      "anna": "DEZHhPbmb8LVZmWufkCh",
+      "ela": "HRIShmNY56JGHVU1vXIt",
+      "lenny": "6IEvIqBOPOMUc5HwR9sQ",
+      "christian": "nsFsExJHz4xV1sOX6Kdn",
+      "lars": "raYPS0b2ZPlIzZWkcD0G"
+    },
+    "figuren_stimmen": {
+      "max": "lenny",
+      "tim": "lars",
+      "dotchi": "christian"
     },
     "straffen": {
       "ziel_zeichen_pro_s": 16,

@@ -108,6 +108,12 @@ Der Mac verändert beim Rendern keine dieser Dateien – `git pull` klappt desha
 ```
 
 Jede Szene hat `typ` und `sprich` (der gesprochene Satz – ohne `*`). Die Szene dauert so lange wie der Satz.
+
+**Stimmen (seit 09.12.2026):** Erzähler ist Jan (ElevenLabs, Modell `eleven_v4`). Mit `"sprecher": "<figur>"` spricht
+eine Figur ihren Satz selbst – mit ihrer Stimme aus `config.json` → `stimme.figuren_stimmen` (Max = Lenny, Tim = Lars,
+Dotchi = Christian) oder `"stimme": "<name>"` bei der Figur unter `figuren`. Verfügbare Stimmen: `stimme.besetzung`
+(jan, laura, anna, ela, lenny, christian, lars). Regieanweisungen in eckigen Klammern im `sprich` steuern die Emotion,
+z. B. `[excited]`, `[laughs]`, `[sarcastic]`, `[whispers]`, `[sighs]` – sparsam, höchstens eine pro Satz.
 Im Bildtext markiert `*so*` die Akzentfarbe. Szenentypen:
 
 | Typ | Felder | Wirkung |

@@ -143,9 +143,25 @@ def ssl_kontext():
         return ssl.create_default_context()
 
 
-def elevenlabs(satz, cfg, cache):
-    """Satz bei ElevenLabs sprechen lassen (MP3, zwischengespeichert) und als 44,1-kHz-Mono-Array zurückgeben."""
+def stimme_fuer(szene, eintrag, cfg):
+    """Voice-ID für eine Szene: Erzähler (stimme.voice_id) oder – mit `"sprecher": "<figur>"` – die Stimme der Figur
+    (Wunsch 09.12.2026: mehr Stimmen und Abwechslung). Reihenfolge: `stimme` der Figur im Eintrag, dann
+    stimme.figuren_stimmen, dann der Name direkt aus stimme.besetzung."""
     st = cfg["stimme"]
+    wer = (szene.get("sprecher") or "").lower()
+    if not wer:
+        return st["voice_id"]
+    name = (eintrag.get("figuren", {}).get(wer, {}).get("stimme") or st.get("figuren_stimmen", {}).get(wer) or wer)
+    besetzung = st.get("besetzung", {})
+    if name not in besetzung:
+        sys.exit(f"✗ Unbekannte Stimme „{name}“ (Sprecher „{wer}“) – erlaubt: {', '.join(sorted(besetzung))}")
+    return besetzung[name]
+
+
+def elevenlabs(satz, cfg, cache, voice_id=None):
+    """Satz bei ElevenLabs sprechen lassen (MP3, zwischengespeichert) und als 44,1-kHz-Mono-Array zurückgeben.
+    Mit eleven_v3/v4 dürfen Regieanweisungen in eckigen Klammern im Satz stehen, z. B. „[excited]“, „[laughs]“."""
+    st = dict(cfg["stimme"], voice_id=voice_id or cfg["stimme"]["voice_id"])
     kennung = json.dumps([st["voice_id"], st["modell"], st["einstellungen"], satz], sort_keys=True)
     os.makedirs(cache, exist_ok=True)
     mp3 = os.path.join(cache, hashlib.sha1(kennung.encode()).hexdigest() + ".mp3")
@@ -226,6 +242,7 @@ def ausgeschrieben(satz):
             ganz, nach = roh.split(",")
             return zahl_in_worten(int(ganz)) + " Komma " + " ".join(zahl_in_worten(int(z)) for z in nach)
         return zahl_in_worten(int(roh.replace(".", "")))
+    satz = re.sub(r"\[[^\]]*\]", " ", satz)  # Regieanweisungen wie [excited] werden nicht gesprochen
     satz = satz.replace("%", " Prozent").replace("€", " Euro").replace("$", " Dollar")
     return re.sub(r"\s+", " ", ZAHL.sub(wort, satz)).strip()
 
