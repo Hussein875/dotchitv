@@ -15848,146 +15848,151 @@
   },
   {
     "id": 154,
-    "titel": "Mias Wunschzettel: Warum Spielzeugläden jetzt Weihnachten feiern",
+    "titel": "Omas 50 € in der Waschmaschine: Ist das Geld jetzt weg?",
     "thema": "geld",
-    "konzept": "story-wunschzettel-spielwaren-drittel-jahresumsatz-nov-dez",
-    "caption": "Mia hat „nur“ 12 Wünsche 📜 Wie wichtig ist Weihnachten eigentlich für Spielzeugläden? Wie viele Wünsche hattest du als Kind? 👇",
+    "konzept": "story-beschaedigter-geldschein-bundesbank-ersatz-haelfte",
+    "caption": "Omas Geldschein mitgewaschen und zerrissen 😱 Ist das Geld jetzt weg – oder bekommst du es zurück? Schick das deiner Oma 👇",
     "hashtags": [
-      "#wunschzettel",
-      "#weihnachten"
+      "#geld",
+      "#bundesbank"
     ],
-    "fuss": "Circana (via Lebensmittel Praxis 11/2025): Spielwaren machen rund 1/3 des Jahresumsatzes im Nov./Dez. · erfundene Personen",
+    "fuss": "Deutsche Bundesbank: Ersatz in der Regel kostenlos, wenn mehr als die Hälfte vorliegt · nicht bei Absicht · erfundene Personen",
     "quellen": [
-      "https://lebensmittelpraxis.de/handel-aktuell/zentrale-management/50604-spielzeugbranche-spielwarenhandel-erwartet-mehr-umsatz-zu-weihnachten.html"
+      "https://bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-beschaedigtem-bargeld",
+      "https://www.test.de/Banknoten-Ein-halber-Geldschein-genuegt-1124470-0/"
     ],
     "figuren": {
-      "mia": {
-        "haut": "#F2C9A0",
-        "haare": "#7A4A2A",
-        "frisur": "zopf",
-        "shirt": "#E84393",
-        "hose": "#3B4252",
-        "stimme": "ela"
-      },
-      "papa": {
+      "emil": {
         "haut": "#E8B88A",
         "haare": "#3B2A1E",
         "frisur": "kurz",
-        "shirt": "#3D5A80",
+        "shirt": "#4FC3F7",
         "hose": "#3B4252",
-        "stimme": "christian",
+        "stimme": "lenny"
+      },
+      "oma": {
+        "haut": "#F2C9A0",
+        "haare": "#D8D8D8",
+        "frisur": "locken",
+        "shirt": "#E84393",
+        "hose": "#3B4252",
+        "stimme": "laura",
         "brille": true
       }
     },
     "szenen": [
       {
         "typ": "bild",
-        "ort": "zimmer",
-        "text": "Der *Wunschzettel* 📜",
-        "sprecher": "mia",
-        "sprich": "[excited] Papa, ich hab nur zwölf Wünsche!",
+        "ort": "kueche",
+        "text": "Die *Waschmaschine* 🌀",
+        "sprecher": "emil",
+        "sprich": "[sighs] Omas 50 Euro waren noch in der Jeans!",
         "figuren": [
           {
-            "wer": "mia",
-            "x": 0.3,
-            "groesse": 0.75,
-            "stimmung": "freut",
+            "wer": "emil",
+            "x": 0.5,
+            "stimmung": "traurig",
             "pose": "haelt",
-            "haelt": "📜",
-            "sagt": "Nur *12* Wünsche!"
+            "haelt": "💶",
+            "sagt": "Omas *50 €*! 😱"
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "Ein Stück *fehlt* 💔",
+        "sprich": "Ein Stück fehlt. Ist das Geld jetzt weg?",
+        "figuren": [
+          {
+            "wer": "emil",
+            "x": 0.3,
+            "stimmung": "staunt",
+            "pose": "haelt",
+            "haelt": "💶",
+            "blase": "😭"
           },
           {
-            "wer": "papa",
+            "wer": "dotchi",
             "x": 0.72,
-            "stimmung": "staunt",
-            "spiegeln": true
+            "stimmung": "denkt"
           }
         ]
       },
       {
         "typ": "zahl",
-        "sprich": "Spielzeugläden machen ein Drittel des Jahres in zwei Monaten.",
-        "oben": "Spielwaren-Umsatz Nov. + Dez.",
-        "wert": 33,
+        "sprich": "Nein. Ist mehr als die Hälfte da, gibt's einen neuen.",
+        "oben": "Vom Schein da: *mehr als*",
+        "wert": 50,
         "einheit": "%",
-        "farbe": "gold",
+        "farbe": "gruen",
         "unten": [
-          "rund *ein Drittel* des Jahres 🧸"
+          "dann ersetzt die Bundesbank ihn"
         ],
         "unten_ab": 1.5,
         "dotchi": "staunt",
         "min": 3.0
       },
       {
-        "typ": "vs",
-        "sprich": "Pro Monat zweieinhalbmal so viel wie sonst.",
-        "kopf": "Anteil am Jahresumsatz pro Monat",
-        "balken": true,
-        "links": {
-          "emoji": "☀️",
-          "name": "Jan. bis Okt.",
-          "farbe": "blau",
-          "wert": 6.7,
-          "einheit": "%",
-          "dezimalen": 1
-        },
-        "rechts": {
-          "emoji": "🎄",
-          "name": "Nov. und Dez.",
-          "farbe": "gold",
-          "wert": 16.7,
-          "einheit": "%",
-          "dezimalen": 1
-        }
+        "typ": "zahl",
+        "sprich": "Und das kostet dich: null Euro.",
+        "oben": "Gebühr für dich",
+        "wert": 0,
+        "farbe": "gruen",
+        "unten": [
+          "über deine Bank oder die Bundesbank"
+        ],
+        "unten_ab": 1.2,
+        "min": 2.6
       },
       {
         "typ": "bild",
-        "ort": "zimmer",
-        "text": "Mia hat *verstanden* 💡",
-        "sprecher": "mia",
-        "sprich": "[laughs] Dann rette ich ja die Wirtschaft!",
+        "ort": "abend",
+        "text": "",
+        "sprecher": "oma",
+        "sprich": "[laughs] Nächstes Jahr überweis ich's dir lieber.",
         "figuren": [
           {
-            "wer": "mia",
+            "wer": "oma",
             "x": 0.3,
-            "groesse": 0.75,
             "stimmung": "freut",
-            "pose": "jubelt",
-            "sagt": "Ich rette die *Wirtschaft*!"
+            "sagt": "Nächstes Mal *überweisen*!"
           },
           {
-            "wer": "papa",
+            "wer": "emil",
             "x": 0.72,
-            "stimmung": "traurig",
+            "stimmung": "freut",
             "spiegeln": true
           }
         ]
       },
       {
         "typ": "urteil",
-        "sprich": "Dotchi? Drei Wünsche reichen. Der Laden überlebt das.",
+        "sprich": "Dotchi? Nie wegwerfen. Einschicken.",
         "links": {
-          "emoji": "📜",
-          "name": "12 Wünsche"
+          "emoji": "🗑️",
+          "name": "Wegwerfen"
         },
         "rechts": {
-          "emoji": "🎁",
-          "name": "3 Wünsche"
+          "emoji": "🏦",
+          "name": "Einschicken"
         },
         "gewinner": "rechts",
-        "spruch": "Weniger *Wünsche*, mehr Freude"
+        "stempel": "LOHNT SICH",
+        "spruch": "Mehr als die Hälfte? *Geld zurück*"
       },
       {
         "typ": "liste",
-        "sprich": "Wie viele Wünsche hattest du? Schreib die Zahl!",
+        "sprich": "Schon mal Geld mitgewaschen? Schreib JA oder NEIN!",
         "zeilen": [
-          "Wie viele *Wünsche* hattest du? 📜",
-          "Schreib die *Zahl* 👇"
+          "Schon mal Geld *mitgewaschen*? 🌀",
+          "Schreib *JA* oder *NEIN* 👇",
+          "Schick das deiner *Oma* 📩"
         ],
-        "abstand": 0.9
+        "abstand": 0.85
       }
     ],
-    "kommentar": "Dotchi hatte nur einen Wunsch: mehr Münzen 🪙 Wer hatte mehr als Mia? Schreib die Zahl 👇"
+    "kommentar": "Dotchi wäscht nur Münzen – die überleben alles 🪙 Wer hat schon mal Geld mitgewaschen? JA 👇"
   },
   {
     "id": 155,
@@ -18106,186 +18111,221 @@
   },
   {
     "id": 166,
-    "titel": "200 Flaschen auf dem Balkon: So viel Geld steht bei dir rum",
-    "thema": "geld",
-    "konzept": "story-wg-pfandflaschen-balkon-wert-rueckgabequote",
-    "caption": "Die WG-Balkon-Sammlung 🍾 Wie viel Geld in 200 Pfandflaschen steckt – und wie viele Deutsche ihr Pfand wirklich zurückbringen. Wie viele stehen bei dir? 👇",
+    "titel": "Werden Schoko-Weihnachtsmänner zu Osterhasen?",
+    "thema": "essen",
+    "konzept": "mythos-schoko-weihnachtsmann-osterhase-umschmelzen",
+    "caption": "„Die werden im Januar zu Osterhasen!“ 🍫🐰 Stimmt das – oder erzählt dein Onkel Quatsch? Schick das deinem Onkel 👇",
     "hashtags": [
-      "#pfand",
-      "#wg"
+      "#schokolade",
+      "#mythos"
     ],
-    "fuss": "Einwegpfand 25 ct · DUH: 98,5 % der bepfandeten Einwegverpackungen kommen zurück · erfundene Personen",
+    "fuss": "BDSI: kein Umschmelzen, Saisonfiguren aus frischer Masse · 2024: 240 Mio. Osterhasen, 164 Mio. Weihnachtsmänner · erfundene Personen",
     "quellen": [
-      "https://www.duh.de/presse/pressemitteilungen/pressemitteilung/20-jahre-dosenpfand-deutsche-umwelthilfe-sieht-pfandsysteme-als-erfolgsmodell-und-fordert-ausweit/"
+      "https://www.yumda.com/de/news/1146877/schokolade-warum-aus-nikolaeusen-keine-hasen-werden.html",
+      "https://www.confectionerynews.com/Article/2013/04/16/Chocolate-santas-made-from-Easter-bunnies-denials/",
+      "https://www.mja.com.au/journal/2021/215/11/creche-study-testing-urban-myth-chocolate-santa-clauses-are-re-wrapped-easter"
     ],
     "figuren": {
-      "nora": {
-        "haut": "#E8B88A",
-        "haare": "#7A4A2A",
-        "frisur": "locken",
-        "shirt": "#2EC27E",
-        "hose": "#3B4252",
-        "stimme": "anna"
-      },
-      "kai": {
+      "nele": {
         "haut": "#F2C9A0",
         "haare": "#E6C068",
-        "frisur": "seite",
-        "shirt": "#FF6B6B",
+        "frisur": "zopf",
+        "shirt": "#FF9F43",
         "hose": "#3B4252",
+        "stimme": "ela"
+      },
+      "onkel": {
+        "haut": "#C68B59",
+        "haare": "#2B2B2B",
+        "frisur": "seite",
+        "shirt": "#3D5A80",
+        "hose": "#2E3440",
         "stimme": "christian"
       }
     },
     "szenen": [
       {
         "typ": "bild",
-        "ort": "kueche",
-        "text": "Der WG-*Balkon* 🍾",
-        "sprecher": "nora",
-        "sprich": "[sighs] Kai, auf dem Balkon stehen 200 Flaschen!",
+        "ort": "zimmer",
+        "text": "Mythos oder wahr? 🍫",
+        "sprecher": "onkel",
+        "sprich": "[whispers] Die werden im Januar zu Osterhasen.",
         "figuren": [
           {
-            "wer": "nora",
+            "wer": "onkel",
             "x": 0.3,
-            "stimmung": "staunt",
-            "sagt": "*200* Flaschen?!"
-          },
-          {
-            "wer": "kai",
-            "x": 0.72,
             "stimmung": "freut",
             "pose": "haelt",
-            "haelt": "🍾",
+            "haelt": "🎅",
+            "sagt": "Wird ein *Osterhase*!"
+          },
+          {
+            "wer": "nele",
+            "x": 0.72,
+            "groesse": 0.75,
+            "stimmung": "staunt",
             "spiegeln": true
           }
         ]
       },
       {
-        "typ": "zahl",
-        "sprich": "200 mal 25 Cent: 50 Euro Pfand.",
-        "oben": "200 × 25 Cent",
-        "wert": 50,
-        "farbe": "gruen",
-        "unten": [
-          "stehen auf dem Balkon 🍾"
-        ],
-        "unten_ab": 1.2,
-        "dotchi": "staunt",
-        "min": 2.8
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "",
+        "sprecher": "nele",
+        "sprich": "Echt? Aus dem Weihnachtsmann wird ein Hase?",
+        "figuren": [
+          {
+            "wer": "nele",
+            "x": 0.5,
+            "groesse": 0.75,
+            "stimmung": "staunt",
+            "sagt": "Echt jetzt?! 🐰"
+          }
+        ]
       },
       {
-        "typ": "zahl",
-        "sprich": "Dabei kommen gut 98 Prozent aller Einwegflaschen zurück.",
-        "oben": "Einwegpfand kommt zurück",
-        "wert": 98.5,
-        "einheit": "%",
-        "dezimalen": 1,
-        "farbe": "blau",
-        "unten": [
-          "laut Deutscher Umwelthilfe"
+        "typ": "titel",
+        "sprich": "Falsch. Ausgelieferte Schokolade darf nicht zurück.",
+        "zeilen": [
+          [
+            "Wieder einschmelzen?",
+            80
+          ],
+          [
+            "*Nicht erlaubt* 🚫",
+            100
+          ]
         ],
-        "unten_ab": 1.4,
-        "min": 3.0
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "vs",
+        "sprich": "Hasen gibt's sogar mehr: 240 gegen 164 Millionen.",
+        "kopf": "Hergestellt 2024",
+        "balken": true,
+        "links": {
+          "emoji": "🎅",
+          "name": "Nikoläuse",
+          "farbe": "rot",
+          "wert": 164,
+          "einheit": "Mio."
+        },
+        "rechts": {
+          "emoji": "🐰",
+          "name": "Osterhasen",
+          "farbe": "gold",
+          "wert": 240,
+          "einheit": "Mio."
+        }
       },
       {
         "typ": "bild",
-        "ort": "kueche",
+        "ort": "zimmer",
         "text": "",
-        "sprecher": "kai",
-        "sprich": "[excited] 50 Euro? Damit zahlen wir die WG-Party!",
+        "sprecher": "nele",
+        "sprich": "[laughs] Dann ess ich ihn lieber jetzt.",
         "figuren": [
           {
-            "wer": "kai",
+            "wer": "nele",
             "x": 0.3,
+            "groesse": 0.75,
             "stimmung": "freut",
-            "pose": "jubelt",
-            "sagt": "WG-*Party*! 🎉"
+            "pose": "haelt",
+            "haelt": "🍫",
+            "sagt": "Dann *jetzt*! 😋"
           },
           {
-            "wer": "nora",
+            "wer": "onkel",
             "x": 0.72,
-            "stimmung": "freut",
+            "stimmung": "traurig",
             "spiegeln": true
           }
         ]
       },
       {
         "typ": "urteil",
-        "sprich": "Dotchi? Ab zum Automaten. Pfand ist Bargeld.",
+        "sprich": "Dotchi? Mythos. Jeder Hase ist frisch.",
+        "kopf": "Weihnachtsmann wird Hase?",
         "links": {
-          "emoji": "🍾",
-          "name": "Balkon"
+          "emoji": "🐰",
+          "name": "Umgeschmolzen"
         },
         "rechts": {
-          "emoji": "🛒",
-          "name": "Automat"
+          "emoji": "🍫",
+          "name": "Frisch gemacht"
         },
         "gewinner": "rechts",
-        "spruch": "Pfand ist *Bargeld* 💶"
+        "stempel": "MYTHOS",
+        "spruch": "Jeder Hase ist *frisch* 🐰"
       },
       {
         "typ": "liste",
-        "sprich": "Wie viele Pfandflaschen stehen bei dir? Schreib die Zahl!",
+        "sprich": "Hast du's auch geglaubt? Schreib JA oder NEIN!",
         "zeilen": [
-          "Wie viele *Flaschen* stehen bei dir? 🍾",
-          "Schreib die *Zahl* 👇"
+          "Hast *du's* auch geglaubt? 🍫",
+          "Schreib *JA* oder *NEIN* 👇",
+          "Schick das deinem *Onkel* 😏"
         ],
-        "abstand": 0.9
+        "abstand": 0.85
       }
     ],
-    "kommentar": "Dotchi bringt jede Flasche sofort weg 🍾 Wer hat mehr als Kai rumstehen? Schreib die Zahl 👇"
+    "kommentar": "Dotchi hat's bis heute geglaubt 🍫 Wer auch? Schreib JA 👇"
   },
   {
     "id": 167,
-    "titel": "12 Gäste an Weihnachten = ein Heizlüfter?",
-    "thema": "strom",
-    "konzept": "story-koerperwaerme-gaeste-heizung-weihnachten",
-    "caption": "Oma friert, die Bude ist voll 🕯️ Wie viel Wärme 12 Gäste an Weihnachten wirklich machen. Wie viele seid ihr an Heiligabend? 👇",
+    "titel": "Die Rentiere vom Weihnachtsmann sind Mädchen?",
+    "thema": "alltag",
+    "konzept": "story-rentiere-weihnachtsmann-geweih-weibchen",
+    "caption": "„Die Rentiere vom Weihnachtsmann sind alles Jungs!“ 🦌 Was das Geweih im Dezember wirklich verrät. Hättest du's gewusst? 👇",
     "hashtags": [
-      "#weihnachten",
-      "#heizen"
+      "#rentier",
+      "#weihnachten"
     ],
-    "fuss": "Wärmeabgabe Mensch sitzend ca. 100 W (Uni Magdeburg) · Heizlüfter 2.000 W (Beispiel) · erfundene Personen",
+    "fuss": "Rentiere: Männchen werfen das Geweih im Spätherbst ab, Weibchen meist erst im Frühjahr (SRF Kids, wetter.de) · erfundene Personen",
     "quellen": [
-      "https://www.ltv.ovgu.de/ltv_media/Downloads/PDF/Der+Mensch+als+W%C3%A4rmetechnisches+System/Der+Mensch+als+w%C3%A4rmetechnisches+System.pdf"
+      "https://www.srf.ch/kids/eltern/rudolph-oder-rudolphine-wechselnde-augenfarbe-luft-im-fell-7-fun-facts-ueber-rentiere",
+      "https://www.wetter.de/ratgeber/rentier-fakten-enthuellt-warum-nur-weibchen-im-winter-geweihe-tragen-id30093728.html",
+      "https://www.spektrum.de/news/weibliche-rentiere-nutzen-ihr-geweih-als-snack-nach-der-geburt/2312137"
     ],
     "figuren": {
-      "oma": {
+      "ida": {
+        "haut": "#E8B88A",
+        "haare": "#7A4A2A",
+        "frisur": "zopf",
+        "shirt": "#2EC27E",
+        "hose": "#3B4252",
+        "stimme": "anna"
+      },
+      "opa": {
         "haut": "#F2C9A0",
         "haare": "#D8D8D8",
-        "frisur": "locken",
-        "shirt": "#E84393",
+        "frisur": "seite",
+        "shirt": "#8D6E63",
         "hose": "#3B4252",
-        "stimme": "laura",
+        "stimme": "lars",
         "brille": true
-      },
-      "jakob": {
-        "haut": "#C68B59",
-        "haare": "#2B2B2B",
-        "frisur": "kurz",
-        "shirt": "#3D5A80",
-        "hose": "#2E3440",
-        "stimme": "lars"
       }
     },
     "szenen": [
       {
         "typ": "bild",
         "ort": "abend",
-        "text": "4. Advent, *12 Gäste* 🕯️",
-        "sprecher": "oma",
-        "sprich": "Jakob, dreh mal die Heizung höher!",
+        "text": "Die *Rentiere* 🦌",
+        "sprecher": "ida",
+        "sprich": "Opa, die Rentiere sind alles Jungs!",
         "figuren": [
           {
-            "wer": "oma",
+            "wer": "ida",
             "x": 0.3,
-            "stimmung": "traurig",
-            "sagt": "Heizung *höher*! 🥶"
+            "groesse": 0.75,
+            "stimmung": "freut",
+            "sagt": "Alles *Jungs*! 🦌"
           },
           {
-            "wer": "jakob",
+            "wer": "opa",
             "x": 0.72,
-            "stimmung": "normal",
+            "stimmung": "freut",
             "spiegeln": true
           }
         ]
@@ -18294,77 +18334,97 @@
         "typ": "bild",
         "ort": "abend",
         "text": "",
-        "sprecher": "jakob",
-        "sprich": "[laughs] Oma, wir sind doch die Heizung!",
+        "sprecher": "opa",
+        "sprich": "[laughs] Bist du da ganz sicher?",
         "figuren": [
           {
-            "wer": "jakob",
+            "wer": "opa",
             "x": 0.5,
             "stimmung": "freut",
-            "pose": "winkt",
-            "sagt": "Wir *sind* die Heizung!"
+            "sagt": "Ganz *sicher*? 😏"
           }
         ]
       },
       {
-        "typ": "zahl",
-        "sprich": "Jeder Mensch gibt im Sitzen rund 100 Watt Wärme ab.",
-        "oben": "Wärme pro Person (sitzend)",
-        "wert": 100,
-        "einheit": "Watt",
-        "farbe": "orange",
-        "unten": [
-          "wie eine alte Glühbirne 💡"
-        ],
-        "unten_ab": 1.4,
-        "dotchi": "staunt",
-        "min": 3.0
+        "typ": "titel",
+        "sprich": "Männliche Rentiere verlieren ihr Geweih schon im Spätherbst.",
+        "zeilen": [
+          [
+            "Männchen:",
+            80
+          ],
+          [
+            "Geweih *ab* im Herbst 🍂",
+            84
+          ]
+        ]
       },
       {
-        "typ": "vs",
-        "sprich": "Zwölf Gäste: 1200 Watt. Mehr als ein halber Heizlüfter.",
-        "kopf": "Heizleistung",
-        "balken": true,
-        "links": {
-          "emoji": "👥",
-          "name": "12 Gäste",
-          "farbe": "orange",
-          "wert": 1200,
-          "einheit": "W"
-        },
-        "rechts": {
-          "emoji": "🔥",
-          "name": "Heizlüfter",
-          "farbe": "rot",
-          "wert": 2000,
-          "einheit": "W"
-        }
+        "typ": "titel",
+        "sprich": "Die Weibchen tragen es den ganzen Winter.",
+        "zeilen": [
+          [
+            "Weibchen:",
+            80
+          ],
+          [
+            "Geweih bis *Frühling* 🌷",
+            84
+          ]
+        ],
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "",
+        "sprecher": "ida",
+        "sprich": "[excited] Dann ziehen Mädchen den Schlitten!",
+        "figuren": [
+          {
+            "wer": "ida",
+            "x": 0.3,
+            "groesse": 0.75,
+            "stimmung": "freut",
+            "pose": "jubelt",
+            "sagt": "Alles *Mädchen*! 💪"
+          },
+          {
+            "wer": "opa",
+            "x": 0.72,
+            "stimmung": "freut",
+            "spiegeln": true
+          }
+        ]
       },
       {
         "typ": "urteil",
-        "sprich": "Dotchi? Runterdrehen. Die Gäste heizen mit.",
+        "sprich": "Dotchi? Mit Geweih an Weihnachten: eher Weibchen.",
+        "kopf": "Wer zieht den Schlitten?",
         "links": {
-          "emoji": "🔥",
-          "name": "Höher drehen"
+          "emoji": "👦",
+          "name": "Jungs"
         },
         "rechts": {
-          "emoji": "👥",
-          "name": "Gäste heizen"
+          "emoji": "👧",
+          "name": "Mädchen"
         },
         "gewinner": "rechts",
-        "spruch": "Jeder Gast heizt *mit* 🕯️"
+        "stempel": "EHER",
+        "spruch": "Geweih im Dezember: *Weibchen*"
       },
       {
         "typ": "liste",
-        "sprich": "Wie viele seid ihr an Heiligabend? Schreib die Zahl!",
+        "sprich": "Hättest du's gewusst? Schreib JA oder NEIN!",
         "zeilen": [
-          "Wie viele seid ihr an *Heiligabend*? 🎄",
-          "Schreib die *Zahl* 👇"
+          "Hättest *du's* gewusst? 🦌",
+          "Schreib *JA* oder *NEIN* 👇",
+          "Schick das deinen *Kindern* 📩"
         ],
-        "abstand": 0.9
+        "abstand": 0.85
       }
     ],
-    "kommentar": "Dotchi heizt nicht – er glänzt nur 🪙 Wie viele Gäste seid ihr? Schreib die Zahl 👇"
+    "kommentar": "Dotchi ist Team Rentier-Mädchen 🦌 Wer hat's schon gewusst? Schreib JA 👇"
   },
   {
     "id": 168,

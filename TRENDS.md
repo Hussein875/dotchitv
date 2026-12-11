@@ -72,7 +72,7 @@ Recherche finden. Du kannst jederzeit selbst eine Zeile ergänzen – auf GitHub
 | bis 21.12. | Weihnachtsbaum-Kauf: 2-m-Nordmanntanne wächst ca. 8–12 Jahre (Baumschul-Angaben, Nordkurier) | ✅ #158 (6 € pro Baumjahr) | Wachstums-/Jahresringe-Rätsel |
 | vor 24.12. | Weiße Weihnachten? DWD 1991–2020: Köln 3,3 %, Hamburg 6,7 %, Frankfurt 10 %, München 13,8 %; Flachland zuletzt 2010 (wetter.net, ZDF) | ✅ #164 | Wahrscheinlichkeits-Rätsel |
 | 24.12. | Heiligabend-Essen: Kartoffelsalat mit Würstchen 31 % (kaufDA 11/2026), 4 Pers. 7,10 € (IW Köln 2025) | ✅ #168 (Max & Tim) | – |
-| Nov./Dez. | Spielwaren: rund 1/3 des Jahresumsatzes im Nov./Dez. (Circana) · Geschenke-Wert: Ø 84 % des Preises (Waldfogel, AER 1993) | ✅ #154, #156 | – |
+| Nov./Dez. | Geschenke-Wert: Ø 84 % des Preises (Waldfogel, AER 1993) · Schoko-Figuren 2024: 240 Mio. Osterhasen, 164 Mio. Nikoläuse, kein Umschmelzen (BDSI) · Rentier-Weibchen tragen das Geweih im Winter | ✅ #156, #166, #167 | Rentier-Geweih-Logik |
 | 27.–31.12. | Gutscheine von 2023 verjähren am 31.12. | Warnung zum Weiterschicken (IDEEN.md, siehe #81) | – |
 | 31.12. | Silvester | „Feuerwerk vs. Party“, „Raclette vs. Fondue – was kostet der Abend?“, „Feuerwerk: Euro pro Sekunde Leuchten“ | ✅ Silvester-Rätsel, Monate-Trick (#1012) |
 
