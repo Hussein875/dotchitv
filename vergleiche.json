@@ -14133,140 +14133,6 @@
     "kommentar": "Dotchi bucht keinen – der Onkel kann das auch 😏 Wer hatte schon mal einen echten? JA 👇"
   },
   {
-    "id": 134,
-    "titel": "2027: Vier Feiertage fallen aufs Wochenende – so holst du sie zurück",
-    "thema": "zeit",
-    "konzept": "sketch-brueckentage-2027-feiertage-am-wochenende",
-    "caption": "Urlaub für 2027 schon eingetragen? 📅 Warum 2027 ein mieses Feiertagsjahr ist – und wie du mit wenigen Urlaubstagen trotzdem lange frei hast. Schick das deinem Team 👇",
-    "hashtags": [
-      "#brückentage",
-      "#urlaub"
-    ],
-    "fuss": "Bundesweite Feiertage 2027 (eigene Kalenderrechnung) · regionale Feiertage nicht eingerechnet · erfundene Personen",
-    "quellen": [
-      "https://www.gesetze-im-internet.de/arbzg/__9.html"
-    ],
-    "figuren": {
-      "kollegin": {
-        "haut": "#F2C9A0",
-        "haare": "#7A4A2A",
-        "frisur": "zopf",
-        "shirt": "#B388FF",
-        "hose": "#3B4252"
-      },
-      "du": {
-        "haut": "#E8B88A",
-        "haare": "#3B2A1E",
-        "frisur": "kurz",
-        "shirt": "#4FC3F7",
-        "hose": "#3B4252"
-      }
-    },
-    "szenen": [
-      {
-        "typ": "bild",
-        "sprich": "Deine Kollegin hat Urlaub 2027 schon eingetragen.",
-        "ort": "buero",
-        "text": "Urlaub *2027* 📅",
-        "figuren": [
-          {
-            "wer": "kollegin",
-            "x": 0.3,
-            "stimmung": "freut",
-            "pose": "jubelt",
-            "sagt": "Ostern: *16 Tage* frei!"
-          },
-          {
-            "wer": "du",
-            "x": 0.74,
-            "stimmung": "staunt",
-            "spiegeln": true
-          }
-        ]
-      },
-      {
-        "typ": "zahl",
-        "sprich": "Denn 2027 fallen vier Feiertage aufs Wochenende.",
-        "oben": "Feiertage am Wochenende",
-        "wert": 4,
-        "einheit": "",
-        "farbe": "rot",
-        "unten": [
-          "1. Mai, 3. Oktober, 25. + 26.12. 😩"
-        ],
-        "unten_ab": 1.4,
-        "dotchi": "genervt",
-        "min": 3.0
-      },
-      {
-        "typ": "vs",
-        "sprich": "Nur fünf fallen auf Werktage. 2026 waren es sieben.",
-        "kopf": "Feiertage an Werktagen",
-        "balken": true,
-        "links": {
-          "emoji": "😊",
-          "name": "2026",
-          "farbe": "gruen",
-          "wert": 7,
-          "einheit": ""
-        },
-        "rechts": {
-          "emoji": "😩",
-          "name": "2027",
-          "farbe": "rot",
-          "wert": 5,
-          "einheit": ""
-        }
-      },
-      {
-        "typ": "bild",
-        "sprich": "Der Trick: acht Urlaubstage um Ostern, sechzehn Tage frei.",
-        "ort": "buero",
-        "text": "8 Urlaubstage = *16 Tage frei* 🐣",
-        "figuren": [
-          {
-            "wer": "du",
-            "x": 0.3,
-            "stimmung": "freut",
-            "pose": "jubelt"
-          },
-          {
-            "wer": "dotchi",
-            "x": 0.72,
-            "stimmung": "zwinkert",
-            "sagt": "Wer zuerst kommt … 😏",
-            "sagt_ab": 1.6
-          }
-        ]
-      },
-      {
-        "typ": "urteil",
-        "sprich": "Dotchi? Jetzt eintragen, nicht im Februar.",
-        "links": {
-          "emoji": "⚡",
-          "name": "Jetzt"
-        },
-        "rechts": {
-          "emoji": "🐢",
-          "name": "Später"
-        },
-        "gewinner": "links",
-        "spruch": "Die Brückentage sind *schnell* weg"
-      },
-      {
-        "typ": "liste",
-        "sprich": "Schon eingetragen? Schreib JA oder NEIN!",
-        "zeilen": [
-          "Urlaub *2027* schon drin? 📅",
-          "Schreib *JA* oder *NEIN* 👇",
-          "Schick das deinem *Team* 📩"
-        ],
-        "abstand": 0.85
-      }
-    ],
-    "kommentar": "Dotchi hat Ostern 2027 schon geblockt 🐣 Wer plant noch gar nichts? NEIN 👇"
-  },
-  {
     "id": 135,
     "titel": "Rate das Gehalt: Was verdient ein Bäcker?",
     "thema": "geld",
@@ -14358,527 +14224,6 @@
       }
     ],
     "kommentar": "Dotchi hätte mehr getippt 🥖 Wer lag richtig? Schreib B 👇"
-  },
-  {
-    "id": 136,
-    "titel": "Steuererklärung 2022: Nur noch bis Silvester",
-    "thema": "geld",
-    "konzept": "steuererklaerung-2022-frist-31-12-2026-erstattung",
-    "caption": "Steuererklärung für 2022 nie gemacht? 🧾 Warum Silvester dieses Jahr die letzte Chance ist – und wie viel im Schnitt zurückkommt. Schick das deinem Kumpel 👇",
-    "hashtags": [
-      "#steuererklärung",
-      "#geld"
-    ],
-    "fuss": "Freiwillige Erklärung: 4 Jahre Frist (§ 169 AO) · Ø Erstattung 1.240 € laut Destatis · nicht jeder bekommt etwas",
-    "quellen": [
-      "https://finanzamt-bw.fv-bwl.de/,Lde/Startseite/Service/Fuer%2Bwelche%2BJahre%2Bkann%2Bich%2Bnoch%2Beine%2BEinkommensteuererklaerung%2Babgeben_",
-      "https://www.destatis.de/DE/Themen/Staat/Steuern/Lohnsteuer-Einkommensteuer/_inhalt.html"
-    ],
-    "figuren": {
-      "kumpel": {
-        "haut": "#C68B59",
-        "haare": "#2B2B2B",
-        "frisur": "kurz",
-        "shirt": "#FF9F43",
-        "hose": "#2E3440"
-      }
-    },
-    "szenen": [
-      {
-        "typ": "bild",
-        "sprich": "Dein Kumpel macht nie eine Steuererklärung.",
-        "ort": "zimmer",
-        "text": "Steuererklärung? 🧾",
-        "figuren": [
-          {
-            "wer": "kumpel",
-            "x": 0.3,
-            "stimmung": "freut",
-            "pose": "winkt",
-            "sagt": "Mach ich *nie*! 😎"
-          },
-          {
-            "wer": "dotchi",
-            "x": 0.72,
-            "stimmung": "genervt",
-            "sagt": "Dein Geld wartet 💶",
-            "sagt_ab": 1.5
-          }
-        ]
-      },
-      {
-        "typ": "zahl",
-        "sprich": "Im Schnitt gibt's gut 1200 Euro zurück.",
-        "oben": "Ø Erstattung",
-        "wert": 1240,
-        "farbe": "gruen",
-        "unten": [
-          "laut Statistischem Bundesamt"
-        ],
-        "unten_ab": 1.4,
-        "dotchi": "staunt",
-        "min": 3.0
-      },
-      {
-        "typ": "titel",
-        "sprich": "Freiwillig geht das vier Jahre rückwirkend.",
-        "zeilen": [
-          [
-            "Freiwillig:",
-            80
-          ],
-          [
-            "*4 Jahre* rückwirkend 🧾",
-            88
-          ]
-        ]
-      },
-      {
-        "typ": "titel",
-        "sprich": "Für 2022 also nur noch bis Silvester.",
-        "zeilen": [
-          [
-            "Für *2022*:",
-            96
-          ],
-          [
-            "bis *31.12.2026* ⏰",
-            96
-          ]
-        ]
-      },
-      {
-        "typ": "urteil",
-        "sprich": "Dotchi? Abgeben. Liegen lassen bringt null.",
-        "links": {
-          "emoji": "🧾",
-          "name": "Abgeben"
-        },
-        "rechts": {
-          "emoji": "🛋️",
-          "name": "Liegen lassen"
-        },
-        "gewinner": "links",
-        "spruch": "Kostet nichts, bringt oft *was*"
-      },
-      {
-        "typ": "liste",
-        "sprich": "Schon gemacht? Schreib JA oder NEIN – und schick's weiter!",
-        "zeilen": [
-          "2022 schon *erledigt*? 🧾",
-          "Schreib *JA* oder *NEIN* 👇",
-          "Schick das deinem *Kumpel* 📩"
-        ],
-        "abstand": 0.85
-      }
-    ],
-    "kommentar": "Dotchi hat seine schon abgegeben 🧾 Wer hat 2022 noch offen? NEIN 👇"
-  },
-  {
-    "id": 137,
-    "titel": "Paket zu Weihnachten: Das ist der letzte Tag",
-    "thema": "alltag",
-    "konzept": "weihnachtspaket-letzter-abgabetag-dhl-rekord-pro-sekunde",
-    "caption": "Bis wann muss dein Weihnachtspaket raus, damit es pünktlich ankommt? 📦🎄 Schick das deiner Mama 👇",
-    "hashtags": [
-      "#weihnachten",
-      "#paket"
-    ],
-    "fuss": "DHL Paket national: Abgabe bis Mo 21.12.2026 (keine Garantie) · Rekord 12,4 Mio. an einem Tag (DHL, Black Week 2025)",
-    "quellen": [
-      "https://www.monsterdealz.de/magazin/weihnachtsversand-fristen",
-      "https://group.dhl.com/de/presse/pressemitteilungen/2025/black-week-2025.html"
-    ],
-    "figuren": {
-      "mama": {
-        "haut": "#F2C9A0",
-        "haare": "#9A6B3F",
-        "frisur": "locken",
-        "shirt": "#E84393",
-        "hose": "#3B4252"
-      }
-    },
-    "szenen": [
-      {
-        "typ": "bild",
-        "sprich": "Deine Mama: Das Paket schick ich am 23.",
-        "ort": "kueche",
-        "text": "Das Weihnachtspaket 📦",
-        "figuren": [
-          {
-            "wer": "mama",
-            "x": 0.3,
-            "stimmung": "freut",
-            "pose": "haelt",
-            "haelt": "📦",
-            "sagt": "Ich schick's am *23.*!"
-          },
-          {
-            "wer": "dotchi",
-            "x": 0.72,
-            "stimmung": "genervt",
-            "sagt": "Das wird knapp 😬",
-            "sagt_ab": 1.5
-          }
-        ]
-      },
-      {
-        "typ": "titel",
-        "sprich": "Letzter Abgabetag bei DHL: Montag, der 21.",
-        "zeilen": [
-          [
-            "Letzter Abgabetag:",
-            80
-          ],
-          [
-            "*Mo, 21.12.* 📦",
-            110
-          ]
-        ]
-      },
-      {
-        "typ": "zahl",
-        "sprich": "Denn jetzt kommen Rekordmengen: 12,4 Millionen an einem Tag.",
-        "oben": "Pakete an einem Tag",
-        "wert": 12.4,
-        "einheit": "Mio.",
-        "dezimalen": 1,
-        "unten": [
-          "Rekord bei DHL"
-        ],
-        "dotchi": "staunt",
-        "min": 3.0
-      },
-      {
-        "typ": "zahl",
-        "sprich": "Das sind über 140 Pakete pro Sekunde.",
-        "oben": "Pro Sekunde",
-        "wert": 143,
-        "einheit": "📦",
-        "farbe": "gold",
-        "unten": [
-          "rund um die Uhr"
-        ],
-        "min": 2.6
-      },
-      {
-        "typ": "urteil",
-        "sprich": "Dotchi? Bis zum 21. abgeben. Lieber früher.",
-        "links": {
-          "emoji": "📦",
-          "name": "bis 21.12."
-        },
-        "rechts": {
-          "emoji": "😬",
-          "name": "am 23.12."
-        },
-        "gewinner": "links",
-        "stempel": "PÜNKTLICH",
-        "spruch": "Lieber *früher* abgeben"
-      },
-      {
-        "typ": "liste",
-        "sprich": "Schick das deiner Mama! Schon alles verschickt?",
-        "zeilen": [
-          "Schick das deiner *Mama* 📩",
-          "Schon alles *verschickt*?",
-          "Schreib *JA* oder *NEIN* 👇"
-        ],
-        "abstand": 0.85
-      }
-    ],
-    "kommentar": "Dotchis Pakete sind schon unterwegs 📦 Wer gibt erst am letzten Tag ab? JA 👇"
-  },
-  {
-    "id": 138,
-    "titel": "Dotchi Wrapped: Dein Jahr 2026 in Zahlen",
-    "thema": "geld",
-    "konzept": "dotchi-wrapped-2026-jahr-in-zahlen-arbeit-handy-geld",
-    "caption": "Alle Apps zeigen dir dein Jahr – Dotchi auch 🎁 Dein 2026 in Zahlen: Arbeit, Geld, Handy, Kaffee. Mehr oder weniger Handyzeit als der Schnitt? 👇",
-    "hashtags": [
-      "#wrapped",
-      "#jahresrückblick"
-    ],
-    "fuss": "Beispiel · 224 Arbeitstage à 8 Std. · Median 4.217 €×12 (BA) · Handy 180 Min./Tag (Bitkom) · Kaffee 161 l (Kaffeeverband)",
-    "quellen": [
-      "https://www.presseportal.de/pm/6776/6317387",
-      "https://www.bitkom.org/Presse/Presseinformation/Nutzung-Smartphone-180-Minuten-pro-Tag",
-      "https://www.kaffeeverband.de/media/presse_pdf/Deutscher_Kaffeemarkt_2025.pdf"
-    ],
-    "szenen": [
-      {
-        "typ": "titel",
-        "sprich": "Dein Jahr 2026 in Zahlen. Bereit?",
-        "zeilen": [
-          [
-            "Dotchi *Wrapped*",
-            96
-          ],
-          [
-            "Dein *2026* 🎁",
-            110
-          ]
-        ],
-        "dotchi": "denkt"
-      },
-      {
-        "typ": "reihen",
-        "sprich": "1800 Stunden Arbeit. 1100 Stunden Handy.",
-        "kopf": "Dein 2026 im Schnitt",
-        "balken": false,
-        "reihen": [
-          {
-            "name": "⏰ gearbeitet",
-            "wert": 1792,
-            "einheit": "Std."
-          },
-          {
-            "name": "📱 am Handy",
-            "wert": 1095,
-            "einheit": "Std."
-          },
-          {
-            "name": "☕ Kaffee",
-            "wert": 161,
-            "einheit": "Liter"
-          }
-        ],
-        "hervor": 2
-      },
-      {
-        "typ": "zahl",
-        "sprich": "Verdient: gut 50000 Euro brutto.",
-        "oben": "Verdient (Median, brutto)",
-        "wert": 50604,
-        "farbe": "gruen",
-        "unten": [
-          "4.217 € × 12"
-        ],
-        "unten_ab": 1.4,
-        "min": 3.0
-      },
-      {
-        "typ": "zahl",
-        "sprich": "Fürs Handy: über 60 Prozent deiner Arbeitszeit.",
-        "oben": "Handy im Vergleich zur Arbeit",
-        "wert": 61,
-        "einheit": "%",
-        "farbe": "rot",
-        "unten": [
-          "1.095 von 1.792 Std. 😳"
-        ],
-        "unten_ab": 1.5,
-        "dotchi": "staunt",
-        "min": 3.0
-      },
-      {
-        "typ": "urteil",
-        "sprich": "Dotchi? 2027 weniger Handy.",
-        "links": {
-          "emoji": "📱",
-          "name": "Mehr Handy"
-        },
-        "rechts": {
-          "emoji": "📵",
-          "name": "Weniger Handy"
-        },
-        "gewinner": "rechts",
-        "spruch": "2027: *Handy* runter 📵"
-      },
-      {
-        "typ": "liste",
-        "sprich": "Mehr als drei Stunden am Tag? Schreib MEHR oder WENIGER!",
-        "zeilen": [
-          "Mehr als *3 Std.* Handy am Tag? 📱",
-          "Schreib *MEHR* oder *WENIGER* 👇"
-        ],
-        "abstand": 0.9
-      }
-    ],
-    "kommentar": "Dotchi gibt's zu: MEHR 📱 Wer schafft wirklich unter 3 Stunden? WENIGER 👇"
-  },
-  {
-    "id": 139,
-    "titel": "Dein Geschenke-Konto: So viel hast du seit 18 verschenkt",
-    "thema": "geld",
-    "konzept": "nach-alter-weihnachtsgeschenke-summe-seit-18",
-    "caption": "Wie viel Geld hast du in deinem Leben schon für Weihnachtsgeschenke ausgegeben? 🎁 Gerechnet mit dem deutschen Durchschnitt. Wie alt bist du? 👇",
-    "hashtags": [
-      "#weihnachten",
-      "#nachalter"
-    ],
-    "fuss": "Beispielrechnung · 262 € pro Jahr ab 18 (HDE/YouGov 10/2026) · ohne Preissteigerung",
-    "quellen": [
-      "https://fashionunited.de/nachrichten/einzelhandel/verbraucher-innen-schauen-bei-weihnachtsgeschenken-auf-den-preis/2026110369207"
-    ],
-    "szenen": [
-      {
-        "typ": "titel",
-        "sprich": "Wie viel hast du schon für Geschenke ausgegeben?",
-        "zeilen": [
-          [
-            "Wie viel hast *du*",
-            84
-          ],
-          [
-            "schon *verschenkt*? 🎁",
-            92
-          ]
-        ],
-        "dotchi": "denkt"
-      },
-      {
-        "typ": "reihen",
-        "sprich": "Mit 30 gut 3100 Euro. Mit 50 fast 8400.",
-        "kopf": "Geschenke seit 18",
-        "reihen": [
-          {
-            "name": "mit 25",
-            "wert": 1834
-          },
-          {
-            "name": "mit 30",
-            "wert": 3144
-          },
-          {
-            "name": "mit 40",
-            "wert": 5764
-          },
-          {
-            "name": "mit 50",
-            "wert": 8384
-          }
-        ],
-        "farbe": "rot",
-        "unten": "Wie alt bist *du*? 👀"
-      },
-      {
-        "typ": "zahl",
-        "sprich": "Bis 80 über 16000 Euro. Ein Kleinwagen voller Geschenke.",
-        "oben": "Bis 80",
-        "wert": 16244,
-        "farbe": "gold",
-        "unten": [
-          "62 Weihnachten × 262 € 🚗"
-        ],
-        "unten_ab": 1.5,
-        "dotchi": "staunt",
-        "min": 3.2
-      },
-      {
-        "typ": "urteil",
-        "sprich": "Dotchi? Schenken lohnt sich. Mit Budget.",
-        "links": {
-          "emoji": "🎁",
-          "name": "Mit Budget"
-        },
-        "rechts": {
-          "emoji": "💸",
-          "name": "Ohne Plan"
-        },
-        "gewinner": "links",
-        "stempel": "LOHNT SICH",
-        "spruch": "Schenken *ja* – aber mit Budget"
-      },
-      {
-        "typ": "liste",
-        "sprich": "Wie alt bist du? Schreib dein Alter!",
-        "zeilen": [
-          "Wie alt bist *du*? 🎂",
-          "Schreib dein *Alter* 👇"
-        ],
-        "abstand": 0.9
-      }
-    ],
-    "kommentar": "Dotchi ist erst bei null – Münzen schenken nicht 🪙 Wie alt bist du? Zahl 👇"
-  },
-  {
-    "id": 140,
-    "titel": "Was kostet ein Skitag in Österreich? Rate mit!",
-    "thema": "geld",
-    "konzept": "preis-raten-skipass-tageskarte-oesterreich-2026-27",
-    "caption": "Was kostet ein Tag Skifahren in Österreich in dieser Saison? ⛷️ A, B oder C? Und wie viel teurer ist es als vor ein paar Jahren? 👇",
-    "hashtags": [
-      "#skifahren",
-      "#preisraten"
-    ],
-    "fuss": "Ø Tageskarte Erwachsene, 12 große Skigebiete in Österreich (Urlaubshamster, via SN) · Inflation AT 10/2019–9/2026",
-    "quellen": [
-      "https://www.sn.at/wirtschaft/oesterreich/skiurlaub-wird-immer-teurer-art-686357"
-    ],
-    "szenen": [
-      {
-        "typ": "raten",
-        "sprich": "Was kostet ein Skitag in Österreich? Du hast drei Sekunden.",
-        "frage": "Was kostet ein *Skitag* in Österreich?",
-        "emoji": "⛷️",
-        "optionen": [
-          "39 €",
-          "59 €",
-          "81 €"
-        ],
-        "richtig": "C",
-        "stempel": "RICHTIG"
-      },
-      {
-        "typ": "zahl",
-        "sprich": "Gut 81 Euro. Nur fürs Liftticket.",
-        "oben": "Ø Tageskarte 2026/27",
-        "wert": 81.38,
-        "dezimalen": 2,
-        "unten": [
-          "12 große Skigebiete"
-        ],
-        "unten_ab": 1.4,
-        "dotchi": "staunt",
-        "min": 3.0
-      },
-      {
-        "typ": "vs",
-        "sprich": "Vor sieben Jahren waren es gut 55.",
-        "kopf": "Tageskarte Erwachsene",
-        "balken": true,
-        "links": {
-          "emoji": "🎿",
-          "name": "2019/20",
-          "farbe": "gruen",
-          "wert": 55.17,
-          "dezimalen": 2
-        },
-        "rechts": {
-          "emoji": "⛷️",
-          "name": "2026/27",
-          "farbe": "rot",
-          "wert": 81.38,
-          "dezimalen": 2
-        }
-      },
-      {
-        "typ": "zahl",
-        "sprich": "Fast 50 Prozent teurer. Die Preise allgemein: nur 34.",
-        "oben": "Skipass seit 2019/20",
-        "wert": 47.5,
-        "einheit": "%",
-        "dezimalen": 1,
-        "farbe": "rot",
-        "unten": [
-          "Inflation Österreich: +34 %"
-        ],
-        "unten_ab": 1.6,
-        "dotchi": "genervt",
-        "min": 3.2
-      },
-      {
-        "typ": "liste",
-        "sprich": "Was hattest du? Schreib A, B oder C!",
-        "zeilen": [
-          "Was hattest *du*? ⛷️",
-          "Schreib *A*, *B* oder *C* 👇"
-        ],
-        "abstand": 0.9
-      }
-    ],
-    "kommentar": "Dotchi bleibt beim Schlittenfahren – gratis 🛷 Wer hat C getippt? Schreib C 👇"
   },
   {
     "id": 141,
@@ -16385,5 +15730,2796 @@
       }
     ],
     "kommentar": "Dotchi ist Team Max 📅 Wer kauft trotzdem am 23.? Schreib B 👇"
+  },
+  {
+    "id": 136,
+    "titel": "Steuererklärung 2022: Nur noch bis Silvester",
+    "thema": "geld",
+    "konzept": "steuererklaerung-2022-frist-31-12-2026-erstattung",
+    "caption": "Steuererklärung für 2022 nie gemacht? 🧾 Warum Silvester dieses Jahr die letzte Chance ist – und wie viel im Schnitt zurückkommt. Schick das deinem Kumpel 👇",
+    "hashtags": [
+      "#steuererklärung",
+      "#geld"
+    ],
+    "fuss": "Freiwillige Erklärung: 4 Jahre Frist (§ 169 AO) · Ø Erstattung 1.240 € laut Destatis · nicht jeder bekommt etwas",
+    "quellen": [
+      "https://finanzamt-bw.fv-bwl.de/,Lde/Startseite/Service/Fuer%2Bwelche%2BJahre%2Bkann%2Bich%2Bnoch%2Beine%2BEinkommensteuererklaerung%2Babgeben_",
+      "https://www.destatis.de/DE/Themen/Staat/Steuern/Lohnsteuer-Einkommensteuer/_inhalt.html"
+    ],
+    "figuren": {
+      "kumpel": {
+        "haut": "#C68B59",
+        "haare": "#2B2B2B",
+        "frisur": "kurz",
+        "shirt": "#FF9F43",
+        "hose": "#2E3440"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "sprich": "Dein Kumpel macht nie eine Steuererklärung.",
+        "ort": "zimmer",
+        "text": "Steuererklärung? 🧾",
+        "figuren": [
+          {
+            "wer": "kumpel",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "winkt",
+            "sagt": "Mach ich *nie*! 😎"
+          },
+          {
+            "wer": "dotchi",
+            "x": 0.72,
+            "stimmung": "genervt",
+            "sagt": "Dein Geld wartet 💶",
+            "sagt_ab": 1.5
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Im Schnitt gibt's gut 1200 Euro zurück.",
+        "oben": "Ø Erstattung",
+        "wert": 1240,
+        "farbe": "gruen",
+        "unten": [
+          "laut Statistischem Bundesamt"
+        ],
+        "unten_ab": 1.4,
+        "dotchi": "staunt",
+        "min": 3.0
+      },
+      {
+        "typ": "titel",
+        "sprich": "Freiwillig geht das vier Jahre rückwirkend.",
+        "zeilen": [
+          [
+            "Freiwillig:",
+            80
+          ],
+          [
+            "*4 Jahre* rückwirkend 🧾",
+            88
+          ]
+        ]
+      },
+      {
+        "typ": "titel",
+        "sprich": "Für 2022 also nur noch bis Silvester.",
+        "zeilen": [
+          [
+            "Für *2022*:",
+            96
+          ],
+          [
+            "bis *31.12.2026* ⏰",
+            96
+          ]
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Abgeben. Liegen lassen bringt null.",
+        "links": {
+          "emoji": "🧾",
+          "name": "Abgeben"
+        },
+        "rechts": {
+          "emoji": "🛋️",
+          "name": "Liegen lassen"
+        },
+        "gewinner": "links",
+        "spruch": "Kostet nichts, bringt oft *was*"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Schon gemacht? Schreib JA oder NEIN – und schick's weiter!",
+        "zeilen": [
+          "2022 schon *erledigt*? 🧾",
+          "Schreib *JA* oder *NEIN* 👇",
+          "Schick das deinem *Kumpel* 📩"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi hat seine schon abgegeben 🧾 Wer hat 2022 noch offen? NEIN 👇"
+  },
+  {
+    "id": 154,
+    "titel": "Mias Wunschzettel: Warum Spielzeugläden jetzt Weihnachten feiern",
+    "thema": "geld",
+    "konzept": "story-wunschzettel-spielwaren-drittel-jahresumsatz-nov-dez",
+    "caption": "Mia hat „nur“ 12 Wünsche 📜 Wie wichtig ist Weihnachten eigentlich für Spielzeugläden? Wie viele Wünsche hattest du als Kind? 👇",
+    "hashtags": [
+      "#wunschzettel",
+      "#weihnachten"
+    ],
+    "fuss": "Circana (via Lebensmittel Praxis 11/2025): Spielwaren machen rund 1/3 des Jahresumsatzes im Nov./Dez. · erfundene Personen",
+    "quellen": [
+      "https://lebensmittelpraxis.de/handel-aktuell/zentrale-management/50604-spielzeugbranche-spielwarenhandel-erwartet-mehr-umsatz-zu-weihnachten.html"
+    ],
+    "figuren": {
+      "mia": {
+        "haut": "#F2C9A0",
+        "haare": "#7A4A2A",
+        "frisur": "zopf",
+        "shirt": "#E84393",
+        "hose": "#3B4252",
+        "stimme": "ela"
+      },
+      "papa": {
+        "haut": "#E8B88A",
+        "haare": "#3B2A1E",
+        "frisur": "kurz",
+        "shirt": "#3D5A80",
+        "hose": "#3B4252",
+        "stimme": "christian",
+        "brille": true
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "Der *Wunschzettel* 📜",
+        "sprecher": "mia",
+        "sprich": "[excited] Papa, ich hab nur zwölf Wünsche!",
+        "figuren": [
+          {
+            "wer": "mia",
+            "x": 0.3,
+            "groesse": 0.75,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "📜",
+            "sagt": "Nur *12* Wünsche!"
+          },
+          {
+            "wer": "papa",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Spielzeugläden machen ein Drittel des Jahres in zwei Monaten.",
+        "oben": "Spielwaren-Umsatz Nov. + Dez.",
+        "wert": 33,
+        "einheit": "%",
+        "farbe": "gold",
+        "unten": [
+          "rund *ein Drittel* des Jahres 🧸"
+        ],
+        "unten_ab": 1.5,
+        "dotchi": "staunt",
+        "min": 3.0
+      },
+      {
+        "typ": "vs",
+        "sprich": "Pro Monat zweieinhalbmal so viel wie sonst.",
+        "kopf": "Anteil am Jahresumsatz pro Monat",
+        "balken": true,
+        "links": {
+          "emoji": "☀️",
+          "name": "Jan. bis Okt.",
+          "farbe": "blau",
+          "wert": 6.7,
+          "einheit": "%",
+          "dezimalen": 1
+        },
+        "rechts": {
+          "emoji": "🎄",
+          "name": "Nov. und Dez.",
+          "farbe": "gold",
+          "wert": 16.7,
+          "einheit": "%",
+          "dezimalen": 1
+        }
+      },
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "Mia hat *verstanden* 💡",
+        "sprecher": "mia",
+        "sprich": "[laughs] Dann rette ich ja die Wirtschaft!",
+        "figuren": [
+          {
+            "wer": "mia",
+            "x": 0.3,
+            "groesse": 0.75,
+            "stimmung": "freut",
+            "pose": "jubelt",
+            "sagt": "Ich rette die *Wirtschaft*!"
+          },
+          {
+            "wer": "papa",
+            "x": 0.72,
+            "stimmung": "traurig",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Drei Wünsche reichen. Der Laden überlebt das.",
+        "links": {
+          "emoji": "📜",
+          "name": "12 Wünsche"
+        },
+        "rechts": {
+          "emoji": "🎁",
+          "name": "3 Wünsche"
+        },
+        "gewinner": "rechts",
+        "spruch": "Weniger *Wünsche*, mehr Freude"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Wie viele Wünsche hattest du? Schreib die Zahl!",
+        "zeilen": [
+          "Wie viele *Wünsche* hattest du? 📜",
+          "Schreib die *Zahl* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ],
+    "kommentar": "Dotchi hatte nur einen Wunsch: mehr Münzen 🪙 Wer hatte mehr als Mia? Schreib die Zahl 👇"
+  },
+  {
+    "id": 155,
+    "titel": "Cockpit-Gehalt: Was verdienen Piloten in Deutschland? Rate mit!",
+    "thema": "geld",
+    "konzept": "rate-das-gehalt-pilot-median-ueber-beitragsbemessungsgrenze-2025",
+    "caption": "Rate das Gehalt 💼 Was verdient ein Pilot in Deutschland – Median, brutto, Vollzeit? ✈️ A, B oder C? Quelle: Entgeltatlas der Bundesagentur für Arbeit 👇",
+    "hashtags": [
+      "#gehalt",
+      "#pilot"
+    ],
+    "fuss": "Entgeltatlas der BA 2025: Median über 8.050 € (nur bis zur Beitragsgrenze erfasst) · alle Berufe 4.217 € · erfundene Figur",
+    "quellen": [
+      "https://www.studis-online.de/beruf/pilot/gehalt/",
+      "https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen"
+    ],
+    "figuren": {
+      "pilotin": {
+        "haut": "#C68B59",
+        "haare": "#2B2B2B",
+        "frisur": "zopf",
+        "shirt": "#3D5A80",
+        "hose": "#2E3440",
+        "stimme": "anna"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "raten",
+        "sprich": "Was verdient ein Pilot im Monat? Du hast drei Sekunden.",
+        "frage": "Was verdient ein *Pilot* im Monat?",
+        "emoji": "✈️",
+        "optionen": [
+          "über 8.050 €",
+          "6.300 €",
+          "4.900 €"
+        ],
+        "richtig": "A",
+        "stempel": "RICHTIG"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Über 8000 Euro. Wie viel genau, weiß keiner.",
+        "oben": "Median brutto: *mehr als*",
+        "wert": 8050,
+        "unten": [
+          "im Monat · Stand 2025"
+        ],
+        "unten_ab": 1.4,
+        "dotchi": "staunt",
+        "min": 3.0,
+        "farbe": "gold"
+      },
+      {
+        "typ": "titel",
+        "sprich": "Denn die Statistik hört bei gut 8000 einfach auf.",
+        "zeilen": [
+          [
+            "Die Statistik",
+            84
+          ],
+          [
+            "*endet* bei 8.050 € 🤯",
+            88
+          ]
+        ]
+      },
+      {
+        "typ": "vs",
+        "sprich": "Mindestens 3800 Euro mehr als die Mitte aller Jobs.",
+        "kopf": "Median brutto im Monat",
+        "balken": true,
+        "links": {
+          "emoji": "✈️",
+          "name": "Pilot/in",
+          "farbe": "gold",
+          "wert": 8050,
+          "unter": "mindestens"
+        },
+        "rechts": {
+          "emoji": "💼",
+          "name": "alle Berufe",
+          "farbe": "blau",
+          "wert": 4217
+        }
+      },
+      {
+        "typ": "bild",
+        "ort": "neutral",
+        "text": "Und wie viel *genau*? ✈️",
+        "sprecher": "pilotin",
+        "sprich": "[laughs] Wie viel genau? Verrat ich nicht.",
+        "figuren": [
+          {
+            "wer": "pilotin",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "winkt",
+            "sagt": "Verrat ich *nicht* 😏"
+          },
+          {
+            "wer": "dotchi",
+            "x": 0.72,
+            "stimmung": "genervt"
+          }
+        ]
+      },
+      {
+        "typ": "liste",
+        "sprich": "Was hattest du? Schreib A, B oder C!",
+        "zeilen": [
+          "Was hattest *du*? ✈️",
+          "Schreib *A*, *B* oder *C* 👇",
+          "Welcher Job als *Nächstes*?"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi hätte B getippt ✈️ Wer lag mit A richtig? Schreib A 👇"
+  },
+  {
+    "id": 138,
+    "titel": "Dotchi Wrapped: Dein Jahr 2026 in Zahlen",
+    "thema": "geld",
+    "konzept": "dotchi-wrapped-2026-jahr-in-zahlen-arbeit-handy-geld",
+    "caption": "Alle Apps zeigen dir dein Jahr – Dotchi auch 🎁 Dein 2026 in Zahlen: Arbeit, Geld, Handy, Kaffee. Mehr oder weniger Handyzeit als der Schnitt? 👇",
+    "hashtags": [
+      "#wrapped",
+      "#jahresrückblick"
+    ],
+    "fuss": "Beispiel · 224 Arbeitstage à 8 Std. · Median 4.217 €×12 (BA) · Handy 180 Min./Tag (Bitkom) · Kaffee 161 l (Kaffeeverband)",
+    "quellen": [
+      "https://www.presseportal.de/pm/6776/6317387",
+      "https://www.bitkom.org/Presse/Presseinformation/Nutzung-Smartphone-180-Minuten-pro-Tag",
+      "https://www.kaffeeverband.de/media/presse_pdf/Deutscher_Kaffeemarkt_2025.pdf"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Dein Jahr 2026 in Zahlen. Bereit?",
+        "zeilen": [
+          [
+            "Dotchi *Wrapped*",
+            96
+          ],
+          [
+            "Dein *2026* 🎁",
+            110
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "reihen",
+        "sprich": "1800 Stunden Arbeit. 1100 Stunden Handy.",
+        "kopf": "Dein 2026 im Schnitt",
+        "balken": false,
+        "reihen": [
+          {
+            "name": "⏰ gearbeitet",
+            "wert": 1792,
+            "einheit": "Std."
+          },
+          {
+            "name": "📱 am Handy",
+            "wert": 1095,
+            "einheit": "Std."
+          },
+          {
+            "name": "☕ Kaffee",
+            "wert": 161,
+            "einheit": "Liter"
+          }
+        ],
+        "hervor": 2
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Verdient: gut 50000 Euro brutto.",
+        "oben": "Verdient (Median, brutto)",
+        "wert": 50604,
+        "farbe": "gruen",
+        "unten": [
+          "4.217 € × 12"
+        ],
+        "unten_ab": 1.4,
+        "min": 3.0
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Fürs Handy: über 60 Prozent deiner Arbeitszeit.",
+        "oben": "Handy im Vergleich zur Arbeit",
+        "wert": 61,
+        "einheit": "%",
+        "farbe": "rot",
+        "unten": [
+          "1.095 von 1.792 Std. 😳"
+        ],
+        "unten_ab": 1.5,
+        "dotchi": "staunt",
+        "min": 3.0
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? 2027 weniger Handy.",
+        "links": {
+          "emoji": "📱",
+          "name": "Mehr Handy"
+        },
+        "rechts": {
+          "emoji": "📵",
+          "name": "Weniger Handy"
+        },
+        "gewinner": "rechts",
+        "spruch": "2027: *Handy* runter 📵"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Mehr als drei Stunden am Tag? Schreib MEHR oder WENIGER!",
+        "zeilen": [
+          "Mehr als *3 Std.* Handy am Tag? 📱",
+          "Schreib *MEHR* oder *WENIGER* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ],
+    "kommentar": "Dotchi gibt's zu: MEHR 📱 Wer schafft wirklich unter 3 Stunden? WENIGER 👇"
+  },
+  {
+    "id": 156,
+    "titel": "Der Pulli von Tante Gabi: Was Geschenke wirklich wert sind",
+    "thema": "geld",
+    "konzept": "story-geschenke-wert-unter-preis-waldfogel-studie",
+    "caption": "Tante Gabi schenkt dir einen teuren Pulli 🧶 Was ist ein Geschenk für dich wirklich wert – laut Wirtschaftsforschung? Schick das deiner Tante 👇",
+    "hashtags": [
+      "#geschenke",
+      "#weihnachten"
+    ],
+    "fuss": "Waldfogel, American Economic Review 1993: Ø 84 % des Preises · 262 € Geschenke (HDE/YouGov 10/2026) · erfundene Personen",
+    "quellen": [
+      "https://www.aeaweb.org/research/did-holiday-gift-giving-just-create-loss",
+      "https://fashionunited.de/nachrichten/einzelhandel/verbraucher-innen-schauen-bei-weihnachtsgeschenken-auf-den-preis/2026110369207"
+    ],
+    "figuren": {
+      "tante": {
+        "haut": "#F2C9A0",
+        "haare": "#9A6B3F",
+        "frisur": "locken",
+        "shirt": "#B388FF",
+        "hose": "#3B4252",
+        "stimme": "laura"
+      },
+      "neffe": {
+        "haut": "#E8B88A",
+        "haare": "#3B2A1E",
+        "frisur": "kurz",
+        "shirt": "#4FC3F7",
+        "hose": "#3B4252",
+        "stimme": "lenny"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "Das *Geschenk* 🎁",
+        "sprecher": "tante",
+        "sprich": "[excited] Für dich! Der Pulli war richtig teuer!",
+        "figuren": [
+          {
+            "wer": "tante",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🎁",
+            "sagt": "War richtig *teuer*!"
+          },
+          {
+            "wer": "neffe",
+            "x": 0.72,
+            "stimmung": "freut",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "Der Pulli 🧶",
+        "sprecher": "neffe",
+        "sprich": "[sighs] Danke. Der ist … wirklich bunt.",
+        "figuren": [
+          {
+            "wer": "neffe",
+            "x": 0.5,
+            "stimmung": "staunt",
+            "pose": "haelt",
+            "haelt": "🧶",
+            "blase": "😬"
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Studie: Geschenke sind uns nur 84 Prozent wert.",
+        "oben": "Wert für den *Beschenkten*",
+        "wert": 84,
+        "einheit": "%",
+        "farbe": "rot",
+        "unten": [
+          "vom Preis · Studie (USA, 1993)"
+        ],
+        "unten_ab": 1.5,
+        "dotchi": "staunt",
+        "min": 3.0
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Bei 262 Euro im Jahr verpuffen gut 40 Euro.",
+        "oben": "Verpufft pro Jahr",
+        "wert": 42,
+        "farbe": "gold",
+        "unten": [
+          "16 % von 262 € 💨"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8
+      },
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "",
+        "sprecher": "tante",
+        "sprich": "[laughs] Nächstes Jahr schreibst du mir eine Liste!",
+        "figuren": [
+          {
+            "wer": "tante",
+            "x": 0.3,
+            "stimmung": "freut",
+            "sagt": "Nächstes Jahr: *Liste*!"
+          },
+          {
+            "wer": "dotchi",
+            "x": 0.72,
+            "stimmung": "zwinkert",
+            "sagt": "Gute Idee 😏",
+            "sagt_ab": 1.6
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Wunschliste. Dann kommt jeder Euro an.",
+        "links": {
+          "emoji": "🎲",
+          "name": "Überraschung"
+        },
+        "rechts": {
+          "emoji": "📝",
+          "name": "Wunschliste"
+        },
+        "gewinner": "rechts",
+        "spruch": "Jeder *Euro* kommt an"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Schon mal ein Geschenk weiterverkauft? Schreib JA oder NEIN!",
+        "zeilen": [
+          "Schon mal ein Geschenk *weiterverkauft*?",
+          "Schreib *JA* oder *NEIN* 👇",
+          "Schick das deiner *Tante* 😏"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi hat noch nie ein Geschenk verkauft 🪙 (sagt er) Wer schon? JA 👇"
+  },
+  {
+    "id": 157,
+    "titel": "„Ich hab 3 % mehr!“ – So stark stiegen Gehälter 2025 wirklich",
+    "thema": "geld",
+    "konzept": "sketch-gehaltsplus-2025-median-vs-inflation",
+    "caption": "Deine Kollegin feiert 3 % mehr Gehalt 🎉 Ist das eigentlich viel? So stark sind die Gehälter in Deutschland 2025 gestiegen – und die Preise. Markier deine Kollegin 👇",
+    "hashtags": [
+      "#gehalt",
+      "#gehaltserhöhung"
+    ],
+    "fuss": "BA: Median Vollzeit 2025 +5,1 % (+203 €) · Inflation 2025: 2,2 % (Destatis) · Einzelfälle weichen ab · erfundene Personen",
+    "quellen": [
+      "https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen",
+      "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/01/PD26_019_611.html"
+    ],
+    "figuren": {
+      "kollegin": {
+        "haut": "#F2C9A0",
+        "haare": "#7A4A2A",
+        "frisur": "zopf",
+        "shirt": "#2EC27E",
+        "hose": "#3B4252",
+        "stimme": "ela"
+      },
+      "kollege": {
+        "haut": "#C68B59",
+        "haare": "#2B2B2B",
+        "frisur": "kurz",
+        "shirt": "#FF9F43",
+        "hose": "#2E3440",
+        "stimme": "lenny"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "buero",
+        "text": "Gehaltsgespräch ✅",
+        "sprecher": "kollegin",
+        "sprich": "[excited] Ich hab drei Prozent mehr bekommen!",
+        "figuren": [
+          {
+            "wer": "kollegin",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "jubelt",
+            "sagt": "*3 %* mehr! 🎉"
+          },
+          {
+            "wer": "kollege",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "buero",
+        "text": "",
+        "sprecher": "kollege",
+        "sprich": "Ist das eigentlich viel?",
+        "figuren": [
+          {
+            "wer": "kollege",
+            "x": 0.3,
+            "stimmung": "normal",
+            "sagt": "Ist das *viel*? 🤔"
+          },
+          {
+            "wer": "dotchi",
+            "x": 0.72,
+            "stimmung": "denkt"
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Die Mitte aller Gehälter stieg 2025 um fünf Prozent.",
+        "oben": "Median-Gehalt 2025",
+        "wert": 5.1,
+        "einheit": "%",
+        "dezimalen": 1,
+        "farbe": "gruen",
+        "unten": [
+          "+203 € im Monat · Vollzeit"
+        ],
+        "unten_ab": 1.4,
+        "dotchi": "staunt",
+        "min": 3.0
+      },
+      {
+        "typ": "vs",
+        "sprich": "Die Preise stiegen nur um gut zwei Prozent.",
+        "kopf": "Plus 2025",
+        "balken": true,
+        "links": {
+          "emoji": "💶",
+          "name": "Gehälter",
+          "farbe": "gruen",
+          "wert": 5.1,
+          "einheit": "%",
+          "dezimalen": 1
+        },
+        "rechts": {
+          "emoji": "🛒",
+          "name": "Preise",
+          "farbe": "rot",
+          "wert": 2.2,
+          "einheit": "%",
+          "dezimalen": 1
+        }
+      },
+      {
+        "typ": "bild",
+        "ort": "buero",
+        "text": "Zweiter *Versuch* 🚪",
+        "sprecher": "kollegin",
+        "sprich": "[sighs] Okay. Ich geh nochmal rein.",
+        "figuren": [
+          {
+            "wer": "kollegin",
+            "x": 0.5,
+            "stimmung": "traurig",
+            "sagt": "Ich frag *nochmal*! 😤"
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Nachfragen. Mit Zahlen.",
+        "links": {
+          "emoji": "🤐",
+          "name": "Zufrieden"
+        },
+        "rechts": {
+          "emoji": "📈",
+          "name": "Nachfragen"
+        },
+        "gewinner": "rechts",
+        "spruch": "Mit *Zahlen* ins Gespräch"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Hattest du mehr als fünf Prozent? Schreib JA oder NEIN!",
+        "zeilen": [
+          "Mehr als *5 %* bekommen? 📈",
+          "Schreib *JA* oder *NEIN* 👇",
+          "Markier deine *Kollegin* 😏"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi findet: 3 % ist zu wenig 📈 Wer hat mehr als 5 % bekommen? JA 👇"
+  },
+  {
+    "id": 140,
+    "titel": "Was kostet ein Skitag in Österreich? Rate mit!",
+    "thema": "geld",
+    "konzept": "preis-raten-skipass-tageskarte-oesterreich-2026-27",
+    "caption": "Was kostet ein Tag Skifahren in Österreich in dieser Saison? ⛷️ A, B oder C? Und wie viel teurer ist es als vor ein paar Jahren? 👇",
+    "hashtags": [
+      "#skifahren",
+      "#preisraten"
+    ],
+    "fuss": "Ø Tageskarte Erwachsene, 12 große Skigebiete in Österreich (Urlaubshamster, via SN) · Inflation AT 10/2019–9/2026",
+    "quellen": [
+      "https://www.sn.at/wirtschaft/oesterreich/skiurlaub-wird-immer-teurer-art-686357"
+    ],
+    "szenen": [
+      {
+        "typ": "raten",
+        "sprich": "Was kostet ein Skitag in Österreich? Du hast drei Sekunden.",
+        "frage": "Was kostet ein *Skitag* in Österreich?",
+        "emoji": "⛷️",
+        "optionen": [
+          "39 €",
+          "59 €",
+          "81 €"
+        ],
+        "richtig": "C",
+        "stempel": "RICHTIG"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Gut 81 Euro. Nur fürs Liftticket.",
+        "oben": "Ø Tageskarte 2026/27",
+        "wert": 81.38,
+        "dezimalen": 2,
+        "unten": [
+          "12 große Skigebiete"
+        ],
+        "unten_ab": 1.4,
+        "dotchi": "staunt",
+        "min": 3.0
+      },
+      {
+        "typ": "vs",
+        "sprich": "Vor sieben Jahren waren es gut 55.",
+        "kopf": "Tageskarte Erwachsene",
+        "balken": true,
+        "links": {
+          "emoji": "🎿",
+          "name": "2019/20",
+          "farbe": "gruen",
+          "wert": 55.17,
+          "dezimalen": 2
+        },
+        "rechts": {
+          "emoji": "⛷️",
+          "name": "2026/27",
+          "farbe": "rot",
+          "wert": 81.38,
+          "dezimalen": 2
+        }
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Fast 50 Prozent teurer. Die Preise allgemein: nur 34.",
+        "oben": "Skipass seit 2019/20",
+        "wert": 47.5,
+        "einheit": "%",
+        "dezimalen": 1,
+        "farbe": "rot",
+        "unten": [
+          "Inflation Österreich: +34 %"
+        ],
+        "unten_ab": 1.6,
+        "dotchi": "genervt",
+        "min": 3.2
+      },
+      {
+        "typ": "liste",
+        "sprich": "Was hattest du? Schreib A, B oder C!",
+        "zeilen": [
+          "Was hattest *du*? ⛷️",
+          "Schreib *A*, *B* oder *C* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ],
+    "kommentar": "Dotchi bleibt beim Schlittenfahren – gratis 🛷 Wer hat C getippt? Schreib C 👇"
+  },
+  {
+    "id": 158,
+    "titel": "60 € für einen Weihnachtsbaum? Der ist älter als du denkst",
+    "thema": "geld",
+    "konzept": "story-weihnachtsbaum-alter-wachstum-preis-pro-jahr",
+    "caption": "60 € für ein bisschen Holz? 🎄 Wie lange so ein Weihnachtsbaum wächst, bevor er bei dir im Wohnzimmer steht. Was hat dein Baum gekostet? 👇",
+    "hashtags": [
+      "#weihnachtsbaum",
+      "#weihnachten"
+    ],
+    "fuss": "Nordmanntanne: ca. 8–12 Jahre bis 2 m (Baumschul-Angaben, Nordkurier) · 2 m 2026: 50–66 € (Verbände) · erfundene Personen",
+    "quellen": [
+      "https://www.nordkurier.de/sonderthemen/weihnachtszauber-dezember-2021/rostock/vom-samenkorn-zum-weihnachtsbaum-164906",
+      "https://www.gartenjournal.net/nordmanntanne-wachstum-pro-jahr",
+      "https://ms-aktuell.de/finanzen/weihnachtsbaum-preise-11-10-2026/"
+    ],
+    "figuren": {
+      "lina": {
+        "haut": "#E8B88A",
+        "haare": "#3B2A1E",
+        "frisur": "locken",
+        "shirt": "#FF6B6B",
+        "hose": "#3B4252",
+        "stimme": "anna"
+      },
+      "jonas": {
+        "haut": "#F2C9A0",
+        "haare": "#E6C068",
+        "frisur": "kurz",
+        "shirt": "#3D5A80",
+        "hose": "#3B4252",
+        "stimme": "lars"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "strasse",
+        "text": "Der *Baumkauf* 🎄",
+        "sprecher": "jonas",
+        "sprich": "[sarcastic] 60 Euro? Für ein Stück Holz?",
+        "figuren": [
+          {
+            "wer": "jonas",
+            "x": 0.3,
+            "stimmung": "staunt",
+            "sagt": "*60 €* für Holz?!"
+          },
+          {
+            "wer": "lina",
+            "x": 0.72,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🎄",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "strasse",
+        "text": "",
+        "sprecher": "lina",
+        "sprich": "Der Baum ist zehn Jahre alt!",
+        "figuren": [
+          {
+            "wer": "lina",
+            "x": 0.5,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🎄",
+            "sagt": "*10 Jahre* alt!"
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Bis zwei Meter braucht so eine Tanne rund zehn Jahre.",
+        "oben": "Bis 2 Meter wächst sie",
+        "wert": 10,
+        "einheit": "Jahre",
+        "farbe": "gruen",
+        "unten": [
+          "8 bis 12 Jahre 🌱"
+        ],
+        "unten_ab": 1.4,
+        "dotchi": "staunt",
+        "min": 3.0
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Das sind sechs Euro pro Jahr Wachstum.",
+        "oben": "Preis pro Jahr Wachstum",
+        "wert": 6,
+        "farbe": "gold",
+        "unten": [
+          "60 € ÷ 10 Jahre"
+        ],
+        "unten_ab": 1.2,
+        "min": 2.6
+      },
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "",
+        "sprecher": "jonas",
+        "sprich": "[laughs] Okay. Dann ist er ein Schnäppchen.",
+        "figuren": [
+          {
+            "wer": "jonas",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🎄",
+            "sagt": "Ein *Schnäppchen*!"
+          },
+          {
+            "wer": "lina",
+            "x": 0.72,
+            "stimmung": "freut",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Kaufen. Zehn Jahre Arbeit für 60 Euro.",
+        "links": {
+          "emoji": "🎄",
+          "name": "Kaufen"
+        },
+        "rechts": {
+          "emoji": "💸",
+          "name": "Zu teuer"
+        },
+        "gewinner": "links",
+        "stempel": "LOHNT SICH",
+        "spruch": "Zehn Jahre *Arbeit* für 60 €"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Was hat dein Baum gekostet? Schreib den Preis!",
+        "zeilen": [
+          "Was hat *dein* Baum gekostet? 🎄",
+          "Schreib den *Preis* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ],
+    "kommentar": "Dotchi findet 6 € pro Baumjahr fair 🎄 Wer hat mehr als 60 € bezahlt? Schreib den Preis 👇"
+  },
+  {
+    "id": 159,
+    "titel": "Würdest du für 2.000 € ein Jahr auf Lieferdienste verzichten?",
+    "thema": "geld",
+    "konzept": "dilemma-2000-euro-jahr-ohne-lieferdienst",
+    "caption": "Würdest du …? 🤔 2.000 € – aber ein ganzes Jahr kein Essen vom Lieferdienst. Deal oder nicht? Schreib JA oder NEIN 👇",
+    "hashtags": [
+      "#würdestdu",
+      "#lieferdienst"
+    ],
+    "fuss": "Gedankenspiel · Ø Umsatz je Nutzer 2025: knapp 206 € für Essen über Lieferplattformen (Statista) · Lebensmittel nicht abgezogen",
+    "quellen": [
+      "https://de.statista.com/stats/food%20service"
+    ],
+    "figuren": {
+      "du": {
+        "haut": "#E8B88A",
+        "haare": "#3B2A1E",
+        "frisur": "kurz",
+        "shirt": "#4FC3F7",
+        "hose": "#3B4252",
+        "stimme": "lenny"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "Würdest du …? 🤔",
+        "sprecher": "dotchi",
+        "sprich": "[excited] 2000 Euro. Dafür ein Jahr kein Lieferdienst?",
+        "figuren": [
+          {
+            "wer": "dotchi",
+            "x": 0.3,
+            "stimmung": "zwinkert",
+            "sagt": "*2.000 €* für dich!"
+          },
+          {
+            "wer": "du",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "pose": "haelt",
+            "haelt": "📱",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "Ein Jahr *ohne* 🍕🍣",
+        "sprich": "Keine Pizza. Kein Sushi. Ein ganzes Jahr.",
+        "figuren": [
+          {
+            "wer": "du",
+            "x": 0.5,
+            "stimmung": "traurig",
+            "pose": "haelt",
+            "haelt": "🍕",
+            "blase": "😩"
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Dabei geben Nutzer im Schnitt nur gut 200 Euro im Jahr aus.",
+        "oben": "Ø pro Nutzer und Jahr",
+        "wert": 206,
+        "unten": [
+          "Essen über Lieferplattformen · 2025"
+        ],
+        "unten_ab": 1.5,
+        "dotchi": "staunt",
+        "min": 3.0
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Das Angebot ist fast zehnmal so viel.",
+        "oben": "2.000 € sind",
+        "wert": 9.7,
+        "einheit": "×",
+        "dezimalen": 1,
+        "farbe": "gruen",
+        "unten": [
+          "so viel wie die Ø Ausgaben"
+        ],
+        "unten_ab": 1.2,
+        "min": 2.6
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Sofort ja. Und einfach selbst kochen.",
+        "links": {
+          "emoji": "✅",
+          "name": "JA"
+        },
+        "rechts": {
+          "emoji": "❌",
+          "name": "NEIN"
+        },
+        "gewinner": "links",
+        "stempel": "DEAL",
+        "spruch": "Fast *10×* so viel 🍳"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Würdest du's machen? Schreib JA oder NEIN!",
+        "zeilen": [
+          "Würdest *du*? 🤔",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ],
+    "kommentar": "Dotchi würde sofort unterschreiben ✍️ Wer kann ohne Lieferdienst nicht leben? NEIN 👇"
+  },
+  {
+    "id": 139,
+    "titel": "Dein Geschenke-Konto: So viel hast du seit 18 verschenkt",
+    "thema": "geld",
+    "konzept": "nach-alter-weihnachtsgeschenke-summe-seit-18",
+    "caption": "Wie viel Geld hast du in deinem Leben schon für Weihnachtsgeschenke ausgegeben? 🎁 Gerechnet mit dem deutschen Durchschnitt. Wie alt bist du? 👇",
+    "hashtags": [
+      "#weihnachten",
+      "#nachalter"
+    ],
+    "fuss": "Beispielrechnung · 262 € pro Jahr ab 18 (HDE/YouGov 10/2026) · ohne Preissteigerung",
+    "quellen": [
+      "https://fashionunited.de/nachrichten/einzelhandel/verbraucher-innen-schauen-bei-weihnachtsgeschenken-auf-den-preis/2026110369207"
+    ],
+    "szenen": [
+      {
+        "typ": "titel",
+        "sprich": "Wie viel hast du schon für Geschenke ausgegeben?",
+        "zeilen": [
+          [
+            "Wie viel hast *du*",
+            84
+          ],
+          [
+            "schon *verschenkt*? 🎁",
+            92
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "reihen",
+        "sprich": "Mit 30 gut 3100 Euro. Mit 50 fast 8400.",
+        "kopf": "Geschenke seit 18",
+        "reihen": [
+          {
+            "name": "mit 25",
+            "wert": 1834
+          },
+          {
+            "name": "mit 30",
+            "wert": 3144
+          },
+          {
+            "name": "mit 40",
+            "wert": 5764
+          },
+          {
+            "name": "mit 50",
+            "wert": 8384
+          }
+        ],
+        "farbe": "rot",
+        "unten": "Wie alt bist *du*? 👀"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Bis 80 über 16000 Euro. Ein Kleinwagen voller Geschenke.",
+        "oben": "Bis 80",
+        "wert": 16244,
+        "farbe": "gold",
+        "unten": [
+          "62 Weihnachten × 262 € 🚗"
+        ],
+        "unten_ab": 1.5,
+        "dotchi": "staunt",
+        "min": 3.2
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Schenken lohnt sich. Mit Budget.",
+        "links": {
+          "emoji": "🎁",
+          "name": "Mit Budget"
+        },
+        "rechts": {
+          "emoji": "💸",
+          "name": "Ohne Plan"
+        },
+        "gewinner": "links",
+        "stempel": "LOHNT SICH",
+        "spruch": "Schenken *ja* – aber mit Budget"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Wie alt bist du? Schreib dein Alter!",
+        "zeilen": [
+          "Wie alt bist *du*? 🎂",
+          "Schreib dein *Alter* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ],
+    "kommentar": "Dotchi ist erst bei null – Münzen schenken nicht 🪙 Wie alt bist du? Zahl 👇"
+  },
+  {
+    "id": 160,
+    "titel": "Wie schafft der Weihnachtsmann das? Dotchi rechnet nach",
+    "thema": "alltag",
+    "konzept": "story-weihnachtsmann-familien-pro-sekunde-deutschland",
+    "caption": "„Papa, wie schafft der Weihnachtsmann das alles?“ 🎅 Dotchi hat nachgerechnet – nur für Deutschland. Kekse oder Möhren? 👇",
+    "hashtags": [
+      "#weihnachtsmann",
+      "#weihnachten"
+    ],
+    "fuss": "Destatis: 8,4 Mio. Familien mit minderjährigen Kindern · Annahme: 12 Std. Nacht, 1 Stopp pro Familie · erfundene Personen",
+    "quellen": [
+      "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Haushalte-Familien/_inhalt.html"
+    ],
+    "figuren": {
+      "lotta": {
+        "haut": "#F2C9A0",
+        "haare": "#E6C068",
+        "frisur": "zopf",
+        "shirt": "#B388FF",
+        "hose": "#3B4252",
+        "stimme": "ela"
+      },
+      "papa": {
+        "haut": "#C68B59",
+        "haare": "#2B2B2B",
+        "frisur": "kurz",
+        "shirt": "#2EC27E",
+        "hose": "#2E3440",
+        "stimme": "lenny"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "Heiligabend 🎅",
+        "sprecher": "lotta",
+        "sprich": "Papa, wie schafft der Weihnachtsmann das alles?",
+        "figuren": [
+          {
+            "wer": "lotta",
+            "x": 0.3,
+            "groesse": 0.75,
+            "stimmung": "staunt",
+            "sagt": "Wie schafft *der* das?"
+          },
+          {
+            "wer": "papa",
+            "x": 0.72,
+            "stimmung": "freut",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Allein in Deutschland: gut acht Millionen Familien mit Kindern.",
+        "oben": "Familien mit Kindern unter 18",
+        "wert": 8.4,
+        "einheit": "Mio.",
+        "dezimalen": 1,
+        "farbe": "blau",
+        "unten": [
+          "nur in Deutschland 🏠"
+        ],
+        "unten_ab": 1.4,
+        "min": 3.0
+      },
+      {
+        "typ": "zahl",
+        "sprich": "In zwölf Stunden sind das fast 200 Familien pro Sekunde.",
+        "oben": "Stopps pro *Sekunde*",
+        "wert": 194,
+        "einheit": "🏠",
+        "farbe": "gold",
+        "unten": [
+          "bei 12 Stunden Nacht"
+        ],
+        "unten_ab": 1.4,
+        "dotchi": "staunt",
+        "min": 3.0
+      },
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "",
+        "sprecher": "papa",
+        "sprich": "[laughs] Deshalb braucht er so viele Kekse.",
+        "figuren": [
+          {
+            "wer": "lotta",
+            "x": 0.3,
+            "groesse": 0.75,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🍪"
+          },
+          {
+            "wer": "papa",
+            "x": 0.72,
+            "stimmung": "freut",
+            "spiegeln": true,
+            "sagt": "Darum die *Kekse*! 🍪"
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Kekse hinstellen. Der Mann hat Stress.",
+        "links": {
+          "emoji": "🍪",
+          "name": "Kekse hinstellen"
+        },
+        "rechts": {
+          "emoji": "😴",
+          "name": "Nichts hinstellen"
+        },
+        "gewinner": "links",
+        "stempel": "PFLICHT",
+        "spruch": "200 *Stopps* pro Sekunde 🦌"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Kekse oder Möhren? Was stellt ihr hin?",
+        "zeilen": [
+          "Was stellt ihr *hin*? 🍪🥕",
+          "Schreib *KEKSE* oder *MÖHREN* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ],
+    "kommentar": "Dotchi stellt Möhren hin – für die Rentiere 🥕 Wer ist Team Kekse? KEKSE 👇"
+  },
+  {
+    "id": 161,
+    "titel": "Avengers und Dune an zwei Tagen: Kino oder ein Monat Streaming?",
+    "thema": "geld",
+    "konzept": "story-kino-doppel-avengers-dune-vs-streaming-monat",
+    "caption": "Mittwoch Avengers, Donnerstag Dune 🍿 Zwei Kinoabende oder lieber warten und einen Monat streamen? Avengers oder Dune – schreib A oder D 👇",
+    "hashtags": [
+      "#kino",
+      "#dune"
+    ],
+    "fuss": "FFA: Ø Ticket 2025 10,05 €, 23,4 Mio. Kinogänger (31 %) · Streaming-Abo 12,99 € (Beispiel) · Starts 16./17.12. · erfundene Personen",
+    "quellen": [
+      "https://www.ffa.de/files/dokumentenverwaltung/publikationen%20presse%20%28bearbeitet%20HS%29/2025/FFA-Kinojahr_2025_Kompakt.pdf",
+      "https://www.ffa.de/files/dokumentenverwaltung/studien%20mafo/2026/FFA_Kinobesucher_innen_2025.pdf",
+      "https://www.kino.de/filme/jahre/2026/dezember/"
+    ],
+    "figuren": {
+      "deniz": {
+        "haut": "#C68B59",
+        "haare": "#2B2B2B",
+        "frisur": "seite",
+        "shirt": "#FF9F43",
+        "hose": "#2E3440",
+        "stimme": "christian"
+      },
+      "jana": {
+        "haut": "#F2C9A0",
+        "haare": "#5A3A22",
+        "frisur": "zopf",
+        "shirt": "#4FC3F7",
+        "hose": "#3B4252",
+        "stimme": "laura"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "strasse",
+        "text": "Mi *Avengers*, Do *Dune* 🍿",
+        "sprecher": "deniz",
+        "sprich": "[excited] Mittwoch Avengers, Donnerstag Dune!",
+        "figuren": [
+          {
+            "wer": "deniz",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "jubelt",
+            "sagt": "Zwei Abende *Kino*!"
+          },
+          {
+            "wer": "jana",
+            "x": 0.72,
+            "stimmung": "normal",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "",
+        "sprecher": "jana",
+        "sprich": "[sarcastic] Ich warte einfach aufs Streaming.",
+        "figuren": [
+          {
+            "wer": "jana",
+            "x": 0.5,
+            "stimmung": "normal",
+            "pose": "haelt",
+            "haelt": "📺",
+            "sagt": "Ich warte aufs *Streaming*."
+          }
+        ]
+      },
+      {
+        "typ": "vs",
+        "sprich": "Zwei Tickets: gut 20 Euro. Ein Monat Streaming: 13.",
+        "kopf": "Kino-Doppel vs. Streaming",
+        "links": {
+          "emoji": "🎬",
+          "name": "2× Kino",
+          "farbe": "gold",
+          "wert": 20.1,
+          "dezimalen": 2
+        },
+        "rechts": {
+          "emoji": "📺",
+          "name": "1 Monat Abo",
+          "farbe": "blau",
+          "wert": 12.99,
+          "dezimalen": 2
+        }
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Dabei war 2025 nicht mal ein Drittel überhaupt im Kino.",
+        "oben": "Waren 2025 *überhaupt* im Kino",
+        "wert": 31,
+        "einheit": "%",
+        "farbe": "rot",
+        "unten": [
+          "23,4 Mio. Menschen"
+        ],
+        "unten_ab": 1.4,
+        "dotchi": "staunt",
+        "min": 3.0
+      },
+      {
+        "typ": "bild",
+        "ort": "strasse",
+        "text": "",
+        "sprecher": "jana",
+        "sprich": "[laughs] Okay, ich komm mit. Popcorn zahlst du.",
+        "figuren": [
+          {
+            "wer": "jana",
+            "x": 0.3,
+            "stimmung": "freut",
+            "sagt": "*Popcorn* zahlst du!"
+          },
+          {
+            "wer": "deniz",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Kino. Sieben Euro mehr für die große Leinwand.",
+        "links": {
+          "emoji": "🎬",
+          "name": "Kino"
+        },
+        "rechts": {
+          "emoji": "📺",
+          "name": "Streaming"
+        },
+        "gewinner": "links",
+        "spruch": "Große *Leinwand* gewinnt 🍿"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Avengers oder Dune? Schreib A oder D!",
+        "zeilen": [
+          "*Avengers* oder *Dune*? 🍿",
+          "Schreib *A* oder *D* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ],
+    "kommentar": "Dotchi ist Team große Leinwand 🍿 Wer guckt nur Dune? Schreib D 👇"
+  },
+  {
+    "id": 137,
+    "titel": "Paket zu Weihnachten: Das ist der letzte Tag",
+    "thema": "alltag",
+    "konzept": "weihnachtspaket-letzter-abgabetag-dhl-rekord-pro-sekunde",
+    "caption": "Bis wann muss dein Weihnachtspaket raus, damit es pünktlich ankommt? 📦🎄 Schick das deiner Mama 👇",
+    "hashtags": [
+      "#weihnachten",
+      "#paket"
+    ],
+    "fuss": "DHL Paket national: Abgabe bis Mo 21.12.2026 (keine Garantie) · Rekord 12,4 Mio. an einem Tag (DHL, Black Week 2025)",
+    "quellen": [
+      "https://www.monsterdealz.de/magazin/weihnachtsversand-fristen",
+      "https://group.dhl.com/de/presse/pressemitteilungen/2025/black-week-2025.html"
+    ],
+    "figuren": {
+      "mama": {
+        "haut": "#F2C9A0",
+        "haare": "#9A6B3F",
+        "frisur": "locken",
+        "shirt": "#E84393",
+        "hose": "#3B4252"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "sprich": "Deine Mama: Das Paket schick ich am 23.",
+        "ort": "kueche",
+        "text": "Das Weihnachtspaket 📦",
+        "figuren": [
+          {
+            "wer": "mama",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "📦",
+            "sagt": "Ich schick's am *23.*!"
+          },
+          {
+            "wer": "dotchi",
+            "x": 0.72,
+            "stimmung": "genervt",
+            "sagt": "Das wird knapp 😬",
+            "sagt_ab": 1.5
+          }
+        ]
+      },
+      {
+        "typ": "titel",
+        "sprich": "Letzter Abgabetag bei DHL: Montag, der 21.",
+        "zeilen": [
+          [
+            "Letzter Abgabetag:",
+            80
+          ],
+          [
+            "*Mo, 21.12.* 📦",
+            110
+          ]
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Denn jetzt kommen Rekordmengen: 12,4 Millionen an einem Tag.",
+        "oben": "Pakete an einem Tag",
+        "wert": 12.4,
+        "einheit": "Mio.",
+        "dezimalen": 1,
+        "unten": [
+          "Rekord bei DHL"
+        ],
+        "dotchi": "staunt",
+        "min": 3.0
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Das sind über 140 Pakete pro Sekunde.",
+        "oben": "Pro Sekunde",
+        "wert": 143,
+        "einheit": "📦",
+        "farbe": "gold",
+        "unten": [
+          "rund um die Uhr"
+        ],
+        "min": 2.6
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Bis zum 21. abgeben. Lieber früher.",
+        "links": {
+          "emoji": "📦",
+          "name": "bis 21.12."
+        },
+        "rechts": {
+          "emoji": "😬",
+          "name": "am 23.12."
+        },
+        "gewinner": "links",
+        "stempel": "PÜNKTLICH",
+        "spruch": "Lieber *früher* abgeben"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Schick das deiner Mama! Schon alles verschickt?",
+        "zeilen": [
+          "Schick das deiner *Mama* 📩",
+          "Schon alles *verschickt*?",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchis Pakete sind schon unterwegs 📦 Wer gibt erst am letzten Tag ab? JA 👇"
+  },
+  {
+    "id": 162,
+    "titel": "Dotchi checkt: Muss der Laden dein Kleingeld nehmen?",
+    "thema": "geld",
+    "konzept": "mythos-kleingeld-annahmepflicht-50-muenzen",
+    "caption": "Dotchi checkt 🔍 Mythos oder wahr: Ein Laden muss jedes Kleingeld annehmen? Was das Gesetz wirklich sagt. Schick das deinem Kumpel mit dem Sparschwein 👇",
+    "hashtags": [
+      "#mythos",
+      "#kleingeld"
+    ],
+    "fuss": "§ 3 Münzgesetz: Pflicht nur bis 50 Münzen je Zahlung (wie EU-VO 974/98, Art. 11) · Scheine unbegrenzt · erfundene Personen",
+    "quellen": [
+      "https://www.gesetze-im-internet.de/m_nzg_2002/__3.html",
+      "https://www.test.de/Leserfrage-Duerfen-KassiererinnenCent-Stuecke-verweigern-4505153-0/"
+    ],
+    "figuren": {
+      "ben": {
+        "haut": "#E8B88A",
+        "haare": "#E6C068",
+        "frisur": "kurz",
+        "shirt": "#FF6B6B",
+        "hose": "#3B4252",
+        "stimme": "lenny"
+      },
+      "kassiererin": {
+        "haut": "#C68B59",
+        "haare": "#2B2B2B",
+        "frisur": "zopf",
+        "shirt": "#2EC27E",
+        "hose": "#2E3440",
+        "stimme": "anna"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "neutral",
+        "text": "Mythos oder wahr? 🔍",
+        "sprecher": "ben",
+        "sprich": "[excited] Ich zahl alles mit meinem Sparschwein!",
+        "figuren": [
+          {
+            "wer": "ben",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🐷",
+            "sagt": "Ich zahl in *Cent*!"
+          },
+          {
+            "wer": "kassiererin",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "neutral",
+        "text": "",
+        "sprecher": "kassiererin",
+        "sprich": "Sorry. Mehr als 50 Münzen muss ich nicht nehmen.",
+        "figuren": [
+          {
+            "wer": "kassiererin",
+            "x": 0.5,
+            "stimmung": "normal",
+            "sagt": "Max. *50 Münzen*! ✋"
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Stimmt: Pro Zahlung muss niemand mehr als 50 Münzen nehmen.",
+        "oben": "Pflicht pro Zahlung: bis",
+        "wert": 50,
+        "einheit": "🪙",
+        "farbe": "gold",
+        "unten": [
+          "§ 3 Münzgesetz"
+        ],
+        "unten_ab": 1.4,
+        "dotchi": "staunt",
+        "min": 3.0
+      },
+      {
+        "typ": "vs",
+        "sprich": "Mit Cent-Münzen sind das 50 Cent. Mit Zweiern 100 Euro.",
+        "kopf": "50 Münzen sind …",
+        "balken": true,
+        "links": {
+          "emoji": "🪙",
+          "name": "50 × 1 Cent",
+          "farbe": "rot",
+          "wert": 0.5,
+          "dezimalen": 2
+        },
+        "rechts": {
+          "emoji": "🪙",
+          "name": "50 × 2 €",
+          "farbe": "gruen",
+          "wert": 100
+        }
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Mythos. Nimmt sie mehr, ist das Kulanz.",
+        "kopf": "Muss jeder alles nehmen?",
+        "links": {
+          "emoji": "🪙",
+          "name": "Alles nehmen"
+        },
+        "rechts": {
+          "emoji": "✋",
+          "name": "Max. 50 Münzen"
+        },
+        "gewinner": "rechts",
+        "stempel": "MYTHOS",
+        "spruch": "Ab 51 Münzen: *Kulanz*"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Schon mal mit Kleingeld bezahlt? Schreib JA oder NEIN!",
+        "zeilen": [
+          "Schon mal mit *Kleingeld* bezahlt? 🐷",
+          "Schreib *JA* oder *NEIN* 👇",
+          "Schick das deinem *Kumpel* 📩"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi ist eine Münze – und trotzdem Team Karte 💳 Wer zahlt mit Kleingeld? JA 👇"
+  },
+  {
+    "id": 163,
+    "titel": "Weihnachts-Verhör Teil 1/2: „Werd lieber Mechaniker!“",
+    "thema": "geld",
+    "konzept": "serie-weihnachts-verhoer-pflegefachkraft-vs-kfz-mechatroniker",
+    "caption": "Teil 1/2 – Opa beim Weihnachtsessen: „Pflege? Werd lieber Mechaniker!“ 🎄 Wer verdient wirklich mehr? Was machst du beruflich? 👇",
+    "hashtags": [
+      "#gehalt",
+      "#pflege"
+    ],
+    "fuss": "Entgeltatlas BA 2025, Median brutto Vollzeit: Pflegefachkraft 4.587 €, Kfz-Mechatronik 3.755 € · erfundene Personen",
+    "quellen": [
+      "https://www.lohnhelden.net/gehalt-tarif/gehaelter-nach-beruf",
+      "https://mitpflege.de/gehalt",
+      "https://karriere-gruen.de/gehalt-verdienst/gehalt-verdienst-kfz-mechatroniker-gehalt/",
+      "https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen"
+    ],
+    "figuren": {
+      "opa": {
+        "haut": "#F2C9A0",
+        "haare": "#D8D8D8",
+        "frisur": "seite",
+        "shirt": "#8D6E63",
+        "hose": "#3B4252",
+        "stimme": "christian",
+        "brille": true
+      },
+      "lea": {
+        "haut": "#E8B88A",
+        "haare": "#7A4A2A",
+        "frisur": "zopf",
+        "shirt": "#4FC3F7",
+        "hose": "#3B4252",
+        "stimme": "anna"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "Weihnachts-Verhör *1/2* 🎄",
+        "sprecher": "opa",
+        "sprich": "Pflege? Werd lieber Mechaniker!",
+        "figuren": [
+          {
+            "wer": "opa",
+            "x": 0.3,
+            "stimmung": "normal",
+            "sagt": "Werd *Mechaniker*! 🔧"
+          },
+          {
+            "wer": "lea",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "vs",
+        "sprich": "Pflege: knapp 4600 Euro. Kfz: gut 3700.",
+        "kopf": "Median brutto im Monat",
+        "balken": true,
+        "links": {
+          "emoji": "💉",
+          "name": "Pflegefachkraft",
+          "farbe": "gruen",
+          "wert": 4587
+        },
+        "rechts": {
+          "emoji": "🔧",
+          "name": "Kfz-Mechatronik",
+          "farbe": "blau",
+          "wert": 3755
+        }
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Das sind fast 10000 Euro mehr im Jahr.",
+        "oben": "Unterschied pro Jahr",
+        "wert": 9984,
+        "farbe": "gold",
+        "unten": [
+          "832 € × 12"
+        ],
+        "unten_ab": 1.3,
+        "dotchi": "staunt",
+        "min": 3.0
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Sogar mehr als die Mitte aller Jobs.",
+        "oben": "Mitte aller Vollzeitjobs",
+        "wert": 4217,
+        "farbe": "blau",
+        "unten": [
+          "Pflegefachkraft: *+370 €*"
+        ],
+        "unten_ab": 1.2,
+        "min": 2.6
+      },
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "",
+        "sprecher": "lea",
+        "sprich": "[laughs] Also, Opa: Wer zahlt heute das Essen?",
+        "figuren": [
+          {
+            "wer": "lea",
+            "x": 0.3,
+            "stimmung": "freut",
+            "sagt": "Opa, *du* zahlst! 😏"
+          },
+          {
+            "wer": "opa",
+            "x": 0.72,
+            "stimmung": "traurig",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Pflege verdient mehr. Sorry, Opa.",
+        "links": {
+          "emoji": "💉",
+          "name": "Pflege"
+        },
+        "rechts": {
+          "emoji": "🔧",
+          "name": "Kfz"
+        },
+        "gewinner": "links",
+        "stempel": "VERDIENT MEHR",
+        "spruch": "Opa lag *daneben* 👴"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Teil 2 morgen: die Hebamme. Was machst du beruflich?",
+        "zeilen": [
+          "Teil 2 *morgen*: die Hebamme 👶",
+          "Was machst *du* beruflich? 👇",
+          "Folgen, sonst verpasst du's 👀"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi ist Team Lea 🎄 Wer hätte auch auf Mechaniker getippt? Schreib JA 👇"
+  },
+  {
+    "id": 134,
+    "titel": "2027: Vier Feiertage fallen aufs Wochenende – so holst du sie zurück",
+    "thema": "zeit",
+    "konzept": "sketch-brueckentage-2027-feiertage-am-wochenende",
+    "caption": "Urlaub für 2027 schon eingetragen? 📅 Warum 2027 ein mieses Feiertagsjahr ist – und wie du mit wenigen Urlaubstagen trotzdem lange frei hast. Schick das deinem Team 👇",
+    "hashtags": [
+      "#brückentage",
+      "#urlaub"
+    ],
+    "fuss": "Bundesweite Feiertage 2027 (eigene Kalenderrechnung) · regionale Feiertage nicht eingerechnet · erfundene Personen",
+    "quellen": [
+      "https://www.gesetze-im-internet.de/arbzg/__9.html"
+    ],
+    "figuren": {
+      "kollegin": {
+        "haut": "#F2C9A0",
+        "haare": "#7A4A2A",
+        "frisur": "zopf",
+        "shirt": "#B388FF",
+        "hose": "#3B4252"
+      },
+      "du": {
+        "haut": "#E8B88A",
+        "haare": "#3B2A1E",
+        "frisur": "kurz",
+        "shirt": "#4FC3F7",
+        "hose": "#3B4252"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "sprich": "Deine Kollegin hat Urlaub 2027 schon eingetragen.",
+        "ort": "buero",
+        "text": "Urlaub *2027* 📅",
+        "figuren": [
+          {
+            "wer": "kollegin",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "jubelt",
+            "sagt": "Ostern: *16 Tage* frei!"
+          },
+          {
+            "wer": "du",
+            "x": 0.74,
+            "stimmung": "staunt",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Denn 2027 fallen vier Feiertage aufs Wochenende.",
+        "oben": "Feiertage am Wochenende",
+        "wert": 4,
+        "einheit": "",
+        "farbe": "rot",
+        "unten": [
+          "1. Mai, 3. Oktober, 25. + 26.12. 😩"
+        ],
+        "unten_ab": 1.4,
+        "dotchi": "genervt",
+        "min": 3.0
+      },
+      {
+        "typ": "vs",
+        "sprich": "Nur fünf fallen auf Werktage. 2026 waren es sieben.",
+        "kopf": "Feiertage an Werktagen",
+        "balken": true,
+        "links": {
+          "emoji": "😊",
+          "name": "2026",
+          "farbe": "gruen",
+          "wert": 7,
+          "einheit": ""
+        },
+        "rechts": {
+          "emoji": "😩",
+          "name": "2027",
+          "farbe": "rot",
+          "wert": 5,
+          "einheit": ""
+        }
+      },
+      {
+        "typ": "bild",
+        "sprich": "Der Trick: acht Urlaubstage um Ostern, sechzehn Tage frei.",
+        "ort": "buero",
+        "text": "8 Urlaubstage = *16 Tage frei* 🐣",
+        "figuren": [
+          {
+            "wer": "du",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "jubelt"
+          },
+          {
+            "wer": "dotchi",
+            "x": 0.72,
+            "stimmung": "zwinkert",
+            "sagt": "Wer zuerst kommt … 😏",
+            "sagt_ab": 1.6
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Jetzt eintragen, nicht im Februar.",
+        "links": {
+          "emoji": "⚡",
+          "name": "Jetzt"
+        },
+        "rechts": {
+          "emoji": "🐢",
+          "name": "Später"
+        },
+        "gewinner": "links",
+        "spruch": "Die Brückentage sind *schnell* weg"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Schon eingetragen? Schreib JA oder NEIN!",
+        "zeilen": [
+          "Urlaub *2027* schon drin? 📅",
+          "Schreib *JA* oder *NEIN* 👇",
+          "Schick das deinem *Team* 📩"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi hat Ostern 2027 schon geblockt 🐣 Wer plant noch gar nichts? NEIN 👇"
+  },
+  {
+    "id": 164,
+    "titel": "Weiße Weihnachten? So selten schneit es wirklich",
+    "thema": "alltag",
+    "konzept": "story-weisse-weihnachten-wahrscheinlichkeit-dwd-staedte",
+    "caption": "„Dieses Jahr gibt's Schnee!“ ❄️ Wie oft es an Weihnachten in deiner Stadt wirklich weiß ist – laut Deutschem Wetterdienst. Aus welcher Stadt kommst du? 👇",
+    "hashtags": [
+      "#weißeweihnachten",
+      "#schnee"
+    ],
+    "fuss": "DWD 1991–2020: Schneedecke an allen 3 Feiertagen · im Flachland zuletzt 2010 · erfundene Personen",
+    "quellen": [
+      "https://www.wetter.net/wetter-news/weisse-weihnachten-im-flachland-chance-meist-nur-bis-20-prozent",
+      "https://www.zdfheute.de/panorama/weisse-weihnachten-selten-nieselregen-statt-schnee-100.html",
+      "https://www.nordkurier.de/panorama/weisse-weihnachten-bald-eh-geschichte-4212396"
+    ],
+    "figuren": {
+      "finn": {
+        "haut": "#F2C9A0",
+        "haare": "#5A3A22",
+        "frisur": "kurz",
+        "shirt": "#FF9F43",
+        "hose": "#3B4252",
+        "stimme": "lenny"
+      },
+      "mama": {
+        "haut": "#E8B88A",
+        "haare": "#2B2B2B",
+        "frisur": "locken",
+        "shirt": "#E84393",
+        "hose": "#3B4252",
+        "stimme": "laura"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "Weiße Weihnachten? ❄️",
+        "sprecher": "finn",
+        "sprich": "[excited] Mama, dieses Jahr gibt's Schnee!",
+        "figuren": [
+          {
+            "wer": "finn",
+            "x": 0.3,
+            "groesse": 0.75,
+            "stimmung": "freut",
+            "pose": "jubelt",
+            "sagt": "Dieses Jahr *Schnee*!"
+          },
+          {
+            "wer": "mama",
+            "x": 0.72,
+            "stimmung": "normal",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "reihen",
+        "sprich": "In Köln liegt die Chance bei gut drei Prozent.",
+        "kopf": "Chance auf weiße Weihnachten",
+        "einheit": "%",
+        "reihen": [
+          {
+            "name": "Köln",
+            "wert": 3.3,
+            "dezimalen": 1
+          },
+          {
+            "name": "Hamburg",
+            "wert": 6.7,
+            "dezimalen": 1
+          },
+          {
+            "name": "Frankfurt",
+            "wert": 10.0,
+            "dezimalen": 1
+          },
+          {
+            "name": "München",
+            "wert": 13.8,
+            "dezimalen": 1
+          }
+        ],
+        "farbe": "blau",
+        "hervor": 1
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Das ist einmal in 30 Jahren.",
+        "oben": "Köln: weiß nur einmal in",
+        "wert": 30,
+        "einheit": "Jahren",
+        "farbe": "rot",
+        "dotchi": "staunt",
+        "min": 2.6
+      },
+      {
+        "typ": "titel",
+        "sprich": "Im Flachland war es zuletzt 2010 weiß.",
+        "zeilen": [
+          [
+            "Flachland zuletzt weiß:",
+            80
+          ],
+          [
+            "*2010* ❄️",
+            140
+          ]
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "",
+        "sprecher": "mama",
+        "sprich": "[laughs] Dann backen wir eben Schneemänner.",
+        "figuren": [
+          {
+            "wer": "finn",
+            "x": 0.3,
+            "groesse": 0.75,
+            "stimmung": "traurig"
+          },
+          {
+            "wer": "mama",
+            "x": 0.72,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🍪",
+            "spiegeln": true,
+            "sagt": "*Schneemann*-Kekse!"
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Tipp auf Regen. Die Statistik gewinnt.",
+        "links": {
+          "emoji": "❄️",
+          "name": "Schnee"
+        },
+        "rechts": {
+          "emoji": "🌧️",
+          "name": "Regen"
+        },
+        "gewinner": "rechts",
+        "stempel": "EHER",
+        "spruch": "Leider *Regen* statt Schnee"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Aus welcher Stadt kommst du? Schreib sie!",
+        "zeilen": [
+          "Aus welcher *Stadt* kommst du? ❄️",
+          "Schreib sie in die *Kommentare* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ],
+    "kommentar": "Dotchi tippt auf Regen 🌧️ Wer hat an Weihnachten trotzdem Schnee? Schreib deine Stadt 👇"
+  },
+  {
+    "id": 165,
+    "titel": "Weihnachts-Verhör Teil 2/2: „Hebamme? Nachts arbeiten für nix?“",
+    "thema": "geld",
+    "konzept": "serie-weihnachts-verhoer-hebamme-gehalt-plus-2025",
+    "caption": "Teil 2/2 – Die Tante beim Weihnachtsessen: „Hebamme? Nachts arbeiten für nix?“ 👶 Was verdienen Hebammen wirklich? Welcher Job als Nächstes? 👇",
+    "hashtags": [
+      "#gehalt",
+      "#hebamme"
+    ],
+    "fuss": "Entgeltatlas BA (via studis-online), Median brutto Vollzeit: 2025 4.846 €, 2024 4.380 € · alle 4.217 € · erfundene Personen",
+    "quellen": [
+      "https://www.studis-online.de/beruf/hebamme/gehalt/",
+      "https://www.praktischarzt.de/medizinische-berufe/hebamme-gehalt/",
+      "https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen"
+    ],
+    "figuren": {
+      "tante": {
+        "haut": "#F2C9A0",
+        "haare": "#9A6B3F",
+        "frisur": "locken",
+        "shirt": "#B388FF",
+        "hose": "#3B4252",
+        "stimme": "laura"
+      },
+      "sara": {
+        "haut": "#C68B59",
+        "haare": "#2B2B2B",
+        "frisur": "zopf",
+        "shirt": "#2EC27E",
+        "hose": "#2E3440",
+        "stimme": "ela"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "Weihnachts-Verhör *2/2* 🎄",
+        "sprecher": "tante",
+        "sprich": "[sarcastic] Hebamme? Nachts arbeiten für nix?",
+        "figuren": [
+          {
+            "wer": "tante",
+            "x": 0.3,
+            "stimmung": "normal",
+            "sagt": "Nachts für *nix*?"
+          },
+          {
+            "wer": "sara",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Hebammen verdienen im Mittel gut 4800 Euro brutto.",
+        "oben": "Hebamme: Median brutto",
+        "wert": 4846,
+        "unten": [
+          "im Monat · Vollzeit · 2025"
+        ],
+        "unten_ab": 1.4,
+        "dotchi": "staunt",
+        "min": 3.0,
+        "farbe": "gruen"
+      },
+      {
+        "typ": "vs",
+        "sprich": "Gut 600 mehr als die Mitte aller Jobs.",
+        "kopf": "Median brutto im Monat",
+        "balken": true,
+        "links": {
+          "emoji": "👶",
+          "name": "Hebamme",
+          "farbe": "gruen",
+          "wert": 4846
+        },
+        "rechts": {
+          "emoji": "💼",
+          "name": "alle Berufe",
+          "farbe": "blau",
+          "wert": 4217
+        }
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Und fast elf Prozent mehr als ein Jahr davor.",
+        "oben": "Plus seit 2024",
+        "wert": 10.6,
+        "einheit": "%",
+        "dezimalen": 1,
+        "farbe": "gold",
+        "unten": [
+          "2024: 4.380 €"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8
+      },
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "",
+        "sprecher": "tante",
+        "sprich": "[whispers] Wie wird man eigentlich Hebamme?",
+        "figuren": [
+          {
+            "wer": "tante",
+            "x": 0.3,
+            "stimmung": "staunt",
+            "sagt": "Wie wird man *das*? 👀"
+          },
+          {
+            "wer": "sara",
+            "x": 0.72,
+            "stimmung": "freut",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Hebammen verdienen mehr als die Mitte.",
+        "links": {
+          "emoji": "👶",
+          "name": "Hebamme"
+        },
+        "rechts": {
+          "emoji": "💼",
+          "name": "alle Berufe"
+        },
+        "gewinner": "links",
+        "stempel": "VERDIENT MEHR",
+        "spruch": "Die Tante lag *daneben* 😏"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Welchen Job sollen wir als Nächstes checken? Schreib ihn!",
+        "zeilen": [
+          "Welcher Job als *Nächstes*? 💼",
+          "Schreib ihn in die *Kommentare* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ],
+    "kommentar": "Dotchi ist Team Sara 👶 Welcher Job kommt als Nächstes ins Verhör? Schreib ihn 👇"
+  },
+  {
+    "id": 166,
+    "titel": "200 Flaschen auf dem Balkon: So viel Geld steht bei dir rum",
+    "thema": "geld",
+    "konzept": "story-wg-pfandflaschen-balkon-wert-rueckgabequote",
+    "caption": "Die WG-Balkon-Sammlung 🍾 Wie viel Geld in 200 Pfandflaschen steckt – und wie viele Deutsche ihr Pfand wirklich zurückbringen. Wie viele stehen bei dir? 👇",
+    "hashtags": [
+      "#pfand",
+      "#wg"
+    ],
+    "fuss": "Einwegpfand 25 ct · DUH: 98,5 % der bepfandeten Einwegverpackungen kommen zurück · erfundene Personen",
+    "quellen": [
+      "https://www.duh.de/presse/pressemitteilungen/pressemitteilung/20-jahre-dosenpfand-deutsche-umwelthilfe-sieht-pfandsysteme-als-erfolgsmodell-und-fordert-ausweit/"
+    ],
+    "figuren": {
+      "nora": {
+        "haut": "#E8B88A",
+        "haare": "#7A4A2A",
+        "frisur": "locken",
+        "shirt": "#2EC27E",
+        "hose": "#3B4252",
+        "stimme": "anna"
+      },
+      "kai": {
+        "haut": "#F2C9A0",
+        "haare": "#E6C068",
+        "frisur": "seite",
+        "shirt": "#FF6B6B",
+        "hose": "#3B4252",
+        "stimme": "christian"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "Der WG-*Balkon* 🍾",
+        "sprecher": "nora",
+        "sprich": "[sighs] Kai, auf dem Balkon stehen 200 Flaschen!",
+        "figuren": [
+          {
+            "wer": "nora",
+            "x": 0.3,
+            "stimmung": "staunt",
+            "sagt": "*200* Flaschen?!"
+          },
+          {
+            "wer": "kai",
+            "x": 0.72,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🍾",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "200 mal 25 Cent: 50 Euro Pfand.",
+        "oben": "200 × 25 Cent",
+        "wert": 50,
+        "farbe": "gruen",
+        "unten": [
+          "stehen auf dem Balkon 🍾"
+        ],
+        "unten_ab": 1.2,
+        "dotchi": "staunt",
+        "min": 2.8
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Dabei kommen gut 98 Prozent aller Einwegflaschen zurück.",
+        "oben": "Einwegpfand kommt zurück",
+        "wert": 98.5,
+        "einheit": "%",
+        "dezimalen": 1,
+        "farbe": "blau",
+        "unten": [
+          "laut Deutscher Umwelthilfe"
+        ],
+        "unten_ab": 1.4,
+        "min": 3.0
+      },
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "",
+        "sprecher": "kai",
+        "sprich": "[excited] 50 Euro? Damit zahlen wir die WG-Party!",
+        "figuren": [
+          {
+            "wer": "kai",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "jubelt",
+            "sagt": "WG-*Party*! 🎉"
+          },
+          {
+            "wer": "nora",
+            "x": 0.72,
+            "stimmung": "freut",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Ab zum Automaten. Pfand ist Bargeld.",
+        "links": {
+          "emoji": "🍾",
+          "name": "Balkon"
+        },
+        "rechts": {
+          "emoji": "🛒",
+          "name": "Automat"
+        },
+        "gewinner": "rechts",
+        "spruch": "Pfand ist *Bargeld* 💶"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Wie viele Pfandflaschen stehen bei dir? Schreib die Zahl!",
+        "zeilen": [
+          "Wie viele *Flaschen* stehen bei dir? 🍾",
+          "Schreib die *Zahl* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ],
+    "kommentar": "Dotchi bringt jede Flasche sofort weg 🍾 Wer hat mehr als Kai rumstehen? Schreib die Zahl 👇"
+  },
+  {
+    "id": 167,
+    "titel": "12 Gäste an Weihnachten = ein Heizlüfter?",
+    "thema": "strom",
+    "konzept": "story-koerperwaerme-gaeste-heizung-weihnachten",
+    "caption": "Oma friert, die Bude ist voll 🕯️ Wie viel Wärme 12 Gäste an Weihnachten wirklich machen. Wie viele seid ihr an Heiligabend? 👇",
+    "hashtags": [
+      "#weihnachten",
+      "#heizen"
+    ],
+    "fuss": "Wärmeabgabe Mensch sitzend ca. 100 W (Uni Magdeburg) · Heizlüfter 2.000 W (Beispiel) · erfundene Personen",
+    "quellen": [
+      "https://www.ltv.ovgu.de/ltv_media/Downloads/PDF/Der+Mensch+als+W%C3%A4rmetechnisches+System/Der+Mensch+als+w%C3%A4rmetechnisches+System.pdf"
+    ],
+    "figuren": {
+      "oma": {
+        "haut": "#F2C9A0",
+        "haare": "#D8D8D8",
+        "frisur": "locken",
+        "shirt": "#E84393",
+        "hose": "#3B4252",
+        "stimme": "laura",
+        "brille": true
+      },
+      "jakob": {
+        "haut": "#C68B59",
+        "haare": "#2B2B2B",
+        "frisur": "kurz",
+        "shirt": "#3D5A80",
+        "hose": "#2E3440",
+        "stimme": "lars"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "4. Advent, *12 Gäste* 🕯️",
+        "sprecher": "oma",
+        "sprich": "Jakob, dreh mal die Heizung höher!",
+        "figuren": [
+          {
+            "wer": "oma",
+            "x": 0.3,
+            "stimmung": "traurig",
+            "sagt": "Heizung *höher*! 🥶"
+          },
+          {
+            "wer": "jakob",
+            "x": 0.72,
+            "stimmung": "normal",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "",
+        "sprecher": "jakob",
+        "sprich": "[laughs] Oma, wir sind doch die Heizung!",
+        "figuren": [
+          {
+            "wer": "jakob",
+            "x": 0.5,
+            "stimmung": "freut",
+            "pose": "winkt",
+            "sagt": "Wir *sind* die Heizung!"
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Jeder Mensch gibt im Sitzen rund 100 Watt Wärme ab.",
+        "oben": "Wärme pro Person (sitzend)",
+        "wert": 100,
+        "einheit": "Watt",
+        "farbe": "orange",
+        "unten": [
+          "wie eine alte Glühbirne 💡"
+        ],
+        "unten_ab": 1.4,
+        "dotchi": "staunt",
+        "min": 3.0
+      },
+      {
+        "typ": "vs",
+        "sprich": "Zwölf Gäste: 1200 Watt. Mehr als ein halber Heizlüfter.",
+        "kopf": "Heizleistung",
+        "balken": true,
+        "links": {
+          "emoji": "👥",
+          "name": "12 Gäste",
+          "farbe": "orange",
+          "wert": 1200,
+          "einheit": "W"
+        },
+        "rechts": {
+          "emoji": "🔥",
+          "name": "Heizlüfter",
+          "farbe": "rot",
+          "wert": 2000,
+          "einheit": "W"
+        }
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Runterdrehen. Die Gäste heizen mit.",
+        "links": {
+          "emoji": "🔥",
+          "name": "Höher drehen"
+        },
+        "rechts": {
+          "emoji": "👥",
+          "name": "Gäste heizen"
+        },
+        "gewinner": "rechts",
+        "spruch": "Jeder Gast heizt *mit* 🕯️"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Wie viele seid ihr an Heiligabend? Schreib die Zahl!",
+        "zeilen": [
+          "Wie viele seid ihr an *Heiligabend*? 🎄",
+          "Schreib die *Zahl* 👇"
+        ],
+        "abstand": 0.9
+      }
+    ],
+    "kommentar": "Dotchi heizt nicht – er glänzt nur 🪙 Wie viele Gäste seid ihr? Schreib die Zahl 👇"
+  },
+  {
+    "id": 168,
+    "titel": "Max & Tim: Gans oder Kartoffelsalat an Heiligabend?",
+    "thema": "geld",
+    "konzept": "story-max-tim-heiligabend-gans-vs-kartoffelsalat-wuerstchen",
+    "caption": "Max & Tim 🎄 Max macht an Heiligabend eine Gans, Tim Kartoffelsalat mit Würstchen. Wer hat den besseren Abend? Team Max oder Team Tim? A oder B 👇",
+    "hashtags": [
+      "#heiligabend",
+      "#kartoffelsalat"
+    ],
+    "fuss": "Beispiel · Gans 4,5 kg à ~20 €/kg (2026) · Kartoffelsalat für 4: 7,10 € (IW 2025) · 31 % (kaufDA 2026) · erfundene Personen",
+    "quellen": [
+      "https://www.iwkoeln.de/presse/iw-nachrichten/christoph-schroeder-jan-wendt-kartoffelsalat-ist-im-schnitt-guenstiger-geworden.html",
+      "https://www.kaufda.de/insights/weihnachtsessen-umfrage/",
+      "https://ms-aktuell.de/welt/martinsgans-preise-17-10-2026/"
+    ],
+    "figuren": {
+      "max": {
+        "haut": "#F2C9A0",
+        "haare": "#5A3A22",
+        "frisur": "kurz",
+        "shirt": "#FF6B6B",
+        "hose": "#3B4252"
+      },
+      "tim": {
+        "haut": "#E8B88A",
+        "haare": "#E6C068",
+        "frisur": "seite",
+        "shirt": "#2EC27E",
+        "hose": "#2E3440",
+        "brille": true
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "Max & Tim: *Gans oder Würstchen?* 🎄",
+        "sprecher": "max",
+        "sprich": "[excited] Heiligabend mach ich eine ganze Gans!",
+        "figuren": [
+          {
+            "wer": "max",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "jubelt",
+            "sagt": "Ich mach *Gans*! 🍗"
+          },
+          {
+            "wer": "tim",
+            "x": 0.7,
+            "stimmung": "normal",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "Tim: *Kartoffelsalat* 🥔",
+        "sprecher": "tim",
+        "sprich": "[laughs] Ich mach Kartoffelsalat mit Würstchen.",
+        "figuren": [
+          {
+            "wer": "tim",
+            "x": 0.5,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🥔",
+            "blase": "😎"
+          }
+        ]
+      },
+      {
+        "typ": "vs",
+        "sprich": "Gans: 90 Euro. Kartoffelsalat: gut sieben Euro.",
+        "kopf": "Für 4 Personen",
+        "balken": true,
+        "links": {
+          "emoji": "🍗",
+          "name": "Gans, 4,5 kg",
+          "farbe": "rot",
+          "wert": 90
+        },
+        "rechts": {
+          "emoji": "🥔",
+          "name": "Kartoffelsalat",
+          "farbe": "gruen",
+          "wert": 7.1,
+          "dezimalen": 2
+        }
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Und fast jeder Dritte isst an Heiligabend Kartoffelsalat.",
+        "oben": "Kartoffelsalat an Heiligabend",
+        "wert": 31,
+        "einheit": "%",
+        "farbe": "gold",
+        "unten": [
+          "Platz 1 · Gans & Braten: 23 %"
+        ],
+        "unten_ab": 1.5,
+        "dotchi": "staunt",
+        "min": 3.0
+      },
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "*20 Uhr* … 🕗",
+        "sprich": "Um acht ist Max' Gans noch roh. Tim teilt.",
+        "figuren": [
+          {
+            "wer": "max",
+            "x": 0.3,
+            "stimmung": "traurig",
+            "sagt": "*Roh*?! 😱"
+          },
+          {
+            "wer": "tim",
+            "x": 0.7,
+            "stimmung": "freut",
+            "spiegeln": true,
+            "sagt": "Würstchen? 😏",
+            "sagt_ab": 1.4
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Kartoffelsalat. Die Gans gibt's am Feiertag.",
+        "links": {
+          "emoji": "🍗",
+          "name": "Gans"
+        },
+        "rechts": {
+          "emoji": "🥔",
+          "name": "Kartoffelsalat"
+        },
+        "gewinner": "rechts",
+        "stempel": "GÜNSTIGER",
+        "spruch": "Weniger *Stress* 🎄"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Team Max oder Team Tim? Neue Folge nächsten Sonntag!",
+        "zeilen": [
+          "🅰️ *Team Max* oder 🅱️ *Team Tim*?",
+          "Schreib *A* oder *B* 👇",
+          "Neue Folge *nächsten Sonntag* 👀"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi ist Team Tim 🥔 Wer hält trotzdem zur Gans? Schreib A 👇"
   }
 ]
