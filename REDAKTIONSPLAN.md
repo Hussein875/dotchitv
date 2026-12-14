@@ -120,6 +120,26 @@ Rate das Gehalt = Gehalt und Preis-Raten, Max & Tim = Sketch, Mythos = Wow.
 
 ## 📊 Erkenntnisse aus den Zahlen (bei jeder Auswertung oben ergänzen)
 
+- **Stand 14.12.2026** (KW 50, 07.–13.12.: 15 TikToks, 15 Reels – Mo/Di lief nichts, erste Woche mit Stimmen und
+  Phase 3): **bisher beste Woche, erstes Ziel erreicht** – Instagram-Wegwisch-Median **50,5 %** (Ziel < 55 % ✅; KW 49
+  67 %, 4 Wochen davor 72,4 %), 12 von 15 Reels unter 55 %, Ø Zuschauzeit 7,5 s statt 4,6 s; TikTok-Median **495 Aufrufe**
+  (KW 49 349, 4 Wochen davor 260,5), Spitze 896 (Ziel 1.000 ❌); 1 Video mit ≥ 5 Kommentaren (Ziel 3 ❌); TikTok gesamt
+  15 Kommentare, 3 Shares, 145 Likes.
+  - Gewinner: Brief an den Weihnachtsmann (#148, 896 Aufrufe, 27 Likes, 41,5 %), Game Awards (#142, 871, 2 Shares, 43,7 %),
+    Wie alt ist dein Auto? (#145, 798, 45 %), Nobelpreis-Raten (#144, 782), Winterjacke (#151, 636 und 38,5 %, auf Instagram
+    679 Aufrufe – 5-mal so viel wie sonst), Bargeld im Portemonnaie (#152, 6 Kommentare: „Schreib deinen Betrag“).
+    Verlierer: Max & Tim Last-Minute-Geschenke (#153, 185 – erst Sonntagabend, nächste Woche neu bewerten), Weihnachtsarbeit
+    Teil 2 (#150, 317, 0 Likes), Weihnachtsmann buchen (#133, 322), Mythos Gehaltserhöhung (#146, 330), Laden vs. Lager
+    (#149, 339 und 58 %), Rate das Gehalt Bäcker (#135, 62,5 % – höchste Wegwisch-Rate der Woche).
+  - Hinweise (kleine Zahlen, kein Beleg): Über 2 Wochen wird `bild` als erste Szene am seltensten weggewischt (48,5 %,
+    n = 14) vor `raten` (62,5 %, n = 5) und `titel` (67 %, n = 17) – die Figur im ersten Bild wirkt. Auf TikTok liefen
+    diese Woche die 12:30-Videos am besten (Median 798 gegen 370 und 430), in KW 49 noch nicht (328/349/366).
+    Kommentare kommen bei „Schreib deine Zahl“ (Bargeld-Betrag), kaum bei JA/NEIN oder A/B.
+  - Folgerung: **mehr** Figuren-Hook + Alltagsfrage mit „du“ zu einem Tagesanlass (Weihnachtspost, Game Awards, Auto,
+    Winterjacke) und Kommentarfragen nach einer eigenen Zahl („Schreib deinen Betrag/dein Baujahr“); **weniger** reine
+    Gehaltsvergleiche zweier Berufe (Laden vs. Lager, Teil 2-Fortsetzungen) und `raten` mit Gehaltszahlen als Einstieg –
+    Rate das Gehalt nächste Woche testweise mit Figur im ersten Bild, das Raten erst in Szene 2.
+
 - **Stand 07.12.2026** (KW 49, 30.11.–06.12.: 21 TikToks, 21 Reels, erste volle Phase-2-Woche): **deutlich besser, Ziele
   noch verfehlt** – TikTok-Median 347 Aufrufe (4 Wochen davor 253, +37 %), Spitze 649 (Ziel 1.000); Instagram-Wegwisch-Median
   67,3 % (davor 73,1 %, Ziel < 55 %), 5 Reels unter 55 %; 0 Videos mit ≥ 5 Kommentaren (TikTok 8 Kommentare, 3 Shares).
