@@ -17,23 +17,22 @@ beide Kanäle stehen in `TRENDS.md`.
 ## Offen
 
 **🔥 Trend & Wow – zuerst umsetzen (Zeitpunkt beachten):**
-- ⚠️ Warnung zum Weiterschicken: Gutscheine von 2023 verfallen am 31.12.2026 (3 Jahre ab Jahresende, siehe #81 – neuer Blickwinkel: „Schau jetzt in die Schublade“, „Schick das deiner Mama“) (posten 27.–30.12.)
 - Silvester: Feuerwerk – wie viel Euro pro Sekunde Leuchten? (posten 28.–31.12.)
 - „Was ändert sich 2027 bei deinem Geld?“ – Mindestlohn 14,60 € u. a., nur mit Quellen, keine Politik (posten 28.12.–03.01.)
 - Fitnessstudio-Abo im Januar: Preis pro Besuch, wenn du ab Februar nicht mehr hingehst (posten 04.–10.01.)
 - Dry January: Was spart ein Monat ohne Alkohol? (posten 04.–10.01.)
 
 **💼 Gehalt (jede Woche mehrere, siehe REDAKTIONSPLAN):**
-- Montags „Rate das Gehalt“ (Phase 2, siehe REDAKTIONSPLAN): jede Woche ein Beruf, z. B. Fluglotse/-lotsin (Bäcker/in ✅ #135, Pilot/in ✅ #155, Hebamme ✅ #165) – Median brutto Vollzeit aus dem Entgeltatlas
+- Montags „Rate das Gehalt“ (Phase 2, siehe REDAKTIONSPLAN): jede Woche ein Beruf, z. B. Fluglotse/-lotsin (Bäcker/in ✅ #135, Pilot/in ✅ #155, Hebamme ✅ #165, Apotheker/in ✅ #171; Fluglotse am 18.12. zurückgestellt: Entgeltatlas weist nur „über 8.050 €“ aus – gleiche Pointe wie Pilot #155) – Median brutto Vollzeit aus dem Entgeltatlas
 - Max & Tim (So 10.01.): Gehalt verhandeln im neuen Jahr
 
 **Weitere:**
-- Sonntags „Max & Tim“ (Phase 2), eine neue Folge pro Woche: 27.12. Silvester: Party vs. Raclette zu Hause · 03.01. Vorsätze: das Fitnessstudio-Abo
-- Mittwochs „Würdest du …?“ (Phase 2): „5.000 € – dafür ein Jahr kein Streaming?“
-- Freitags „Dotchi checkt: Mythos oder wahr?“ (Phase 2): „Handy über Nacht laden schadet dem Akku?“, „Läden müssen Bargeld annehmen?“ (Kleingeld/50 Münzen ✅ #162; Scheine-Pflicht rechtlich offen, EU-Verordnung in Arbeit – noch warten) – nur mit Quellen (Verbraucherzentrale, Stiftung Warentest, Gesetz)
+- Sonntags „Max & Tim“ (Phase 2), eine neue Folge pro Woche: 03.01. Vorsätze: das Fitnessstudio-Abo
+- Freitags „Dotchi checkt: Mythos oder wahr?“ (Phase 2): „Läden müssen Bargeld annehmen?“ (Kleingeld/50 Münzen ✅ #162; Scheine-Pflicht rechtlich offen, EU-Verordnung in Arbeit – noch warten) – nur mit Quellen (Verbraucherzentrale, Stiftung Warentest, Gesetz)
 
 ## Umgesetzt
 
+- Woche 21.–27.12.: 💼 Rate das Gehalt: Apotheker/in (#171), 🤔 Würdest du: 5.000 € ohne Streaming (#177), 🔍 Mythos: Handy über Nacht laden (#182), 👬 Max & Tim: Silvester Party vs. Raclette (#189), ⚠️ Gutscheine von 2023 verfallen – Schublade (#188), 🎯 Preis-Raten Weihnachtsgeschäft 129,2 Mrd. (#172), 🎯 Preis-Raten Spielzeug pro Kind (#178), ⏳ Tage am Handy nach Alter (#184), 💼 Gehalt Ost vs. West (#174), 💼 Feiertag bezahlt / 26.12. Samstag (#183), 💼 Mechatroniker-Familien-Support (#186), 🎭 Wintersonnenwende: spätester Sonnenaufgang (#169), 🎭 Stau-Höhepunkt 23.12. (#170), 🎭 Chef-Geschenk bar vs. Gutschein (#173), 🎭 Heiligabend ist Werktag (#175), 🎭 Schulferien vs. Urlaub (#176), 🎭 Christkind vs. Weihnachtsmann (#179), 🎭 Omas Socken – ungeliebte Geschenke (#180), 🎭 Geschenkpapier aufheben (#181), 🎭 Aschenbrödel 20× (#185), 🎭 Spenden im Dezember (#187)
 - Woche 14.–20.12.: 🔥 Kino-Doppel Avengers/Dune vs. Streaming (#161), 💼 Rate das Gehalt: Pilot/in (#155), 🤔 Würdest du: 2.000 € ohne Lieferdienst (#159), 🔍 Mythos: 50 Münzen (#162), 👬 Max & Tim: Gans vs. Kartoffelsalat (#168), Serie „Weihnachts-Verhör“ Teil 1/2 Pflege vs. Kfz (#163) und Teil 2/2 Hebamme (#165), 🎭 Omas 50 € mitgewaschen – Bundesbank ersetzt (#154), 🎭 Geschenke-Wert (Waldfogel, #156), 🎭 Gehaltsplus 2025 vs. Inflation (#157), 🎭 Weihnachtsbaum-Alter (#158), 🎭 Weihnachtsmann pro Sekunde (#160), 🎭 Weiße Weihnachten (#164), 🎭 Mythos Schoko-Weihnachtsmann wird Osterhase (#166), 🎭 Rentiere mit Geweih sind Weibchen (#167); dazu eingeplant: #136, #138, #140, #139, #137, #134
 - 🔥 Dotchi Wrapped: Dein Jahr 2026 in Zahlen (#138), 💼 Rate das Gehalt: Bäcker/in (#135), 🤔 Würdest du: 1.000 € ohne Kaffee to go (#141), 🔍 Mythos: mehr Gehalt = weniger netto? (#146), 👬 Max & Tim: früh vs. last minute (#153)
 - Woche 07.–13.12.: Weihnachtsmann mieten (#133), 🎭 Sketch Brückentage 2027 (#134), Steuererklärung 2022 bis Silvester (#136), Paket-Frist 21.12. (#137), ⏳ Geschenke nach Alter (#139), 🎯 Preis-Raten Skipass (#140), Game Awards: In-Game-Käufe (#142), 🎭 Sketch Überstunden (#143), 🎯 Preis-Raten Nobelpreis (#144), Auto-Alter (#145), Serie „Arbeiten an Weihnachten“ Teil 1/2 Gehälter (#147) und Teil 2/2 Feiertagszuschlag (#150), Brief an den Weihnachtsmann (#148), 💼 Laden vs. Lager (#149), Winterjacke pro Tragetag (#151), Bargeld im Portemonnaie (#152)
