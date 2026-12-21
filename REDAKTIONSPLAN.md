@@ -78,7 +78,7 @@ der Sonntag ist also nie leer). Feste Plätze machen den Kanal wiedererkennbar:
 
 | Tag | Uhrzeit | Format | Aufbau |
 |---|---|---|---|
-| Montag | 20:30 | 💼 **Rate das Gehalt** | `raten` als erste Szene: „Was verdient ein/e …?“ mit drei plausiblen Medianen (Entgeltatlas, Stand angeben), dann Einordnung (`vs` oder `zahl`), Kommentar-Frage „Was hattest du? A, B oder C?“ |
+| Montag | 20:30 | 💼 **Rate das Gehalt** | **seit 21.12.2026 zuerst eine `bild`-Szene mit Figur** (z. B. jemand im Beruf, der fragt oder angibt), `raten` erst als 2. Szene – Grund: über KW 50–51 wurde `raten` als erste Szene auf Instagram zu 57–64 % weggewischt (Bäcker 62,5 %, Nobelpreis 60,6 %, Skitag 57 %, Pilot 64,2 %), `bild` zuerst nur zu 42 % (n = 29). Dann `raten`: „Was verdient ein/e …?“ mit drei plausiblen Medianen (Entgeltatlas, Stand angeben), dann Einordnung (`vs` oder `zahl`), Kommentar-Frage „Was hattest du? A, B oder C?“ |
 | Mittwoch | 20:30 | 🤔 **Würdest du …?** | Geld-Dilemma wie „10.000 € – aber 1 Jahr ohne Handy?“ (#131): Hook mit Dotchi, 2–3 Rechen-Szenen mit überraschender Wendung, Urteil, „Schreib JA oder NEIN“ |
 | Freitag | 17:30 | 🔍 **Dotchi checkt: Mythos oder wahr?** | ein verbreiteter Geld- oder Alltags-Mythos, Urteil mit Stempel „MYTHOS“ oder „STIMMT“, Quelle im Fuß |
 | Sonntag | 20:30 | 👬 **Max & Tim** – jede Woche eine neue Folge | 5–7 Szenen, davon mindestens 3 `bild` (Figuren wie in #23 und #132), eine Rechnung, Urteil, „Team Max oder Team Tim? A oder B“, Schluss: „Neue Folge nächsten Sonntag 👀“ |
@@ -119,6 +119,23 @@ Rate das Gehalt = Gehalt und Preis-Raten, Max & Tim = Sketch, Mythos = Wow.
 („So lange arbeitest du dafür“). Gleiche Themen nie zwei Tage hintereinander.
 
 ## 📊 Erkenntnisse aus den Zahlen (bei jeder Auswertung oben ergänzen)
+
+- **Stand 21.12.2026** (KW 51, 14.–20.12.: 21 TikToks, 21 Reels, 18 davon mit Figur im ersten Bild): **Wegwisch-Ziel klar
+  erreicht, die anderen beiden nicht** – Instagram-Wegwisch-Median **42 %** (Ziel < 55 % ✅; KW 50 50,5 %, 4 Wochen davor 65,8 %),
+  18 von 21 Reels unter 55 %, Ø Zuschauzeit 8,7 s; TikTok-Median **713 Aufrufe** (KW 50 662, davor 283,5), Spitze 834 (Ziel 1.000 ❌ –
+  aber KW 50 hat es nachträglich geschafft: Max & Tim #153 1.288, Bargeld #152 1.281, Winterjacke #151 1.077); 0 Videos mit
+  ≥ 5 Kommentaren (Ziel 3 ❌), TikTok gesamt nur 11 Kommentare, 1 Share, 177 Likes.
+  - Gewinner: Weihnachts-Verhör Opa/Pflege (#163, 834, 19 Likes) und Tante/Hebamme (#165, 817), Kino Avengers/Dune (#161, 813;
+    Instagram 533 Aufrufe), Weiße Weihnachten (#164, 790), Rentiere (#167, 785, 32,9 %), Paket-Abgabetag (#137, 30,4 %);
+    auf Instagram Max & Tim Heiligabend (#168, 1.211 Aufrufe) und Brückentage 2027 (#134, 1.155). Verlierer: Würdest du Lieferdienst
+    (#159, 233), Dotchi Wrapped (#138, 234 und 68,6 % – einzige `titel`-Tafel), Skitag-Raten (#140, 236 und 57 %),
+    Rate das Gehalt Pilot (#155, 64,2 %).
+  - Hinweise (kleine Zahlen, kein Beleg): Alle 6 TikToks von Di 12:30 bis Do 12:30 blieben bei 230–300, egal welches Format –
+    eher ein Konto-Tief als der Inhalt. Über 2 Wochen: `bild` zuerst 42 % weggewischt (n = 29), `titel` 54 %, `raten` 61,5 % (n = 4,
+    alle über 55 %). Videos brauchen bis zu einer Woche bis 1.000 Aufrufe. Kommentare kamen nur bei „Schreib deinen Betrag“ (KW 50).
+  - Folgerung: **mehr** Familien-/Weihnachts-Sketche mit Figur im ersten Bild („Opa sagt …“, „Tante fragt …“) und Mythos-Checks
+    zu Tagesanlässen; **weniger** `raten`/`titel` als erste Szene (auch #172, #178 nächste Woche) und JA/NEIN-Fragen – jede Woche
+    mindestens 5 Videos mit „Schreib deinen Betrag / deine Zahl“ als Kommentar-Frage.
 
 - **Stand 14.12.2026** (KW 50, 07.–13.12.: 15 TikToks, 15 Reels – Mo/Di lief nichts, erste Woche mit Stimmen und
   Phase 3): **bisher beste Woche, erstes Ziel erreicht** – Instagram-Wegwisch-Median **50,5 %** (Ziel < 55 % ✅; KW 49
