@@ -17,21 +17,20 @@ beide Kanäle stehen in `TRENDS.md`.
 ## Offen
 
 **🔥 Trend & Wow – zuerst umsetzen (Zeitpunkt beachten):**
-- Silvester: Feuerwerk – wie viel Euro pro Sekunde Leuchten? (posten 28.–31.12.)
-- „Was ändert sich 2027 bei deinem Geld?“ – Mindestlohn 14,60 € u. a., nur mit Quellen, keine Politik (posten 28.12.–03.01.)
 - Fitnessstudio-Abo im Januar: Preis pro Besuch, wenn du ab Februar nicht mehr hingehst (posten 04.–10.01.)
 - Dry January: Was spart ein Monat ohne Alkohol? (posten 04.–10.01.)
 
 **💼 Gehalt (jede Woche mehrere, siehe REDAKTIONSPLAN):**
-- Montags „Rate das Gehalt“ (Phase 2, siehe REDAKTIONSPLAN): jede Woche ein Beruf, z. B. Fluglotse/-lotsin (Bäcker/in ✅ #135, Pilot/in ✅ #155, Hebamme ✅ #165, Apotheker/in ✅ #171; Fluglotse am 18.12. zurückgestellt: Entgeltatlas weist nur „über 8.050 €“ aus – gleiche Pointe wie Pilot #155) – Median brutto Vollzeit aus dem Entgeltatlas
+- Montags „Rate das Gehalt“ (Phase 2, siehe REDAKTIONSPLAN): jede Woche ein Beruf, z. B. Fluglotse/-lotsin (Bäcker/in ✅ #135, Pilot/in ✅ #155, Hebamme ✅ #165, Apotheker/in ✅ #171, Schornsteinfeger/in ✅ #192; Fluglotse am 18.12. zurückgestellt: Entgeltatlas weist nur „über 8.050 €“ aus – gleiche Pointe wie Pilot #155) – Median brutto Vollzeit aus dem Entgeltatlas
 - Max & Tim (So 10.01.): Gehalt verhandeln im neuen Jahr
 
 **Weitere:**
-- Sonntags „Max & Tim“ (Phase 2), eine neue Folge pro Woche: 03.01. Vorsätze: das Fitnessstudio-Abo
-- Freitags „Dotchi checkt: Mythos oder wahr?“ (Phase 2): „Läden müssen Bargeld annehmen?“ (Kleingeld/50 Münzen ✅ #162; Scheine-Pflicht rechtlich offen, EU-Verordnung in Arbeit – noch warten) – nur mit Quellen (Verbraucherzentrale, Stiftung Warentest, Gesetz)
+- Sonntags „Max & Tim“ (Phase 2), eine neue Folge pro Woche (03.01. Fitnessstudio-Vertrag ✅ #210; 10.01. siehe Gehalt)
+- Freitags „Dotchi checkt: Mythos oder wahr?“ (Phase 2): „Läden müssen Bargeld annehmen?“ (Kleingeld/50 Münzen ✅ #162, Vorsätze ✅ #203; Scheine-Pflicht rechtlich offen, EU-Verordnung in Arbeit – noch warten) – nur mit Quellen (Verbraucherzentrale, Stiftung Warentest, Gesetz)
 
 ## Umgesetzt
 
+- Woche 28.12.–03.01.: 🔥 Feuerwerk: Euro pro Sekunde Leuchten (#201), 🔥 Serie „Neu ab 1. Januar“ Teil 1/2 Mindestlohn 14,60 € in Vollzeit (#204) und Teil 2/2 Briefporto 1,15 € (#207), 💼 Rate das Gehalt: Schornsteinfeger/in (#192), 🤔 Würdest du: 1.000 € ohne Social Media (#198), 🔍 Mythos: Vorsätze hält keiner durch (#203), 👬 Max & Tim: Fitnessstudio 2 Jahre vs. monatlich kündbar (#210), 🎯 Preis-Raten Feuerwerk-Umsatz (#193), 🎯 Preis-Raten Darts-WM-Preisgeld (#208), ⏳ Jahre geschlafen nach Alter (#202), 💼 Notfallsanitäterin in der Silvesternacht (#195), 💼 Städte-Gehalt: Erlangen vor München (#197), 🎭 Omas Kalender von 2021 passt 2027 (#190), 🎭 Glücksklee ist Sauerklee (#191), 🎭 Bleigießen seit 2018 verboten (#194), 🎭 Sektsteuer von 1902 (#196), 🎭 Neujahr in Kiritimati schon um 11 Uhr (#199), 🎭 Dinner for One in England unbekannt (#200), 🎭 Pfandflaschen nach der Party / Pfandschlupf (#205), 🎭 10.000 Schritte stammen aus der Werbung (#206), 🎭 52-Wochen-Spar-Challenge 1.378 € (#209)
 - Woche 21.–27.12.: 💼 Rate das Gehalt: Apotheker/in (#171), 🤔 Würdest du: 5.000 € ohne Streaming (#177), 🔍 Mythos: Handy über Nacht laden (#182), 👬 Max & Tim: Silvester Party vs. Raclette (#189), ⚠️ Gutscheine von 2023 verfallen – Schublade (#188), 🎯 Preis-Raten Weihnachtsgeschäft 129,2 Mrd. (#172), 🎯 Preis-Raten Spielzeug pro Kind (#178), ⏳ Tage am Handy nach Alter (#184), 💼 Gehalt Ost vs. West (#174), 💼 Feiertag bezahlt / 26.12. Samstag (#183), 💼 Mechatroniker-Familien-Support (#186), 🎭 Wintersonnenwende: spätester Sonnenaufgang (#169), 🎭 Stau-Höhepunkt 23.12. (#170), 🎭 Chef-Geschenk bar vs. Gutschein (#173), 🎭 Heiligabend ist Werktag (#175), 🎭 Schulferien vs. Urlaub (#176), 🎭 Christkind vs. Weihnachtsmann (#179), 🎭 Omas Socken – ungeliebte Geschenke (#180), 🎭 Geschenkpapier aufheben (#181), 🎭 Aschenbrödel 20× (#185), 🎭 Spenden im Dezember (#187)
 - Woche 14.–20.12.: 🔥 Kino-Doppel Avengers/Dune vs. Streaming (#161), 💼 Rate das Gehalt: Pilot/in (#155), 🤔 Würdest du: 2.000 € ohne Lieferdienst (#159), 🔍 Mythos: 50 Münzen (#162), 👬 Max & Tim: Gans vs. Kartoffelsalat (#168), Serie „Weihnachts-Verhör“ Teil 1/2 Pflege vs. Kfz (#163) und Teil 2/2 Hebamme (#165), 🎭 Omas 50 € mitgewaschen – Bundesbank ersetzt (#154), 🎭 Geschenke-Wert (Waldfogel, #156), 🎭 Gehaltsplus 2025 vs. Inflation (#157), 🎭 Weihnachtsbaum-Alter (#158), 🎭 Weihnachtsmann pro Sekunde (#160), 🎭 Weiße Weihnachten (#164), 🎭 Mythos Schoko-Weihnachtsmann wird Osterhase (#166), 🎭 Rentiere mit Geweih sind Weibchen (#167); dazu eingeplant: #136, #138, #140, #139, #137, #134
 - 🔥 Dotchi Wrapped: Dein Jahr 2026 in Zahlen (#138), 💼 Rate das Gehalt: Bäcker/in (#135), 🤔 Würdest du: 1.000 € ohne Kaffee to go (#141), 🔍 Mythos: mehr Gehalt = weniger netto? (#146), 👬 Max & Tim: früh vs. last minute (#153)

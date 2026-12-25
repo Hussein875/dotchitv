@@ -21609,5 +21609,3098 @@
       }
     ],
     "kommentar": "Dotchi ist Team Tim 🧀 Wer feiert trotzdem lieber auf der Party? Schreib A 👇"
+  },
+  {
+    "id": 190,
+    "titel": "Oma hängt den Kalender von 2021 auf – und er stimmt",
+    "thema": "alltag",
+    "konzept": "story-kalender-2027-identisch-mit-2021-nur-14-kalender",
+    "caption": "Oma hängt für 2027 einfach ihren alten Kalender wieder auf 📅 Spinnt sie – oder hat sie recht? Welches Jahr hängt bei dir noch? 👇",
+    "hashtags": [
+      "#kalender",
+      "#2027"
+    ],
+    "fuss": "Nachgerechnet: 2021 und 2027 starten am Freitag, kein Schaltjahr · Ostern 4.4.2021 / 28.3.2027 · erfundene Personen",
+    "figuren": {
+      "oma": {
+        "haut": "#F2C9A0",
+        "haare": "#D8D8D8",
+        "frisur": "locken",
+        "shirt": "#B388FF",
+        "hose": "#3B4252",
+        "brille": true,
+        "stimme": "laura"
+      },
+      "luis": {
+        "haut": "#E8B88A",
+        "haare": "#5A3A22",
+        "frisur": "kurz",
+        "shirt": "#FF9F43",
+        "hose": "#3B4252",
+        "stimme": "lenny"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "Omas *neuer* Kalender 📅",
+        "sprecher": "luis",
+        "sprich": "Oma! Der Kalender ist von 2021!",
+        "figuren": [
+          {
+            "wer": "oma",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "📅"
+          },
+          {
+            "wer": "luis",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "spiegeln": true,
+            "sagt": "Der ist von *2021*! 😳"
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "",
+        "sprecher": "oma",
+        "sprich": "[laughs] Na und? Der passt wieder.",
+        "figuren": [
+          {
+            "wer": "oma",
+            "x": 0.5,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "📅",
+            "sagt": "Der *passt* wieder 😌"
+          }
+        ]
+      },
+      {
+        "typ": "titel",
+        "sprich": "Stimmt: 2027 startet wie 2021 an einem Freitag.",
+        "zeilen": [
+          [
+            "*2021* und *2027*",
+            92
+          ],
+          [
+            "starten am *Freitag*",
+            80
+          ],
+          [
+            "und haben 365 Tage 📅",
+            68
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Es gibt überhaupt nur 14 verschiedene Kalender.",
+        "oben": "Mehr gibt es nicht:",
+        "wert": 14,
+        "farbe": "gold",
+        "unten": [
+          "7 Wochentage × Schaltjahr ja/nein"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8,
+        "einheit": "Kalender",
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "Nur *Ostern* stimmt nicht 🐣",
+        "sprecher": "luis",
+        "sprich": "[sighs] Nur Ostern suchst du dann eine Woche zu spät.",
+        "figuren": [
+          {
+            "wer": "luis",
+            "x": 0.3,
+            "stimmung": "freut",
+            "sagt": "Und *Ostern*? 🐣"
+          },
+          {
+            "wer": "oma",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "spiegeln": true,
+            "blase": "🐣"
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Oma hat recht. Kalender behalten.",
+        "links": {
+          "emoji": "🛒",
+          "name": "Neu kaufen"
+        },
+        "rechts": {
+          "emoji": "📅",
+          "name": "Alter von 2021"
+        },
+        "gewinner": "rechts",
+        "stempel": "PASST",
+        "spruch": "Nächstes Mal: *2038* 📅"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Welches Jahr hängt bei dir noch? Schreib es!",
+        "zeilen": [
+          "Welches Jahr hängt bei *dir*? 📅",
+          "Schreib das *Jahr* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi hängt 2021 wieder auf 📅 Bei wem hängt noch ein alter Kalender? Schreib das Jahr 👇"
+  },
+  {
+    "id": 191,
+    "titel": "Glücksklee aus dem Supermarkt? Das ist gar kein Klee",
+    "thema": "alltag",
+    "konzept": "story-gluecksklee-topf-sauerklee-vierblaettrig-wahrscheinlichkeit",
+    "caption": "Glücksklee im Topf für Silvester gekauft? 🍀 Die Kassiererin hat schlechte Nachrichten. Wie viele echte vierblättrige hast du schon gefunden? 👇",
+    "hashtags": [
+      "#glücksklee",
+      "#silvester"
+    ],
+    "fuss": "Topf = Sauerklee (Oxalis, Uni Bonn) · echter Klee: ca. 1 von 5.000 vierblättrig (Erhebung 2017) · erfundene Personen",
+    "quellen": [
+      "https://www.uni-bonn.de/de/universitaet/presse-kommunikation/presseservice/archiv-pressemitteilungen/2008/kaeufliches-gluck",
+      "https://www.zobodat.at/pdf/Jahrb-Bochumer-Bot-Ver_5_0232-0235.pdf",
+      "https://en.wikipedia.org/wiki/Four-leaf_clover"
+    ],
+    "figuren": {
+      "jonas": {
+        "haut": "#E8B88A",
+        "haare": "#3B2A1E",
+        "frisur": "kurz",
+        "shirt": "#2EC27E",
+        "hose": "#3B4252",
+        "stimme": "lars"
+      },
+      "kassiererin": {
+        "haut": "#C68B59",
+        "haare": "#2B2B2B",
+        "frisur": "zopf",
+        "shirt": "#FF6B6B",
+        "hose": "#3B4252",
+        "stimme": "ela"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "neutral",
+        "text": "An der *Kasse* 🛒",
+        "sprecher": "jonas",
+        "sprich": "[excited] Glücksklee! Damit wird 2027 mein Jahr!",
+        "figuren": [
+          {
+            "wer": "jonas",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🍀",
+            "sagt": "*Mein* Jahr! 🍀"
+          },
+          {
+            "wer": "kassiererin",
+            "x": 0.72,
+            "stimmung": "normal",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "neutral",
+        "text": "",
+        "sprecher": "kassiererin",
+        "sprich": "[whispers] Das ist gar kein Klee.",
+        "figuren": [
+          {
+            "wer": "kassiererin",
+            "x": 0.5,
+            "stimmung": "freut",
+            "sagt": "Das ist kein *Klee* 🤫"
+          }
+        ]
+      },
+      {
+        "typ": "titel",
+        "sprich": "Im Topf wächst Sauerklee. Der hat immer vier Blätter.",
+        "zeilen": [
+          [
+            "Im Topf: *Sauerklee*",
+            84
+          ],
+          [
+            "immer 4 Blätter 🍀",
+            80
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Beim echten Klee hat nur eins von 5000 vier Blätter.",
+        "oben": "Echter Klee: nur 1 von",
+        "wert": 5000,
+        "farbe": "gruen",
+        "unten": [
+          "hat vier Blätter"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8,
+        "einheit": "",
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "bild",
+        "ort": "neutral",
+        "text": "",
+        "sprecher": "jonas",
+        "sprich": "[sighs] Also hab ich mir Glück gekauft, das keins ist?",
+        "figuren": [
+          {
+            "wer": "jonas",
+            "x": 0.3,
+            "stimmung": "traurig",
+            "pose": "haelt",
+            "haelt": "🍀",
+            "sagt": "Gekauftes *Glück*? 😩"
+          },
+          {
+            "wer": "kassiererin",
+            "x": 0.72,
+            "stimmung": "freut",
+            "spiegeln": true,
+            "blase": "😅"
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Echtes Glück musst du suchen.",
+        "links": {
+          "emoji": "🪴",
+          "name": "Topf"
+        },
+        "rechts": {
+          "emoji": "🌱",
+          "name": "Wiese"
+        },
+        "gewinner": "rechts",
+        "stempel": "ECHTES GLÜCK",
+        "spruch": "Topf: *4 Blätter* sind normal 🍀"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Wie viele echte hast du schon gefunden? Schreib die Zahl!",
+        "zeilen": [
+          "Wie viele hast *du* gefunden? 🍀",
+          "Schreib die *Zahl* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi hat noch keins gefunden – Münzen bücken sich schlecht 🪙 Und du? Schreib deine Zahl 👇"
+  },
+  {
+    "id": 192,
+    "titel": "Er bringt Glück – aber was verdient ein Schornsteinfeger? Rate mit!",
+    "thema": "geld",
+    "konzept": "rate-das-gehalt-schornsteinfeger-median-vs-alle-berufe",
+    "caption": "Rate das Gehalt 💼 Zu Silvester ist er der Glücksbringer – aber was verdient ein Schornsteinfeger oder eine Schornsteinfegerin im Monat (Median, brutto, Vollzeit)? A, B oder C? Quelle: Entgeltatlas der Bundesagentur für Arbeit 👇",
+    "hashtags": [
+      "#gehalt",
+      "#schornsteinfeger"
+    ],
+    "fuss": "Entgeltatlas der BA (via profiling-institut.de, 12/2026) · alle Berufe 2025: 4.217 € · erfundene Personen",
+    "quellen": [
+      "https://www.profiling-institut.de/ausbildungsberufe/schornsteinfeger/",
+      "https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen"
+    ],
+    "fuss_ab": 6,
+    "figuren": {
+      "schorni": {
+        "haut": "#F2C9A0",
+        "haare": "#2B2B2B",
+        "frisur": "kurz",
+        "shirt": "#2B2B2B",
+        "hose": "#1E1E1E",
+        "stimme": "christian"
+      },
+      "frau": {
+        "haut": "#E8B88A",
+        "haare": "#9A6B3F",
+        "frisur": "locken",
+        "shirt": "#FF9F43",
+        "hose": "#3B4252",
+        "stimme": "anna"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "strasse",
+        "text": "Rate das Gehalt 💼",
+        "sprecher": "schorni",
+        "sprich": "Ich bringe Glück. Rate mal, was ich verdiene!",
+        "figuren": [
+          {
+            "wer": "schorni",
+            "x": 0.5,
+            "stimmung": "freut",
+            "pose": "winkt",
+            "sagt": "Rate *mal*! 🍀"
+          }
+        ]
+      },
+      {
+        "typ": "raten",
+        "sprich": "Was verdient ein Schornsteinfeger? Du hast drei Sekunden.",
+        "frage": "Was verdient ein *Schornsteinfeger* im Monat?",
+        "emoji": "🧹",
+        "optionen": [
+          "4.200 €",
+          "3.200 €",
+          "5.200 €"
+        ],
+        "richtig": "A",
+        "stempel": "RICHTIG"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Knapp 4200 Euro brutto. Das ist der Median.",
+        "oben": "Median brutto, Vollzeit",
+        "wert": 4186,
+        "farbe": "gold",
+        "unten": [
+          "im Monat · Entgeltatlas"
+        ],
+        "unten_ab": 1.3,
+        "min": 3.0,
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "vs",
+        "sprich": "Nur 31 Euro unter der Mitte aller Jobs.",
+        "kopf": "Median brutto im Monat",
+        "balken": true,
+        "links": {
+          "emoji": "🧹",
+          "name": "Schornsteinfeger/in",
+          "farbe": "gold",
+          "wert": 4186
+        },
+        "rechts": {
+          "emoji": "💼",
+          "name": "alle Berufe",
+          "farbe": "blau",
+          "wert": 4217
+        }
+      },
+      {
+        "typ": "bild",
+        "ort": "strasse",
+        "text": "Einmal *anfassen* 🍀",
+        "sprecher": "schorni",
+        "sprich": "[sighs] Und jeder will einmal meinen Knopf anfassen.",
+        "figuren": [
+          {
+            "wer": "frau",
+            "x": 0.28,
+            "stimmung": "freut",
+            "sagt": "Darf ich mal? 🍀"
+          },
+          {
+            "wer": "schorni",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "spiegeln": true,
+            "sagt": "Schon *wieder*?!",
+            "sagt_ab": 1.4
+          }
+        ]
+      },
+      {
+        "typ": "liste",
+        "sprich": "Was hattest du? Schreib A, B oder C!",
+        "zeilen": [
+          "Was hattest *du*? 🧹",
+          "Schreib *A*, *B* oder *C* 👇",
+          "Welcher Job als *Nächstes*?"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi hätte C getippt – Glück wird wohl nicht extra bezahlt 🍀 Wer hatte A? Schreib A 👇"
+  },
+  {
+    "id": 193,
+    "titel": "Ab heute gibt es Raketen: Wie viel verballert Deutschland? Rate mit!",
+    "thema": "geld",
+    "konzept": "preis-raten-feuerwerk-umsatz-silvester-pro-kopf",
+    "caption": "Heute startet der Feuerwerk-Verkauf 🎆 Wie viel Geld hat Deutschland letztes Silvester dafür ausgegeben? A, B oder C – rate mit! Quelle: Verband der pyrotechnischen Industrie 👇",
+    "hashtags": [
+      "#silvester",
+      "#feuerwerk"
+    ],
+    "fuss": "VPI: Umsatz 2025/26 rund 192 Mio. € · 83,5 Mio. Einwohner · Verkauf 29.–31.12. · erfundene Personen",
+    "quellen": [
+      "https://finanzen.presseportal.de/st/Pyrotechnik",
+      "https://www.verbandsbuero.de/pyrotechnik-branche-boomt-umsatzrekord-zu-silvester/",
+      "https://www.inside-digital.de/news/nur-drei-tage-im-jahr-ab-dann-gibt-es-raketen-bei-aldi-co"
+    ],
+    "fuss_ab": 6,
+    "figuren": {
+      "nachbar": {
+        "haut": "#F2C9A0",
+        "haare": "#8A8D93",
+        "frisur": "seite",
+        "shirt": "#3D5A80",
+        "hose": "#3B4252",
+        "stimme": "lars"
+      },
+      "ida": {
+        "haut": "#E8B88A",
+        "haare": "#7A4A2A",
+        "frisur": "zopf",
+        "shirt": "#FF6B6B",
+        "hose": "#3B4252",
+        "stimme": "anna"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "strasse",
+        "text": "Verkaufsstart: *heute* 🎆",
+        "sprecher": "nachbar",
+        "sprich": "[excited] Endlich! Ab heute gibt's Raketen!",
+        "figuren": [
+          {
+            "wer": "nachbar",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🚀",
+            "sagt": "*Endlich* Raketen! 🚀"
+          },
+          {
+            "wer": "ida",
+            "x": 0.72,
+            "stimmung": "normal",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "raten",
+        "sprich": "Wie viel gab Deutschland letztes Silvester aus? Du hast drei Sekunden.",
+        "frage": "Feuerwerk-Umsatz *letztes Silvester*?",
+        "emoji": "🎆",
+        "optionen": [
+          "48 Mio. €",
+          "96 Mio. €",
+          "192 Mio. €"
+        ],
+        "richtig": "C",
+        "stempel": "RICHTIG"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "192 Millionen Euro. In nur drei Verkaufstagen.",
+        "oben": "Silvester 2025/26",
+        "wert": 192,
+        "farbe": "gold",
+        "unten": [
+          "in drei Verkaufstagen"
+        ],
+        "unten_ab": 1.3,
+        "min": 3.0,
+        "einheit": "Mio. €",
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Pro Kopf sind das aber nur zwei Euro dreißig.",
+        "oben": "Pro Kopf",
+        "wert": 2.3,
+        "farbe": "gruen",
+        "unten": [
+          "192 Mio. € ÷ 83,5 Mio. Menschen"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8,
+        "dezimalen": 2
+      },
+      {
+        "typ": "bild",
+        "ort": "strasse",
+        "text": "",
+        "sprecher": "ida",
+        "sprich": "[sarcastic] Dann zahlt unser Nachbar wohl für die ganze Straße.",
+        "figuren": [
+          {
+            "wer": "ida",
+            "x": 0.3,
+            "stimmung": "freut",
+            "sagt": "Für die ganze *Straße*? 😏"
+          },
+          {
+            "wer": "nachbar",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "pose": "haelt",
+            "haelt": "🧨",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "liste",
+        "sprich": "Wie viel gibst du aus? Schreib den Betrag!",
+        "zeilen": [
+          "Wie viel gibst *du* aus? 🎆",
+          "Schreib den *Betrag* 👇",
+          "0 € zählt auch 😌"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi gibt 0 € aus und schaut beim Nachbarn zu 🎆 Und du? Schreib deinen Betrag 👇"
+  },
+  {
+    "id": 194,
+    "titel": "Papa holt das Bleigießen vom Dachboden – das ist seit 2018 verboten",
+    "thema": "alltag",
+    "konzept": "story-bleigiessen-verbot-2018-grenzwert-wachsgiessen",
+    "caption": "Papa hat das alte Bleigieß-Set gefunden 🥄 Nur: Verkauft werden darf so etwas seit Jahren nicht mehr. Warum? Schick das jemandem, der noch eins im Keller hat 👇",
+    "hashtags": [
+      "#silvester",
+      "#bleigießen"
+    ],
+    "fuss": "EU-Grenzwert seit 4/2018: max. 0,3 % Blei · alte Sets über 70 % (Stiftung Warentest, PAYBACK) · erfundene Personen",
+    "quellen": [
+      "https://www.test.de/Bleigiessen-Besser-bleifrei-ins-Neue-Jahr-4484000-0/",
+      "https://www.payback.de/ratgeber/besser-leben/bleigiessen",
+      "https://www.oekotest.de/freizeit-technik/Wachsgiessen-statt-Bleigiessen-So-gehts_600757_1.html"
+    ],
+    "figuren": {
+      "papa": {
+        "haut": "#F2C9A0",
+        "haare": "#5A3A22",
+        "frisur": "seite",
+        "shirt": "#3D5A80",
+        "hose": "#3B4252",
+        "brille": true,
+        "stimme": "christian"
+      },
+      "mila": {
+        "haut": "#F2C9A0",
+        "haare": "#E6C068",
+        "frisur": "zopf",
+        "shirt": "#FF9F43",
+        "hose": "#3B4252",
+        "stimme": "ela"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "Fund vom *Dachboden* 📦",
+        "sprecher": "papa",
+        "sprich": "[excited] Bleigießen! Wie früher bei Oma!",
+        "figuren": [
+          {
+            "wer": "papa",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🥄",
+            "sagt": "Wie *früher*! 🥄"
+          },
+          {
+            "wer": "mila",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "",
+        "sprecher": "mila",
+        "sprich": "Papa. Das ist seit 2018 verboten.",
+        "figuren": [
+          {
+            "wer": "mila",
+            "x": 0.5,
+            "stimmung": "normal",
+            "sagt": "Seit *2018* verboten ✋"
+          }
+        ]
+      },
+      {
+        "typ": "vs",
+        "sprich": "Erlaubt: null Komma drei Prozent Blei. Alte Sets: über 70.",
+        "kopf": "Blei-Anteil",
+        "balken": true,
+        "links": {
+          "emoji": "✅",
+          "name": "erlaubt",
+          "farbe": "gruen",
+          "wert": 0.3,
+          "einheit": "%",
+          "dezimalen": 1
+        },
+        "rechts": {
+          "emoji": "🥄",
+          "name": "altes Set",
+          "farbe": "rot",
+          "wert": 70,
+          "einheit": "%",
+          "unter": "und mehr"
+        }
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Das ist mehr als das 230-Fache.",
+        "oben": "Über dem Grenzwert",
+        "wert": 233,
+        "farbe": "rot",
+        "unten": [
+          "70 % ÷ 0,3 %"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8,
+        "einheit": "×",
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "Dann eben *Wachs* 🕯",
+        "sprecher": "mila",
+        "sprich": "[laughs] Und das? Ein Klumpen. Wie jedes Jahr.",
+        "figuren": [
+          {
+            "wer": "papa",
+            "x": 0.3,
+            "stimmung": "staunt",
+            "pose": "haelt",
+            "haelt": "🕯",
+            "sagt": "Was *ist* das?"
+          },
+          {
+            "wer": "mila",
+            "x": 0.72,
+            "stimmung": "freut",
+            "spiegeln": true,
+            "sagt": "Ein *Klumpen* 😂",
+            "sagt_ab": 1.6
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Wachs. Blei gehört zum Schadstoffhof.",
+        "links": {
+          "emoji": "🥄",
+          "name": "Blei"
+        },
+        "rechts": {
+          "emoji": "🕯",
+          "name": "Wachs"
+        },
+        "gewinner": "rechts",
+        "stempel": "BESSERE WAHL",
+        "spruch": "Altes Set: *Schadstoffhof* ♻"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Habt ihr früher Blei gegossen? JA oder NEIN!",
+        "zeilen": [
+          "Früher *Blei* gegossen? 🥄",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi ist aus Gold, nicht aus Blei 😌 Wer hat früher noch Blei gegossen? Schreib JA 👇"
+  },
+  {
+    "id": 195,
+    "titel": "Alle feiern, sie fährt Rettungswagen: Was verdient eine Notfallsanitäterin?",
+    "thema": "geld",
+    "konzept": "story-gehalt-notfallsanitaeter-silvester-nachtschicht-vs-median",
+    "caption": "Silvester, alle stoßen an – und Aylin hat Nachtschicht im Rettungswagen 🚑 Was verdient man als Notfallsanitäterin? Arbeitest du an Silvester? 👇",
+    "hashtags": [
+      "#gehalt",
+      "#rettungsdienst"
+    ],
+    "fuss": "Entgeltatlas der BA (via profiling-institut.de, 12/2026): Median brutto Vollzeit · alle Berufe: 4.217 € · erfundene Personen",
+    "quellen": [
+      "https://www.profiling-institut.de/ausbildungsberufe/notfallsanitaeter/",
+      "https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen"
+    ],
+    "figuren": {
+      "ben": {
+        "haut": "#F2C9A0",
+        "haare": "#E6C068",
+        "frisur": "kurz",
+        "shirt": "#B388FF",
+        "hose": "#3B4252",
+        "stimme": "lenny"
+      },
+      "aylin": {
+        "haut": "#C68B59",
+        "haare": "#2B2B2B",
+        "frisur": "zopf",
+        "shirt": "#FF6B6B",
+        "hose": "#3B4252",
+        "stimme": "laura"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "Silvester-*Einladung* 🥂",
+        "sprecher": "ben",
+        "sprich": "Komm schon! Bleib bis Mitternacht!",
+        "figuren": [
+          {
+            "wer": "ben",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🥂",
+            "sagt": "Bleib bis *zwölf*! 🥂"
+          },
+          {
+            "wer": "aylin",
+            "x": 0.72,
+            "stimmung": "normal",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "",
+        "sprecher": "aylin",
+        "sprich": "Geht nicht. Ich fahr heute Nacht Rettungswagen.",
+        "figuren": [
+          {
+            "wer": "aylin",
+            "x": 0.5,
+            "stimmung": "normal",
+            "sagt": "*Nachtschicht* 🚑"
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Im Median verdient sie gut 4400 Euro brutto.",
+        "oben": "Median brutto, Vollzeit",
+        "wert": 4447,
+        "farbe": "rot",
+        "unten": [
+          "Notfallsanitäter/in · im Monat"
+        ],
+        "unten_ab": 1.3,
+        "min": 3.0
+      },
+      {
+        "typ": "vs",
+        "sprich": "230 Euro mehr als die Mitte aller Jobs.",
+        "kopf": "Median brutto im Monat",
+        "balken": true,
+        "links": {
+          "emoji": "🚑",
+          "name": "Notfallsanitäter/in",
+          "farbe": "rot",
+          "wert": 4447
+        },
+        "rechts": {
+          "emoji": "💼",
+          "name": "alle Berufe",
+          "farbe": "blau",
+          "wert": 4217
+        }
+      },
+      {
+        "typ": "bild",
+        "ort": "strasse",
+        "text": "*0:00 Uhr* 🎆",
+        "sprecher": "aylin",
+        "sprich": "[sighs] Um zwölf stoß ich auch an. Mit Kaffee.",
+        "figuren": [
+          {
+            "wer": "aylin",
+            "x": 0.5,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "☕",
+            "sagt": "Prost *Neujahr* ☕"
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Jeden Cent verdient. Danke fürs Fahren.",
+        "links": {
+          "emoji": "🚑",
+          "name": "Sanitäterin"
+        },
+        "rechts": {
+          "emoji": "💼",
+          "name": "alle Berufe"
+        },
+        "gewinner": "links",
+        "stempel": "VERDIENT MEHR",
+        "spruch": "+*230 €* über der Mitte 🚑"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Arbeitest du an Silvester? Schreib JA oder NEIN!",
+        "zeilen": [
+          "Arbeitest *du* an Silvester? 🎆",
+          "Schreib *JA* oder *NEIN* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi hebt die Tasse auf alle, die Silvester arbeiten ☕ Musst du auch ran? Schreib JA 👇"
+  },
+  {
+    "id": 196,
+    "titel": "In deinem Sekt steckt eine Steuer von 1902 – für die Flotte des Kaisers",
+    "thema": "geld",
+    "konzept": "story-sektsteuer-1902-kaiserliche-flotte-betrag-pro-flasche",
+    "caption": "Sekt für Silvester schon gekauft? 🍾 In jeder Flasche steckt eine Abgabe, die über 120 Jahre alt ist – und ihr Zweck ist längst untergegangen. Sekt oder Saft um Mitternacht? 👇",
+    "hashtags": [
+      "#silvester",
+      "#sekt"
+    ],
+    "fuss": "Schaumweinsteuer 136 €/hl = 1,02 € je 0,75-l-Flasche (ab 6 % vol.) · seit 1902 · 2027 unverändert · erfundene Person",
+    "quellen": [
+      "https://taxfix.de/ratgeber/allgemein/sektsteuer/",
+      "https://www.steuerzahler.de/aktuelles/detail/schaumwein-und-zwischenerzeugnissteuer/",
+      "https://www.ebnerstolz.de/de/unser-angebot/leistungen/steuerberatung/zollrecht-energiesteuer-aussenwirtschaft/aendeurngen-alkohol-und-alkopopsteuer-2027-117976.html"
+    ],
+    "figuren": {
+      "nora": {
+        "haut": "#F2C9A0",
+        "haare": "#9A6B3F",
+        "frisur": "locken",
+        "shirt": "#B388FF",
+        "hose": "#3B4252",
+        "stimme": "anna"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "Einkauf für *Silvester* 🍾",
+        "sprecher": "dotchi",
+        "sprich": "[whispers] Psst. Du zahlst gerade für ein Schiff.",
+        "figuren": [
+          {
+            "wer": "dotchi",
+            "x": 0.3,
+            "stimmung": "zwinkert",
+            "sagt": "Du zahlst ein *Schiff* 🚢"
+          },
+          {
+            "wer": "nora",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "pose": "haelt",
+            "haelt": "🍾",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "In jeder Flasche Sekt steckt gut ein Euro Sektsteuer.",
+        "oben": "Sektsteuer pro Flasche",
+        "wert": 1.02,
+        "farbe": "gold",
+        "unten": [
+          "0,75 Liter · ab 6 % vol."
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8,
+        "dezimalen": 2
+      },
+      {
+        "typ": "titel",
+        "sprich": "Eingeführt 1902. Für die Kriegsflotte des Kaisers.",
+        "zeilen": [
+          [
+            "Eingeführt *1902*",
+            92
+          ],
+          [
+            "für die Flotte",
+            76
+          ],
+          [
+            "des Kaisers 🚢",
+            84
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Das ist 124 Jahre her.",
+        "oben": "Die Steuer gibt es seit",
+        "wert": 124,
+        "farbe": "blau",
+        "unten": [
+          "1902 bis 2026"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8,
+        "einheit": "Jahren",
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "",
+        "sprecher": "nora",
+        "sprich": "[laughs] Die Flotte ist weg. Die Steuer nicht.",
+        "figuren": [
+          {
+            "wer": "nora",
+            "x": 0.5,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🍾",
+            "sagt": "Flotte weg, Steuer *da* 😂"
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Die Steuer hat den Kaiser überlebt.",
+        "links": {
+          "emoji": "🚢",
+          "name": "Flotte"
+        },
+        "rechts": {
+          "emoji": "🍾",
+          "name": "Sektsteuer"
+        },
+        "gewinner": "rechts",
+        "stempel": "GIBT'S NOCH",
+        "spruch": "Seit *124 Jahren* 🍾"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Sekt oder Saft um Mitternacht? Schreib A oder B!",
+        "zeilen": [
+          "🅰️ *Sekt* oder 🅱️ *Saft*?",
+          "Schreib *A* oder *B* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi stößt mit Saft an – ganz ohne Schiff 🧃 Wer ist Team Sekt? Schreib A 👇"
+  },
+  {
+    "id": 197,
+    "titel": "„In München verdient man am meisten!“ – Falsch. Diese Stadt liegt vorn",
+    "thema": "geld",
+    "konzept": "story-gehalt-staedte-rangliste-median-2025-erlangen-vor-muenchen",
+    "caption": "Neues Jahr, neuer Job? Ben will nach München – „da verdient man am meisten“ 🏙 Stimmt nicht. Welche Stadt liegt vorn? In welcher Stadt arbeitest du? 👇",
+    "hashtags": [
+      "#gehalt",
+      "#städte"
+    ],
+    "fuss": "BA-Statistik 2025: Median brutto Vollzeit nach Arbeitsort, kreisfreie Städte · Deutschland: 4.217 € · erfundene Personen",
+    "quellen": [
+      "https://www.arbeitsagentur.de/vor-ort/schweinfurt/presse/2025-28-medianentgelt-steigt-qualifikation-pragt-entgeltdifferenzen-stadt-vor-land",
+      "https://www.arbeitsagentur.de/vor-ort/fuerth/presse/2026-24-2025-mit-deutlichem-plus-bei-den-entgelten",
+      "https://www.arbeitsagentur.de/vor-ort/ingolstadt/presse/2026-28-entgelte-in-der-region-10-steigen-ingolstadt-auf-platz-2-in-deutschland"
+    ],
+    "figuren": {
+      "ben": {
+        "haut": "#E8B88A",
+        "haare": "#3B2A1E",
+        "frisur": "kurz",
+        "shirt": "#FF9F43",
+        "hose": "#3B4252",
+        "stimme": "lars"
+      },
+      "sara": {
+        "haut": "#F2C9A0",
+        "haare": "#7A4A2A",
+        "frisur": "zopf",
+        "shirt": "#2EC27E",
+        "hose": "#3B4252",
+        "brille": true,
+        "stimme": "ela"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "WG-Küche, *Vorsätze* 📦",
+        "sprecher": "ben",
+        "sprich": "Ich zieh nach München. Da verdient man am meisten!",
+        "figuren": [
+          {
+            "wer": "ben",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "📦",
+            "sagt": "Ab nach *München*! 🥨"
+          },
+          {
+            "wer": "sara",
+            "x": 0.72,
+            "stimmung": "normal",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "",
+        "sprecher": "sara",
+        "sprich": "[laughs] Falsch. München ist nur Platz vier.",
+        "figuren": [
+          {
+            "wer": "sara",
+            "x": 0.5,
+            "stimmung": "freut",
+            "sagt": "Nur *Platz 4* 😏"
+          }
+        ]
+      },
+      {
+        "typ": "reihen",
+        "sprich": "Davor: Wolfsburg, Ingolstadt. Und ganz vorn: Erlangen.",
+        "kopf": "Median brutto im Monat, 2025",
+        "reihen": [
+          {
+            "name": "1. Erlangen",
+            "wert": 6083
+          },
+          {
+            "name": "2. Ingolstadt",
+            "wert": 5937
+          },
+          {
+            "name": "3. Wolfsburg",
+            "wert": 5775
+          },
+          {
+            "name": "4. München",
+            "wert": 5600
+          }
+        ],
+        "umgekehrt": true,
+        "hervor": 1,
+        "farbe": "blau",
+        "unten": "Wo arbeitest *du*? 👀"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Erlangen: fast 1900 Euro über dem Bundesschnitt.",
+        "oben": "Erlangen vs. Deutschland",
+        "wert": 1866,
+        "farbe": "gruen",
+        "unten": [
+          "6.083 € − 4.217 € · im Monat"
+        ],
+        "unten_ab": 1.3,
+        "min": 3.0,
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "",
+        "sprecher": "ben",
+        "sprich": "[sighs] Erlangen? Wo ist das denn?",
+        "figuren": [
+          {
+            "wer": "ben",
+            "x": 0.3,
+            "stimmung": "staunt",
+            "pose": "haelt",
+            "haelt": "📦",
+            "sagt": "Wo *ist* das? 🗺"
+          },
+          {
+            "wer": "sara",
+            "x": 0.72,
+            "stimmung": "freut",
+            "spiegeln": true,
+            "sagt": "Bei Nürnberg 😂",
+            "sagt_ab": 1.4
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Erlangen. Kleine Stadt, großes Gehalt.",
+        "links": {
+          "emoji": "🥨",
+          "name": "München"
+        },
+        "rechts": {
+          "emoji": "🏙",
+          "name": "Erlangen"
+        },
+        "gewinner": "rechts",
+        "stempel": "VERDIENT MEHR",
+        "spruch": "+*483 €* gegenüber München"
+      },
+      {
+        "typ": "liste",
+        "sprich": "In welcher Stadt arbeitest du? Schreib sie!",
+        "zeilen": [
+          "Wo arbeitest *du*? 🏙",
+          "Schreib deine *Stadt* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi hätte auch auf München gewettet 🥨 Wer wusste, dass Erlangen vorn liegt? Schreib JA 👇"
+  },
+  {
+    "id": 198,
+    "titel": "1.000 € für ein Jahr ohne Social Media – würdest du?",
+    "thema": "geld",
+    "konzept": "dilemma-1000-euro-jahr-ohne-social-media-studie-wert",
+    "caption": "Würdest du …? 🤔 1.000 € – aber 2027 komplett ohne Social Media. Kein Scrollen, keine Reels. Deal oder zu billig? Was Leute in einer Studie dafür verlangt haben, überrascht. Schreib deinen Preis 👇",
+    "hashtags": [
+      "#würdestdu",
+      "#socialmedia"
+    ],
+    "fuss": "Gedankenspiel · Allcott u. a. (AER 2020, USA): Median 100 $ für 4 Wochen ohne Facebook · 13 × 4 Wochen = 1 Jahr",
+    "quellen": [
+      "https://www.nber.org/papers/w25514",
+      "https://siepr.stanford.edu/publications/working-paper/welfare-effects-social-media"
+    ],
+    "figuren": {
+      "du": {
+        "haut": "#E8B88A",
+        "haare": "#3B2A1E",
+        "frisur": "kurz",
+        "shirt": "#4FC3F7",
+        "hose": "#3B4252"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "Würdest du …? 🤔",
+        "sprecher": "dotchi",
+        "sprich": "[excited] 1000 Euro. Dafür ein Jahr kein Social Media?",
+        "figuren": [
+          {
+            "wer": "dotchi",
+            "x": 0.3,
+            "stimmung": "zwinkert",
+            "sagt": "*1.000 €* für dich!"
+          },
+          {
+            "wer": "du",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "pose": "haelt",
+            "haelt": "📱",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "Ein Jahr *ohne* 📵",
+        "sprich": "Kein Scrollen. Keine Reels. Auch nicht dieses hier.",
+        "figuren": [
+          {
+            "wer": "du",
+            "x": 0.5,
+            "stimmung": "traurig",
+            "pose": "haelt",
+            "haelt": "📵",
+            "blase": "😱"
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "In einer US-Studie wollten Nutzer 100 Dollar. Für nur vier Wochen.",
+        "oben": "Verlangt für 4 Wochen ohne",
+        "wert": 100,
+        "farbe": "gold",
+        "unten": [
+          "Median · Facebook-Studie, USA"
+        ],
+        "unten_ab": 1.3,
+        "min": 3.2,
+        "einheit": "$"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Aufs Jahr gerechnet: 1300 Dollar.",
+        "oben": "Hochgerechnet auf 1 Jahr",
+        "wert": 1300,
+        "farbe": "rot",
+        "unten": [
+          "13 × 100 $"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8,
+        "einheit": "$",
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Zu billig. Erst nachverhandeln!",
+        "links": {
+          "emoji": "✅",
+          "name": "JA"
+        },
+        "rechts": {
+          "emoji": "❌",
+          "name": "NEIN"
+        },
+        "gewinner": "rechts",
+        "stempel": "ZU BILLIG",
+        "spruch": "Die Studie sagt: *mehr* wert 📱"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Ab welchem Betrag wärst du dabei? Schreib deinen Preis!",
+        "zeilen": [
+          "Würdest *du*? 🤔",
+          "Schreib deinen *Preis* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi macht's erst ab 2.000 € 😏 Und ab wann bist du dabei? Schreib deinen Preis 👇"
+  },
+  {
+    "id": 199,
+    "titel": "Es ist mittags – und hier ist schon seit 11 Uhr 2027",
+    "thema": "zeit",
+    "konzept": "story-neujahr-zeitzonen-kiritimati-zuerst-26-stunden",
+    "caption": "Silvester, halb eins mittags – und Lina ruft schon „Frohes Neues!“ 🎆 Spinnt sie? Nein. Wo ist das neue Jahr schon da? Wann gehst du heute ins Bett? 👇",
+    "hashtags": [
+      "#silvester",
+      "#neujahr"
+    ],
+    "fuss": "Kiritimati: UTC+14, Neujahr 11 Uhr MEZ · zuletzt Baker-/Howlandinsel: 1.1., 13 Uhr MEZ · erfundene Personen",
+    "quellen": [
+      "https://orf.at/stories/3299636/",
+      "https://www.timeanddate.com/counters/firstnewyear.html"
+    ],
+    "figuren": {
+      "lina": {
+        "haut": "#F2C9A0",
+        "haare": "#E6C068",
+        "frisur": "locken",
+        "shirt": "#FF6B6B",
+        "hose": "#3B4252",
+        "stimme": "anna"
+      },
+      "kemal": {
+        "haut": "#C68B59",
+        "haare": "#2B2B2B",
+        "frisur": "kurz",
+        "shirt": "#3D5A80",
+        "hose": "#3B4252",
+        "stimme": "lars"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "strasse",
+        "text": "31.12., *12:30 Uhr* ☀",
+        "sprecher": "lina",
+        "sprich": "[excited] Frohes neues Jahr!",
+        "figuren": [
+          {
+            "wer": "lina",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "jubelt",
+            "sagt": "Frohes *Neues*! 🎆"
+          },
+          {
+            "wer": "kemal",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "strasse",
+        "text": "",
+        "sprecher": "kemal",
+        "sprich": "Lina. Es ist halb eins. Mittags.",
+        "figuren": [
+          {
+            "wer": "kemal",
+            "x": 0.5,
+            "stimmung": "staunt",
+            "sagt": "Es ist *Mittag*?! 🤨"
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Auf der Insel Kiritimati ist seit 11 Uhr 2027.",
+        "oben": "Kiritimati im Pazifik: 2027 seit",
+        "wert": 11,
+        "farbe": "blau",
+        "unten": [
+          "deutscher Zeit · 13 Std. vor uns"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8,
+        "einheit": "Uhr",
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Bis das letzte Fleckchen Erde dran ist, dauert es 26 Stunden.",
+        "oben": "Neujahr wandert um die Welt in",
+        "wert": 26,
+        "farbe": "gold",
+        "unten": [
+          "Ende: 1.1., 13 Uhr deutscher Zeit"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8,
+        "einheit": "Std."
+      },
+      {
+        "typ": "bild",
+        "ort": "strasse",
+        "text": "",
+        "sprecher": "lina",
+        "sprich": "[laughs] Dann feier ich einfach 26 Stunden durch.",
+        "figuren": [
+          {
+            "wer": "lina",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🥂",
+            "sagt": "*26 Stunden* Party! 🥳"
+          },
+          {
+            "wer": "kemal",
+            "x": 0.72,
+            "stimmung": "traurig",
+            "spiegeln": true,
+            "blase": "😴"
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Kiritimati gewinnt. Wir sind erst um Mitternacht dran.",
+        "links": {
+          "emoji": "🏝",
+          "name": "Kiritimati"
+        },
+        "rechts": {
+          "emoji": "🥨",
+          "name": "Deutschland"
+        },
+        "gewinner": "links",
+        "stempel": "FEIERT ZUERST",
+        "spruch": "*13 Stunden* vor uns 🏝"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Wann gehst du heute ins Bett? Schreib die Uhrzeit!",
+        "zeilen": [
+          "Wann gehst *du* ins Bett? 😴",
+          "Schreib die *Uhrzeit* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi liegt um 0:05 Uhr im Sparschwein 😴 Und du? Schreib deine Uhrzeit 👇"
+  },
+  {
+    "id": 200,
+    "titel": "Dinner for One: In England kennt das fast niemand",
+    "thema": "alltag",
+    "konzept": "story-dinner-for-one-grossbritannien-unbekannt-erste-ausstrahlung-2018",
+    "caption": "„The same procedure as every year!“ 🥂 Opa zeigt dem Besuch aus England seinen Silvester-Klassiker – und der hat noch nie davon gehört. Wie oft hast du ihn schon gesehen? 👇",
+    "hashtags": [
+      "#dinnerforone",
+      "#silvester"
+    ],
+    "fuss": "NDR-Aufzeichnung 1963 · erste landesweite TV-Ausstrahlung in GB: 31.12.2018 (Sky Arts) · erfundene Personen",
+    "quellen": [
+      "https://www.chortle.co.uk/news/2018/12/10/41888/after_55_years,_dinner_for_one_gets_its_first_british_tv_broadcast",
+      "https://www.digitalfernsehen.de/news/inhalte/fernsehen/briten-kennen-dinner-for-one-nicht-373175/",
+      "https://www.inside-digital.de/ratgeber/dinner-for-one-tv-sendetermine-stream"
+    ],
+    "figuren": {
+      "opa": {
+        "haut": "#F2C9A0",
+        "haare": "#D8D8D8",
+        "frisur": "seite",
+        "shirt": "#8D6E63",
+        "hose": "#3B4252",
+        "brille": true,
+        "stimme": "christian"
+      },
+      "tom": {
+        "haut": "#F2C9A0",
+        "haare": "#C0562B",
+        "frisur": "kurz",
+        "shirt": "#4FC3F7",
+        "hose": "#3B4252",
+        "stimme": "lenny"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "Silvester bei *Opa* 📺",
+        "sprecher": "opa",
+        "sprich": "[excited] The same procedure as every year!",
+        "figuren": [
+          {
+            "wer": "opa",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "jubelt",
+            "sagt": "Same *procedure*! 🥂"
+          },
+          {
+            "wer": "tom",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "Tom, Besuch aus *England*",
+        "sprecher": "tom",
+        "sprich": "Sorry. Nie gehört. Was ist das?",
+        "figuren": [
+          {
+            "wer": "tom",
+            "x": 0.5,
+            "stimmung": "staunt",
+            "sagt": "Nie *gehört* 🤷"
+          }
+        ]
+      },
+      {
+        "typ": "titel",
+        "sprich": "Der Sketch ist englisch. Gedreht wurde er aber in Hamburg.",
+        "zeilen": [
+          [
+            "Englischer Sketch,",
+            80
+          ],
+          [
+            "gedreht *1963*",
+            92
+          ],
+          [
+            "in Hamburg 🎬",
+            80
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Im britischen Fernsehen lief er erst 55 Jahre später.",
+        "oben": "In Großbritannien erst nach",
+        "wert": 55,
+        "farbe": "blau",
+        "unten": [
+          "landesweit im TV: Silvester 2018"
+        ],
+        "unten_ab": 1.3,
+        "min": 3.0,
+        "einheit": "Jahren",
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "",
+        "sprecher": "tom",
+        "sprich": "[laughs] Und das schaut ihr wirklich jedes Jahr?",
+        "figuren": [
+          {
+            "wer": "tom",
+            "x": 0.3,
+            "stimmung": "freut",
+            "sagt": "*Jedes* Jahr?! 😂"
+          },
+          {
+            "wer": "opa",
+            "x": 0.72,
+            "stimmung": "freut",
+            "spiegeln": true,
+            "sagt": "Jedes. Jahr.",
+            "sagt_ab": 1.5
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Deutscher Kult. Auf Englisch.",
+        "links": {
+          "emoji": "💂",
+          "name": "England"
+        },
+        "rechts": {
+          "emoji": "📺",
+          "name": "Deutschland"
+        },
+        "gewinner": "rechts",
+        "stempel": "KULT",
+        "spruch": "Heute *19:40 Uhr* im NDR 📺"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Wie oft hast du es schon gesehen? Schreib die Zahl!",
+        "zeilen": [
+          "Wie oft hast *du* es gesehen? 🥂",
+          "Schreib die *Zahl* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi kann jeden Satz mitsprechen 🥂 Wie oft hast du es schon gesehen? Schreib die Zahl 👇"
+  },
+  {
+    "id": 201,
+    "titel": "Feuerwerk: Was kostet eine Sekunde Leuchten?",
+    "thema": "geld",
+    "konzept": "story-feuerwerk-batterie-euro-pro-sekunde-vs-wunderkerze",
+    "caption": "50 € für die große Batterie 🎆 Holger ist sicher: „Das wird der Hammer!“ Aber wie lange leuchtet sie – und was kostet eine Sekunde? Wie viel verballerst du heute? 👇",
+    "hashtags": [
+      "#silvester",
+      "#feuerwerk"
+    ],
+    "fuss": "Beispielrechnung · Batterie 50 €, brennt 40 s · 10 Wunderkerzen 1 €, je 45 s · erfundene Personen",
+    "quellen": [
+      "https://finanzen.presseportal.de/st/Pyrotechnik"
+    ],
+    "figuren": {
+      "holger": {
+        "haut": "#F2C9A0",
+        "haare": "#5A3A22",
+        "frisur": "kurz",
+        "shirt": "#FF6B6B",
+        "hose": "#3B4252",
+        "stimme": "lars"
+      },
+      "jule": {
+        "haut": "#E8B88A",
+        "haare": "#2B2B2B",
+        "frisur": "zopf",
+        "shirt": "#B388FF",
+        "hose": "#3B4252",
+        "stimme": "laura"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "*23:59 Uhr* 🎆",
+        "sprecher": "holger",
+        "sprich": "[excited] 50 Euro! Die Batterie wird der Hammer!",
+        "figuren": [
+          {
+            "wer": "holger",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🧨",
+            "sagt": "*50 €*! Der Hammer! 🧨"
+          },
+          {
+            "wer": "jule",
+            "x": 0.72,
+            "stimmung": "normal",
+            "pose": "haelt",
+            "haelt": "✨",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Nach 40 Sekunden ist alles vorbei.",
+        "oben": "Die Batterie brennt",
+        "wert": 40,
+        "farbe": "blau",
+        "unten": [
+          "dann ist Ruhe"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8,
+        "einheit": "Sek."
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Das sind ein Euro fünfundzwanzig. Pro Sekunde.",
+        "oben": "Preis pro Sekunde",
+        "wert": 1.25,
+        "farbe": "rot",
+        "unten": [
+          "50 € ÷ 40 Sekunden"
+        ],
+        "unten_ab": 1.3,
+        "min": 3.0,
+        "dezimalen": 2,
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Auf die Stunde gerechnet: 4500 Euro.",
+        "oben": "Hochgerechnet pro Stunde",
+        "wert": 4500,
+        "farbe": "rot",
+        "unten": [
+          "1,25 € × 3.600 Sekunden"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8
+      },
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "*0:01 Uhr*",
+        "sprecher": "jule",
+        "sprich": "[laughs] Schon vorbei? Meine Wunderkerze brennt noch.",
+        "figuren": [
+          {
+            "wer": "holger",
+            "x": 0.3,
+            "stimmung": "traurig",
+            "sagt": "*Vorbei*?! 😩"
+          },
+          {
+            "wer": "jule",
+            "x": 0.72,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "✨",
+            "spiegeln": true,
+            "sagt": "Meine brennt 😏",
+            "sagt_ab": 1.5
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Wunderkerze. Zehn Cent, 45 Sekunden.",
+        "links": {
+          "emoji": "🧨",
+          "name": "Batterie"
+        },
+        "rechts": {
+          "emoji": "✨",
+          "name": "Wunderkerze"
+        },
+        "gewinner": "rechts",
+        "stempel": "GÜNSTIGER",
+        "spruch": "*10 Cent* für 45 Sekunden ✨"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Wie viel verballerst du heute? Schreib den Betrag!",
+        "zeilen": [
+          "Wie viel verballerst *du*? 🎆",
+          "Schreib den *Betrag* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi ist Team Wunderkerze ✨ Wie viel jagst du heute in die Luft? Schreib den Betrag 👇"
+  },
+  {
+    "id": 202,
+    "titel": "Neujahr, du liegst noch im Bett? So viele Jahre hast du schon verschlafen",
+    "thema": "zeit",
+    "konzept": "nach-alter-schlaf-jahre-des-lebens-zeitverwendung",
+    "caption": "Neujahr, Mittag – und du liegst noch im Bett? 😴 Rechne mal mit, wie viele Jahre deines Lebens du schon geschlafen hast. Schreib dein Alter 👇",
+    "hashtags": [
+      "#neujahr",
+      "#schlaf"
+    ],
+    "fuss": "Destatis, Zeitverwendungserhebung 2022: Ø 8 Std. 37 Min. Schlaf pro Tag (ab 10 J.) · aufs ganze Leben gerechnet",
+    "quellen": [
+      "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2024/PD24_25_p002.html"
+    ],
+    "figuren": {
+      "du": {
+        "haut": "#E8B88A",
+        "haare": "#3B2A1E",
+        "frisur": "kurz",
+        "shirt": "#4FC3F7",
+        "hose": "#3B4252"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "Neujahr, *12:30 Uhr* 😴",
+        "sprecher": "dotchi",
+        "sprich": "[whispers] Neujahr, halb eins. Und du liegst noch im Bett?",
+        "figuren": [
+          {
+            "wer": "dotchi",
+            "x": 0.3,
+            "stimmung": "zwinkert",
+            "sagt": "Noch im *Bett*? 😏"
+          },
+          {
+            "wer": "du",
+            "x": 0.72,
+            "stimmung": "traurig",
+            "spiegeln": true,
+            "blase": "😴"
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Wir schlafen im Schnitt gut achteinhalb Stunden am Tag.",
+        "oben": "Schlaf pro Tag, Ø",
+        "wert": 8.6,
+        "farbe": "blau",
+        "unten": [
+          "8 Std. 37 Min. · Destatis"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8,
+        "einheit": "Std.",
+        "dezimalen": 1
+      },
+      {
+        "typ": "reihen",
+        "sprich": "Mit 18 sind das sechseinhalb Jahre. Mit 30 fast elf.",
+        "kopf": "So viele Jahre hast du geschlafen",
+        "einheit": "Jahre",
+        "reihen": [
+          {
+            "name": "mit 18",
+            "wert": 6.5,
+            "dezimalen": 1
+          },
+          {
+            "name": "mit 25",
+            "wert": 9.0,
+            "dezimalen": 1
+          },
+          {
+            "name": "mit 30",
+            "wert": 10.8,
+            "dezimalen": 1
+          },
+          {
+            "name": "mit 40",
+            "wert": 14.4,
+            "dezimalen": 1
+          },
+          {
+            "name": "mit 50",
+            "wert": 18.0,
+            "dezimalen": 1
+          }
+        ],
+        "farbe": "lila",
+        "unten": "Wie alt bist *du*? 👀"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Mehr als ein Drittel deines Lebens.",
+        "oben": "Anteil am Leben",
+        "wert": 36,
+        "farbe": "lila",
+        "unten": [
+          "verschläfst du"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8,
+        "einheit": "%",
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Liegen bleiben. Heute ist Neujahr.",
+        "links": {
+          "emoji": "⏰",
+          "name": "Aufstehen"
+        },
+        "rechts": {
+          "emoji": "🛌",
+          "name": "Liegen bleiben"
+        },
+        "gewinner": "rechts",
+        "stempel": "VERDIENT",
+        "spruch": "Heute zählt es *doppelt* 😴"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Wie alt bist du? Schreib dein Alter!",
+        "zeilen": [
+          "Wie alt bist *du*? 😴",
+          "Schreib dein *Alter* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi schläft im Sparschwein – 24 Stunden am Tag 🐷 Schreib dein Alter, Dotchi rechnet nach 👇"
+  },
+  {
+    "id": 203,
+    "titel": "Dotchi checkt: Hält sowieso niemand seine Vorsätze durch?",
+    "thema": "alltag",
+    "konzept": "mythos-neujahrsvorsaetze-scheitern-studie-55-prozent-formulierung",
+    "caption": "Dotchi checkt 🔍 „Vorsätze? Hält doch eh keiner durch!“ – Mythos oder wahr? Eine Studie mit über 1.000 Leuten hat ein Jahr lang nachgefragt. Wie viele Vorsätze hast du? 👇",
+    "hashtags": [
+      "#mythos",
+      "#vorsätze"
+    ],
+    "fuss": "Oscarsson u. a., PLOS ONE 2020 (Schweden, 1.066 Teilnehmende): nach 1 Jahr 55 % erfolgreich · 58,9 % vs. 47,1 %",
+    "quellen": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288",
+      "https://www.su.se/english/news/articles/2022-02-07-how-to-succeed-in-keeping-your-new-years-resolution"
+    ],
+    "figuren": {
+      "malte": {
+        "haut": "#F2C9A0",
+        "haare": "#5A3A22",
+        "frisur": "seite",
+        "shirt": "#3D5A80",
+        "hose": "#3B4252",
+        "stimme": "lenny"
+      },
+      "hanna": {
+        "haut": "#E8B88A",
+        "haare": "#7A4A2A",
+        "frisur": "locken",
+        "shirt": "#2EC27E",
+        "hose": "#3B4252",
+        "stimme": "ela"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "Mythos oder wahr? 🔍",
+        "sprecher": "malte",
+        "sprich": "Vorsätze? Hält doch eh keiner durch!",
+        "figuren": [
+          {
+            "wer": "malte",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🍕",
+            "sagt": "Hält *keiner* durch! 🙄"
+          },
+          {
+            "wer": "hanna",
+            "x": 0.72,
+            "stimmung": "normal",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "In einer Studie hielten 55 Prozent ein ganzes Jahr durch.",
+        "oben": "Nach einem Jahr noch dabei",
+        "wert": 55,
+        "farbe": "gruen",
+        "unten": [
+          "Studie mit 1.066 Menschen"
+        ],
+        "unten_ab": 1.3,
+        "min": 3.0,
+        "einheit": "%",
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "vs",
+        "sprich": "Wer sich Neues vornahm, schaffte es öfter als mit Verzicht.",
+        "kopf": "Erfolgreich nach 1 Jahr",
+        "balken": true,
+        "links": {
+          "emoji": "🌱",
+          "name": "„Ich fange an“",
+          "farbe": "gruen",
+          "wert": 59,
+          "einheit": "%"
+        },
+        "rechts": {
+          "emoji": "✋",
+          "name": "„Ich höre auf“",
+          "farbe": "rot",
+          "wert": 47,
+          "einheit": "%"
+        }
+      },
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "",
+        "sprecher": "hanna",
+        "sprich": "[laughs] Also nicht weniger Pizza. Sondern mehr Salat. Zur Pizza.",
+        "figuren": [
+          {
+            "wer": "hanna",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🥗",
+            "sagt": "Mehr *Salat*! 🥗"
+          },
+          {
+            "wer": "malte",
+            "x": 0.72,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🍕",
+            "spiegeln": true,
+            "sagt": "Zur Pizza 😌",
+            "sagt_ab": 1.6
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Mythos. Mehr als jeder Zweite schafft es.",
+        "links": {
+          "emoji": "🙄",
+          "name": "Hält keiner"
+        },
+        "rechts": {
+          "emoji": "💪",
+          "name": "Jeder Zweite"
+        },
+        "gewinner": "rechts",
+        "stempel": "MYTHOS",
+        "spruch": "Tipp: *anfangen* statt aufhören 🌱",
+        "kopf": "Hält niemand durch?"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Wie viele Vorsätze hast du? Schreib die Zahl!",
+        "zeilen": [
+          "Wie viele Vorsätze hast *du*? 💪",
+          "Schreib die *Zahl* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi hat genau einen Vorsatz: mehr glänzen ✨ Und du? Schreib deine Zahl 👇"
+  },
+  {
+    "id": 204,
+    "titel": "Neu ab 1. Januar Teil 1/2: Mindestlohn 14,60 € – was ist das im Monat?",
+    "thema": "geld",
+    "konzept": "serie-neu-2027-mindestlohn-vollzeit-monat-anteil-am-median",
+    "caption": "Teil 1/2 – Neu ab heute 🎆 Der Mindestlohn steigt auf 14,60 €. Was macht das in Vollzeit im Monat – und wie weit ist es bis zur Mitte aller Gehälter? Dein Stundenlohn? 👇",
+    "hashtags": [
+      "#mindestlohn",
+      "#gehalt"
+    ],
+    "fuss": "Mindestlohn ab 1.1.2027: 14,60 € · 40-Std.-Woche = 2.531 € brutto · Median Vollzeit 2025: 4.217 € (BA) · erfundene Personen",
+    "quellen": [
+      "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-2391010",
+      "https://www.arbeitsagentur.de/presse/2026-27-entgelte-der-vollzeitbeschaeftigten-sind-im-jahr-2025-deutlich-gestiegen"
+    ],
+    "figuren": {
+      "chefin": {
+        "haut": "#F2C9A0",
+        "haare": "#2B2B2B",
+        "frisur": "zopf",
+        "shirt": "#3D5A80",
+        "hose": "#3B4252",
+        "brille": true,
+        "stimme": "laura"
+      },
+      "emil": {
+        "haut": "#E8B88A",
+        "haare": "#E6C068",
+        "frisur": "kurz",
+        "shirt": "#FF9F43",
+        "hose": "#3B4252",
+        "stimme": "lenny"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "Neu ab heute *1/2* 🎆",
+        "sprecher": "chefin",
+        "sprich": "Frohes Neues! Ab heute kriegst du 14 Euro 60.",
+        "figuren": [
+          {
+            "wer": "chefin",
+            "x": 0.3,
+            "stimmung": "freut",
+            "sagt": "Ab heute *14,60 €* 🎉"
+          },
+          {
+            "wer": "emil",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "pose": "haelt",
+            "haelt": "☕",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "vs",
+        "sprich": "Der Mindestlohn steigt um 70 Cent pro Stunde.",
+        "kopf": "Mindestlohn pro Stunde",
+        "balken": true,
+        "links": {
+          "emoji": "🔙",
+          "name": "2026",
+          "farbe": "grau",
+          "wert": 13.9,
+          "dezimalen": 2
+        },
+        "rechts": {
+          "emoji": "🎆",
+          "name": "2027",
+          "farbe": "gruen",
+          "wert": 14.6,
+          "dezimalen": 2
+        }
+      },
+      {
+        "typ": "zahl",
+        "sprich": "In Vollzeit: gut 2500 Euro brutto im Monat.",
+        "oben": "Vollzeit mit Mindestlohn",
+        "wert": 2531,
+        "farbe": "gruen",
+        "unten": [
+          "40 Std. pro Woche · brutto"
+        ],
+        "unten_ab": 1.3,
+        "min": 3.0
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Das sind 60 Prozent vom mittleren Gehalt.",
+        "oben": "Anteil an der Mitte (4.217 €)",
+        "wert": 60,
+        "farbe": "blau",
+        "unten": [
+          "Median aller Vollzeitjobs"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8,
+        "einheit": "%",
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "",
+        "sprecher": "chefin",
+        "sprich": "[laughs] Trinkgeld? Das ist dein Job.",
+        "figuren": [
+          {
+            "wer": "emil",
+            "x": 0.3,
+            "stimmung": "freut",
+            "sagt": "Und *Trinkgeld*? 😏"
+          },
+          {
+            "wer": "chefin",
+            "x": 0.72,
+            "stimmung": "freut",
+            "spiegeln": true,
+            "sagt": "Dein Charme 😂",
+            "sagt_ab": 1.5
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Mehr Lohn für dieselbe Stunde.",
+        "links": {
+          "emoji": "🔙",
+          "name": "2026"
+        },
+        "rechts": {
+          "emoji": "🎆",
+          "name": "2027"
+        },
+        "gewinner": "rechts",
+        "stempel": "VERDIENT MEHR",
+        "spruch": "+*70 Cent* pro Stunde"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Teil 2 morgen: Das wird teurer. Dein Stundenlohn?",
+        "zeilen": [
+          "Teil 2 *morgen*: Das wird teurer 📮",
+          "Dein *Stundenlohn*? 👇",
+          "Folgen, sonst verpasst du's 👀"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi arbeitet für 0 € – Münzen sind schon Geld 🪙 Was ist dein Stundenlohn? Schreib ihn 👇"
+  },
+  {
+    "id": 205,
+    "titel": "60 Pfandflaschen nach der Party: Wer kriegt das Geld, wenn keiner sie wegbringt?",
+    "thema": "geld",
+    "konzept": "story-pfandschlupf-einwegpfand-nicht-eingeloest-wg-party",
+    "caption": "Die WG nach Silvester: 60 Pfandflaschen und keiner will los ♻ Was passiert eigentlich mit dem Pfand, das nie eingelöst wird? Wie viele Flaschen stehen bei dir? 👇",
+    "hashtags": [
+      "#pfand",
+      "#wg"
+    ],
+    "fuss": "60 × 0,25 € · nicht eingelöstes Pfand: ca. 180 Mio. € (NABU-Schätzung für 2015) · erfundene Personen",
+    "quellen": [
+      "https://www.nabu.de/positionen-und-themen/kreislaufwirtschaft/verpackungen/mehrweg-und-getraenkeverpackungen/das-geschaeft-mit-dem-einwegpfand",
+      "https://www.vzhh.de/themen/umwelt-nachhaltigkeit/muell-verpackungen/dosen-probleme-dem-einwegpfand",
+      "https://de.euronews.com/2026/06/17/pfandschlupf-pfandsystem-jubilaeum-recycling-verbraucher"
+    ],
+    "figuren": {
+      "finn": {
+        "haut": "#F2C9A0",
+        "haare": "#C0562B",
+        "frisur": "kurz",
+        "shirt": "#2EC27E",
+        "hose": "#3B4252",
+        "stimme": "lenny"
+      },
+      "deniz": {
+        "haut": "#C68B59",
+        "haare": "#2B2B2B",
+        "frisur": "seite",
+        "shirt": "#FF9F43",
+        "hose": "#3B4252",
+        "stimme": "christian"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "WG, *2. Januar* ♻",
+        "sprecher": "finn",
+        "sprich": "[sighs] 60 Flaschen. Wer bringt die weg?",
+        "figuren": [
+          {
+            "wer": "finn",
+            "x": 0.3,
+            "stimmung": "traurig",
+            "pose": "haelt",
+            "haelt": "🍾",
+            "sagt": "*60* Flaschen 😩"
+          },
+          {
+            "wer": "deniz",
+            "x": 0.72,
+            "stimmung": "normal",
+            "spiegeln": true,
+            "sagt": "Ich nicht.",
+            "sagt_ab": 1.6
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Das sind 15 Euro Pfand.",
+        "oben": "60 Flaschen × 0,25 €",
+        "wert": 15,
+        "farbe": "gruen",
+        "unten": [
+          "Einwegpfand"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8
+      },
+      {
+        "typ": "titel",
+        "sprich": "Pfand, das keiner einlöst, behalten Abfüller und Handel.",
+        "zeilen": [
+          [
+            "Nie eingelöst?",
+            88
+          ],
+          [
+            "Das Geld bleibt",
+            76
+          ],
+          [
+            "bei *Abfüller & Handel*",
+            76
+          ]
+        ],
+        "dotchi": "genervt"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Geschätzt 180 Millionen Euro im Jahr.",
+        "oben": "Pfand, das keiner abholt",
+        "wert": 180,
+        "farbe": "rot",
+        "unten": [
+          "pro Jahr · NABU-Schätzung"
+        ],
+        "unten_ab": 1.3,
+        "min": 3.0,
+        "einheit": "Mio. €",
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "bild",
+        "ort": "kueche",
+        "text": "",
+        "sprecher": "deniz",
+        "sprich": "[excited] Moment. Dann sind die 15 Euro meine!",
+        "figuren": [
+          {
+            "wer": "deniz",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "jubelt",
+            "sagt": "Die 15 € sind *meine*! 🏃"
+          },
+          {
+            "wer": "finn",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Wegbringen. Sonst ist es verschenkt.",
+        "links": {
+          "emoji": "🗑",
+          "name": "Stehen lassen"
+        },
+        "rechts": {
+          "emoji": "♻",
+          "name": "Wegbringen"
+        },
+        "gewinner": "rechts",
+        "stempel": "BESSERE WAHL",
+        "spruch": "*15 €* für zehn Minuten ♻"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Wie viele Pfandflaschen stehen bei dir? Schreib die Zahl!",
+        "zeilen": [
+          "Wie viele stehen bei *dir*? ♻",
+          "Schreib die *Zahl* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi bringt jede Flasche weg – 25 Cent sind Familie 🪙 Wie viele stehen bei dir? Schreib die Zahl 👇"
+  },
+  {
+    "id": 206,
+    "titel": "10.000 Schritte am Tag? Die Zahl stammt aus einer Werbung",
+    "thema": "alltag",
+    "konzept": "story-10000-schritte-ursprung-werbung-schrittzaehler-japan",
+    "caption": "Vorsatz 2027: jeden Tag 10.000 Schritte 👟 Aber wer hat sich diese Zahl eigentlich ausgedacht? Die Antwort ist kein Arzt. Wie viele Schritte hast du heute? 👇",
+    "hashtags": [
+      "#schritte",
+      "#vorsätze"
+    ],
+    "fuss": "„Manpo-kei“ = 10.000-Schritte-Zähler, Japan 1965 · damals keine Studien (I-Min Lee, Harvard) · erfundene Personen",
+    "quellen": [
+      "https://www.popsci.com/health/10000-steps-debunk-science/",
+      "https://theconversation.com/do-we-really-need-10-000-steps-a-day-285161"
+    ],
+    "figuren": {
+      "lotta": {
+        "haut": "#F2C9A0",
+        "haare": "#E6C068",
+        "frisur": "zopf",
+        "shirt": "#FF6B6B",
+        "hose": "#3B4252",
+        "stimme": "anna"
+      },
+      "paul": {
+        "haut": "#E8B88A",
+        "haare": "#3B2A1E",
+        "frisur": "kurz",
+        "shirt": "#3D5A80",
+        "hose": "#3B4252",
+        "brille": true,
+        "stimme": "christian"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "Vorsatz, *Tag 2* 👟",
+        "sprecher": "lotta",
+        "sprich": "[excited] Noch 800 Schritte bis 10000!",
+        "figuren": [
+          {
+            "wer": "lotta",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "jubelt",
+            "sagt": "Noch *800*! 👟"
+          },
+          {
+            "wer": "paul",
+            "x": 0.72,
+            "stimmung": "normal",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "",
+        "sprecher": "paul",
+        "sprich": "Weißt du, woher die Zahl kommt?",
+        "figuren": [
+          {
+            "wer": "paul",
+            "x": 0.5,
+            "stimmung": "freut",
+            "sagt": "Rate, *wer* 😏"
+          }
+        ]
+      },
+      {
+        "typ": "titel",
+        "sprich": "Aus Japan. Werbung für einen Schrittzähler.",
+        "zeilen": [
+          [
+            "*Manpo-kei* 👟",
+            96
+          ],
+          [
+            "= „10.000-Schritte-",
+            72
+          ],
+          [
+            "Zähler“",
+            72
+          ]
+        ],
+        "dotchi": "denkt"
+      },
+      {
+        "typ": "titel",
+        "sprich": "Das war 1965. Studien gab es damals keine.",
+        "zeilen": [
+          [
+            "Werbung von *1965*",
+            92
+          ],
+          [
+            "Studien dazu: *keine*",
+            76
+          ]
+        ],
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "",
+        "sprecher": "lotta",
+        "sprich": "[sighs] Ich laufe im Kreis. Für eine Werbung?",
+        "figuren": [
+          {
+            "wer": "lotta",
+            "x": 0.3,
+            "stimmung": "staunt",
+            "sagt": "Für eine *Werbung*?! 😳"
+          },
+          {
+            "wer": "paul",
+            "x": 0.72,
+            "stimmung": "freut",
+            "spiegeln": true,
+            "blase": "😂"
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Geh einfach los. Jeder Schritt zählt.",
+        "links": {
+          "emoji": "🔟",
+          "name": "10.000 Pflicht"
+        },
+        "rechts": {
+          "emoji": "👟",
+          "name": "Einfach gehen"
+        },
+        "gewinner": "rechts",
+        "stempel": "BESSERE WAHL",
+        "spruch": "Die *10.000* ist Werbung 👟"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Wie viele Schritte hast du heute? Schreib die Zahl!",
+        "zeilen": [
+          "Wie viele Schritte hast *du*? 👟",
+          "Schreib die *Zahl* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi rollt – null Schritte am Tag 🪙 Wer schlägt das? Schreib deine Schritte von heute 👇"
+  },
+  {
+    "id": 207,
+    "titel": "Neu ab 1. Januar Teil 2/2: Der Brief kostet zum ersten Mal über 1 €",
+    "thema": "geld",
+    "konzept": "serie-neu-2027-briefporto-1-15-euro-erstmals-ueber-1-euro",
+    "caption": "Teil 2/2 – Neu seit gestern 📮 Oma schreibt Dankeskarten, aber ihre Briefmarken reichen nicht mehr. Was kostet ein Brief jetzt – und was macht sie mit den alten Marken? 👇",
+    "hashtags": [
+      "#porto",
+      "#briefmarke"
+    ],
+    "fuss": "Bundesnetzagentur 18.12.2026 (vorläufig genehmigt): Standardbrief 1,15 € statt 0,95 € · 2013: 0,58 € · erfundene Personen",
+    "quellen": [
+      "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_Porto.html",
+      "https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-briefporto-und-produkte-zum-ersten-januar-2027-an.html"
+    ],
+    "figuren": {
+      "oma": {
+        "haut": "#F2C9A0",
+        "haare": "#D8D8D8",
+        "frisur": "locken",
+        "shirt": "#2EC27E",
+        "hose": "#3B4252",
+        "brille": true,
+        "stimme": "laura"
+      },
+      "nele": {
+        "haut": "#F2C9A0",
+        "haare": "#9A6B3F",
+        "frisur": "zopf",
+        "shirt": "#FF6B6B",
+        "hose": "#3B4252",
+        "stimme": "ela"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "Neu ab 2027 *2/2* 📮",
+        "sprecher": "nele",
+        "sprich": "Oma, stopp! Die Marken reichen nicht mehr.",
+        "figuren": [
+          {
+            "wer": "nele",
+            "x": 0.3,
+            "stimmung": "staunt",
+            "sagt": "Oma, *stopp*! ✋"
+          },
+          {
+            "wer": "oma",
+            "x": 0.72,
+            "stimmung": "normal",
+            "pose": "haelt",
+            "haelt": "✉",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "vs",
+        "sprich": "Der Standardbrief kostet jetzt ein Euro fünfzehn.",
+        "kopf": "Standardbrief",
+        "balken": true,
+        "links": {
+          "emoji": "🔙",
+          "name": "2026",
+          "farbe": "grau",
+          "wert": 0.95,
+          "dezimalen": 2
+        },
+        "rechts": {
+          "emoji": "📮",
+          "name": "2027",
+          "farbe": "rot",
+          "wert": 1.15,
+          "dezimalen": 2
+        }
+      },
+      {
+        "typ": "zahl",
+        "sprich": "21 Prozent mehr. Erstmals über einem Euro.",
+        "oben": "Aufschlag",
+        "wert": 21,
+        "farbe": "rot",
+        "unten": [
+          "erstmals über 1 €"
+        ],
+        "unten_ab": 1.3,
+        "min": 3.0,
+        "einheit": "%",
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "2013 waren es noch 58 Cent.",
+        "oben": "Derselbe Brief 2013",
+        "wert": 0.58,
+        "farbe": "blau",
+        "unten": [
+          "heute fast das Doppelte"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8,
+        "dezimalen": 2
+      },
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "",
+        "sprecher": "oma",
+        "sprich": "[laughs] Dann kleb ich eben zwei drauf.",
+        "figuren": [
+          {
+            "wer": "oma",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "✉",
+            "sagt": "Dann eben *zwei*! 😌"
+          },
+          {
+            "wer": "nele",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "spiegeln": true,
+            "sagt": "20 Cent! ✋",
+            "sagt_ab": 1.6
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Alte Marken behalten. 20 Cent dazu.",
+        "links": {
+          "emoji": "🗑",
+          "name": "Wegwerfen"
+        },
+        "rechts": {
+          "emoji": "✉",
+          "name": "Aufbrauchen"
+        },
+        "gewinner": "rechts",
+        "stempel": "BESSERE WAHL",
+        "spruch": "Alte Marken + *20 Cent* ✉"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Dein letzter Brief? Schreib das Jahr!",
+        "zeilen": [
+          "Dein letzter *Brief*? ✉",
+          "Schreib das *Jahr* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi passt leider in keinen Briefschlitz 📮 Wann war dein letzter Brief? Schreib das Jahr 👇"
+  },
+  {
+    "id": 208,
+    "titel": "Heute ist Darts-Finale: Was bekommt der Weltmeister? Rate mit!",
+    "thema": "geld",
+    "konzept": "preis-raten-darts-wm-2027-preisgeld-sieger-in-jahresgehaeltern",
+    "caption": "Heute Abend steigt das Finale der Darts-WM 🎯 Wie viel Preisgeld bekommt der Weltmeister? A, B oder C – rate mit! Und wie lange müsstest du dafür arbeiten? 👇",
+    "hashtags": [
+      "#darts",
+      "#preisraten"
+    ],
+    "fuss": "PDC-WM 2026/27: 1 Mio. £ ≈ 1,19 Mio. € (Kurs: ran.de) · Median 54.066 €/Jahr (Destatis 2025) · erfundene Personen",
+    "quellen": [
+      "https://ran.joyn.de/sports/darts/darts-wm/darts-wm2027-wie-viel-preisgeld-bekommt-der-weltmeister-im-alexandra-palace-220353",
+      "https://www.skysports.com/darts/news/12040/13570429/world-darts-championship-2026-27-dates-confirmed-for-alexandra-palace-with-sunday-final-in-great-hall-for-first-time",
+      "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/04/PD26_113_621.html"
+    ],
+    "fuss_ab": 6,
+    "figuren": {
+      "ole": {
+        "haut": "#F2C9A0",
+        "haare": "#5A3A22",
+        "frisur": "kurz",
+        "shirt": "#2EC27E",
+        "hose": "#3B4252",
+        "stimme": "lars"
+      },
+      "kumpel": {
+        "haut": "#C68B59",
+        "haare": "#2B2B2B",
+        "frisur": "kurz",
+        "shirt": "#FF9F43",
+        "hose": "#3B4252",
+        "stimme": "lenny"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "Heute: *Darts-Finale* 🎯",
+        "sprecher": "ole",
+        "sprich": "[excited] Heute ist Finale! Rate, was der Sieger kriegt!",
+        "figuren": [
+          {
+            "wer": "ole",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🎯",
+            "sagt": "Rate *mal*! 🎯"
+          },
+          {
+            "wer": "kumpel",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "raten",
+        "sprich": "Was bekommt der Darts-Weltmeister? Du hast drei Sekunden.",
+        "frage": "Preisgeld für den *Darts-Weltmeister*?",
+        "emoji": "🎯",
+        "optionen": [
+          "500.000 £",
+          "1 Mio. £",
+          "2 Mio. £"
+        ],
+        "richtig": "B",
+        "stempel": "RICHTIG"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Eine Million Pfund. Mehr als eine Million Euro.",
+        "oben": "Preisgeld für den Sieger",
+        "wert": 1.19,
+        "farbe": "gold",
+        "unten": [
+          "1 Mio. £ · WM 2026/27"
+        ],
+        "unten_ab": 1.3,
+        "min": 3.2,
+        "einheit": "Mio. €",
+        "dezimalen": 2,
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Dafür arbeitest du im Schnitt 22 Jahre.",
+        "oben": "So lange arbeitest du dafür",
+        "wert": 22,
+        "farbe": "blau",
+        "unten": [
+          "bei 54.066 € brutto im Jahr"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8,
+        "einheit": "Jahre"
+      },
+      {
+        "typ": "bild",
+        "ort": "abend",
+        "text": "",
+        "sprecher": "kumpel",
+        "sprich": "[sighs] 22 Jahre. Und ich treff nicht mal die Scheibe.",
+        "figuren": [
+          {
+            "wer": "kumpel",
+            "x": 0.3,
+            "stimmung": "traurig",
+            "pose": "haelt",
+            "haelt": "🎯",
+            "sagt": "Nicht mal die *Scheibe* 😩"
+          },
+          {
+            "wer": "ole",
+            "x": 0.72,
+            "stimmung": "freut",
+            "spiegeln": true,
+            "blase": "😂"
+          }
+        ]
+      },
+      {
+        "typ": "liste",
+        "sprich": "Was hattest du? Schreib A, B oder C!",
+        "zeilen": [
+          "Was hattest *du*? 🎯",
+          "Schreib *A*, *B* oder *C* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi hat A getippt und voll danebengeworfen 🎯 Wer hatte B? Schreib B 👇"
+  },
+  {
+    "id": 209,
+    "titel": "Jede Woche 1 € mehr sparen: Was hast du Ende 2027?",
+    "thema": "geld",
+    "konzept": "story-52-wochen-spar-challenge-summe-rueckwaerts-trick",
+    "caption": "Jules Vorsatz: in Woche 1 einen Euro sparen, in Woche 2 zwei, in Woche 3 drei … 🐷 Klingt nach Kleingeld. Was liegt Ende 2027 im Sparschwein? Wie viel sparst du pro Woche? 👇",
+    "hashtags": [
+      "#sparen",
+      "#vorsätze"
+    ],
+    "fuss": "Rechnung: 1 + 2 + … + 52 = 1.378 € · Wochen 49–52: 202 € · ohne Zinsen · erfundene Personen",
+    "figuren": {
+      "jule": {
+        "haut": "#E8B88A",
+        "haare": "#7A4A2A",
+        "frisur": "locken",
+        "shirt": "#B388FF",
+        "hose": "#3B4252",
+        "stimme": "anna"
+      },
+      "tarik": {
+        "haut": "#C68B59",
+        "haare": "#2B2B2B",
+        "frisur": "seite",
+        "shirt": "#2EC27E",
+        "hose": "#3B4252",
+        "stimme": "lars"
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "Vorsatz: *1 € mehr* pro Woche 🐷",
+        "sprecher": "jule",
+        "sprich": "Mein Vorsatz: Jede Woche einen Euro mehr sparen.",
+        "figuren": [
+          {
+            "wer": "jule",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "🐷",
+            "sagt": "Woche 1: *1 €* 🐷"
+          },
+          {
+            "wer": "tarik",
+            "x": 0.72,
+            "stimmung": "normal",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "",
+        "sprecher": "tarik",
+        "sprich": "[sarcastic] Ein Euro. Wow. Dann bist du ja bald reich.",
+        "figuren": [
+          {
+            "wer": "tarik",
+            "x": 0.5,
+            "stimmung": "freut",
+            "sagt": "*Ein* Euro. Wow. 🙄"
+          }
+        ]
+      },
+      {
+        "typ": "zahl",
+        "sprich": "In der letzten Woche sind es schon 52 Euro.",
+        "oben": "Woche 52",
+        "wert": 52,
+        "farbe": "blau",
+        "unten": [
+          "jede Woche 1 € mehr"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8
+      },
+      {
+        "typ": "zahl",
+        "sprich": "Und zusammen: fast 1400 Euro.",
+        "oben": "Im Sparschwein Ende 2027",
+        "wert": 1378,
+        "farbe": "gruen",
+        "unten": [
+          "1 + 2 + 3 + … + 52"
+        ],
+        "unten_ab": 1.3,
+        "min": 3.0,
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "",
+        "sprecher": "jule",
+        "sprich": "[laughs] Na? Wer ist jetzt bald reich?",
+        "figuren": [
+          {
+            "wer": "jule",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "jubelt",
+            "sagt": "*1.378 €* 😏"
+          },
+          {
+            "wer": "tarik",
+            "x": 0.72,
+            "stimmung": "staunt",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Rückwärts sparen. Im Dezember bist du eh pleite.",
+        "links": {
+          "emoji": "➡",
+          "name": "1 € bis 52 €"
+        },
+        "rechts": {
+          "emoji": "⬅",
+          "name": "52 € bis 1 €"
+        },
+        "gewinner": "rechts",
+        "stempel": "BESSERE WAHL",
+        "spruch": "Dezember: sonst *202 €* fällig 🎄"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Wie viel sparst du pro Woche? Schreib den Betrag!",
+        "zeilen": [
+          "Wie viel sparst *du* pro Woche? 🐷",
+          "Schreib den *Betrag* 👇"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi wohnt im Sparschwein und zählt mit 🐷 Wie viel legst du pro Woche rein? Schreib den Betrag 👇"
+  },
+  {
+    "id": 210,
+    "titel": "Max & Tim: 2 Jahre Fitnessstudio-Vertrag oder monatlich kündbar?",
+    "thema": "geld",
+    "konzept": "story-max-tim-fitnessstudio-vertrag-24-monate-vs-monatlich-kuendbar",
+    "caption": "Max & Tim 💪 Neues Jahr, neuer Max: Er unterschreibt gleich für zwei Jahre, Tim nimmt den teureren Vertrag, der monatlich kündbar ist. Wer steht im März besser da? Team Max oder Team Tim? A oder B 👇",
+    "hashtags": [
+      "#fitnessstudio",
+      "#vorsätze"
+    ],
+    "fuss": "Beispiel: 24 × 30 € vs. 3 × 40 € · seit 3/2022 nach Mindestlaufzeit monatlich kündbar (VZ) · erfundene Personen",
+    "quellen": [
+      "https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/vertrag-im-fitnessstudio-wann-ist-eine-kuendigung-moeglich-119896",
+      "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/fitnessstudios-tipps-gegen-undurchsichtige-vertragsklauseln-21641"
+    ],
+    "figuren": {
+      "max": {
+        "haut": "#F2C9A0",
+        "haare": "#5A3A22",
+        "frisur": "kurz",
+        "shirt": "#FF6B6B",
+        "hose": "#3B4252"
+      },
+      "tim": {
+        "haut": "#E8B88A",
+        "haare": "#E6C068",
+        "frisur": "seite",
+        "shirt": "#2EC27E",
+        "hose": "#2E3440",
+        "brille": true
+      }
+    },
+    "szenen": [
+      {
+        "typ": "bild",
+        "ort": "strasse",
+        "text": "Max & Tim: *Vorsätze* 💪",
+        "sprecher": "max",
+        "sprich": "[excited] Neues Jahr, neuer Max! Zwei Jahre Vertrag!",
+        "figuren": [
+          {
+            "wer": "max",
+            "x": 0.3,
+            "stimmung": "freut",
+            "pose": "jubelt",
+            "sagt": "*2 Jahre* Vertrag! 💪"
+          },
+          {
+            "wer": "tim",
+            "x": 0.7,
+            "stimmung": "normal",
+            "spiegeln": true
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "strasse",
+        "text": "Tim: *monatlich kündbar*",
+        "sprecher": "tim",
+        "sprich": "Ich zahl zehn Euro mehr. Und kann jederzeit raus.",
+        "figuren": [
+          {
+            "wer": "tim",
+            "x": 0.5,
+            "stimmung": "freut",
+            "pose": "haelt",
+            "haelt": "📄",
+            "sagt": "Jeden Monat *raus* 😌"
+          }
+        ]
+      },
+      {
+        "typ": "bild",
+        "ort": "zimmer",
+        "text": "*März* 🛋",
+        "sprecher": "max",
+        "sprich": "[sighs] Ich geh ab Montag wieder. Bestimmt.",
+        "figuren": [
+          {
+            "wer": "max",
+            "x": 0.3,
+            "stimmung": "traurig",
+            "sagt": "Ab *Montag* … 😩"
+          },
+          {
+            "wer": "tim",
+            "x": 0.7,
+            "stimmung": "freut",
+            "spiegeln": true,
+            "sagt": "Welcher Montag? 😏",
+            "sagt_ab": 1.5
+          }
+        ]
+      },
+      {
+        "typ": "vs",
+        "sprich": "Beide hören im März auf. Max zahlt 720, Tim 120.",
+        "kopf": "Bezahlt, wenn im März Schluss ist",
+        "balken": true,
+        "links": {
+          "emoji": "🔒",
+          "name": "Max: 24 Monate",
+          "farbe": "rot",
+          "wert": 720
+        },
+        "rechts": {
+          "emoji": "🔓",
+          "name": "Tim: 3 Monate",
+          "farbe": "gruen",
+          "wert": 120
+        }
+      },
+      {
+        "typ": "zahl",
+        "sprich": "600 Euro Unterschied. Für denselben Sport.",
+        "oben": "Unterschied",
+        "wert": 600,
+        "farbe": "gold",
+        "unten": [
+          "720 € − 120 €"
+        ],
+        "unten_ab": 1.3,
+        "min": 2.8,
+        "dotchi": "staunt"
+      },
+      {
+        "typ": "urteil",
+        "sprich": "Dotchi? Erst testen. Dann binden.",
+        "links": {
+          "emoji": "🔒",
+          "name": "2 Jahre"
+        },
+        "rechts": {
+          "emoji": "🔓",
+          "name": "Monatlich"
+        },
+        "gewinner": "rechts",
+        "stempel": "BESSERE WAHL",
+        "spruch": "Erst *testen*, dann binden 🔓"
+      },
+      {
+        "typ": "liste",
+        "sprich": "Team Max oder Team Tim? Neue Folge nächsten Sonntag!",
+        "zeilen": [
+          "🅰️ *Team Max* oder 🅱️ *Team Tim*?",
+          "Schreib *A* oder *B* 👇",
+          "Neue Folge *nächsten Sonntag* 👀"
+        ],
+        "abstand": 0.85
+      }
+    ],
+    "kommentar": "Dotchi ist Team Tim 🔓 Wer zieht den 2-Jahres-Vertrag wirklich durch? Schreib A 👇"
   }
 ]
