@@ -120,6 +120,25 @@ Rate das Gehalt = Gehalt und Preis-Raten, Max & Tim = Sketch, Mythos = Wow.
 
 ## 📊 Erkenntnisse aus den Zahlen (bei jeder Auswertung oben ergänzen)
 
+- **Stand 28.12.2026** (KW 52, 21.–27.12.: 21 TikToks, 21 Reels, 19 davon mit Figur im ersten Bild): **Wegwisch-Ziel wieder
+  erreicht und bester Wert bisher, die anderen beiden nicht** – Instagram-Wegwisch-Median **39,5 %** (Ziel < 55 % ✅; KW 51 42 %,
+  4 Wochen davor 59 %), 19 von 21 Reels unter 55 %, Ø Zuschauzeit 7,8 s; TikTok-Median **702 Aufrufe** (KW 51 zum gleichen Zeitpunkt
+  713, 4 Wochen davor 352), Spitze 772 (Ziel 1.000 ❌); 1 Video mit ≥ 5 Kommentaren (Ziel 3 ❌); TikTok gesamt 26 Kommentare,
+  0 Shares, 157 Likes.
+  - Gewinner: Heiligabend frei? (#175, 744, **10 Kommentare, 26 Likes, 30,1 %** – in allem vorn), Kürzester Tag (#169, 772, auf
+    Instagram 392 Aufrufe), Mythos Handy-Akku (#182, 632 – die anderen beiden vom selben Tag nur 291 und 294), Opa spendet (#187, 489
+    nach einem Tag, 16 Likes), Ost/West-Gehalt (#174, 35,5 %). Verlierer: Rate das Gehalt Apothekerin (#171, 59,6 %), Raten Weihnachtsumsatz
+    (#172, 56,9 %), Handyzeit nach Alter (#184, 54,5 % und 304 – einzige `titel`-Tafel), Geschenkpapier (#181, 291, 0 Likes).
+    Gutschein (#188, 277) und Max & Tim Silvester (#189, 284) liefen erst Sonntag – nächste Woche neu bewerten.
+  - Hinweise (kleine Zahlen, kein Beleg): Von Mo bis Do lagen alle 12 TikToks bei 700–772, egal welches Thema – Aufrufe trennen dort kaum,
+    Likes, Kommentare und Wegwisch-Rate sagen mehr. Seit dem 25.12. meist nur rund 300 (Feiertage oder noch zu jung). Test „Figur
+    zuerst, `raten` als 2. Szene“: half bei #171 kaum (59,6 % gegen 62,5 % und 64,2 % mit `raten` zuerst, n = 1) – nächste Woche
+    folgen #192, #193, #208. Über 2 Wochen `bild` zuerst 38,5 % (n = 35), `titel` 54,5 % (n = 3), `raten` 57 % (n = 4).
+    Auf Instagram steht fast überall genau 1 Kommentar, vermutlich der eigene erste – echte kommen dort kaum.
+  - Folgerung (ab 04.01., KW 53 ist schon geplant): **mehr** „Gilt das für dich?“-Sketche über Rechte und Irrtümer im Job (Muster #175:
+    frei, Urlaub, Zuschlag) und Mythos-Checks mit Familienfigur (Muster #182), davon je 2–3 pro Woche; **weniger** `raten`: höchstens
+    2 pro Woche, bis der Test ausgewertet ist, und keine `titel`-Tafel als erste Szene.
+
 - **Stand 21.12.2026** (KW 51, 14.–20.12.: 21 TikToks, 21 Reels, 18 davon mit Figur im ersten Bild): **Wegwisch-Ziel klar
   erreicht, die anderen beiden nicht** – Instagram-Wegwisch-Median **42 %** (Ziel < 55 % ✅; KW 50 50,5 %, 4 Wochen davor 65,8 %),
   18 von 21 Reels unter 55 %, Ø Zuschauzeit 8,7 s; TikTok-Median **713 Aufrufe** (KW 50 662, davor 283,5), Spitze 834 (Ziel 1.000 ❌ –
