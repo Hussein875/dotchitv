@@ -1,5 +1,9 @@
 # Redaktionsplan – welches Thema wann
 
+> **Seit 28.12.2026 gilt `CLAUDE.md`.** Dotchi ist jetzt eine Serie mit mindestens 65 Sekunden und einem Video pro Tag.
+> Alle Regeln unten zu Menge, Länge, Quoten und Wochenformaten stammen aus dem alten Kurzformat und bleiben nur zum Nachlesen stehen.
+> Weiter gepflegt wird nur „📊 Erkenntnisse aus den Zahlen“.
+
 Leitlinie für die Freitags-Aufgabe (und für dich). **3 Videos pro Tag** (12:30, 17:30, 20:30 Uhr) = **21 pro Woche**.
 Geld und Zahlen ziehen am meisten – deshalb liegt der Schwerpunkt dort.
 
