@@ -1,5 +1,7 @@
 # Dotchi – どっち? Alltags-Vergleiche als Shorts
 
+> Beschreibt die Technik des alten Kurzformats. Was für neue Videos gilt, steht in `CLAUDE.md`.
+
 **Dotchi** (jap. どっち, „welches von beiden?“) vergleicht Dinge aus dem Alltag – Kaffee to go vs. Zuhause,
 Auto vs. Fahrrad, Abos, Standby, Bildschirmzeit … – und sagt am Ende klar, was die **bessere Wahl** ist.
 Gesichtslos, mit Grafik, hochzählenden Zahlen, Balken, KI-Stimme (ElevenLabs) und leiser Musik.
